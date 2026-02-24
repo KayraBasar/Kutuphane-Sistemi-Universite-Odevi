@@ -1,0 +1,3299 @@
+BOOK|1025|Don Quixote|Miguel de Cervantes|0|true
+BOOK|1026|Alice's Adventures in Wonderland|Lewis Carroll|0|true
+BOOK|1027|Alice's Adventures in Wonderland|Lewis Carroll|0|true
+BOOK|1028|Alice's Adventures in Wonderland|Lewis Carroll|0|true
+BOOK|1029|Alice's Adventures in Wonderland|Lewis Carroll|0|true
+BOOK|1030|Alice's Adventures in Wonderland|Lewis Carroll|0|true
+BOOK|1031|Alice's Adventures in Wonderland|Lewis Carroll|0|true
+BOOK|1032|Alice's Adventures in Wonderland|Lewis Carroll|0|true
+BOOK|1033|Alice's Adventures in Wonderland|Lewis Carroll|0|true
+BOOK|1034|Alice's Adventures in Wonderland|Lewis Carroll|0|true
+BOOK|1035|Alice's Adventures in Wonderland|Lewis Carroll|0|true
+BOOK|1036|Alice's Adventures in Wonderland|Lewis Carroll|0|true
+BOOK|1037|Alice's Adventures in Wonderland|Lewis Carroll|0|true
+BOOK|1038|Alice's Adventures in Wonderland|Lewis Carroll|0|true
+BOOK|1039|Alice's Adventures in Wonderland|Lewis Carroll|0|true
+BOOK|1040|Alice's Adventures in Wonderland|Lewis Carroll|0|true
+BOOK|1041|Alice's Adventures in Wonderland|Lewis Carroll|0|true
+BOOK|1042|Alice's Adventures in Wonderland|Lewis Carroll|0|true
+BOOK|1043|Alice's Adventures in Wonderland|Lewis Carroll|0|true
+BOOK|1044|Alice's Adventures in Wonderland|Lewis Carroll|0|true
+BOOK|1045|Alice's Adventures in Wonderland|Lewis Carroll|0|true
+BOOK|1046|Alice's Adventures in Wonderland|Lewis Carroll|0|true
+BOOK|1047|The Adventures of Huckleberry Finn|Mark Twain|0|true
+BOOK|1048|The Adventures of Huckleberry Finn|Mark Twain|0|true
+BOOK|1049|The Adventures of Huckleberry Finn|Mark Twain|0|true
+BOOK|1050|The Adventures of Huckleberry Finn|Mark Twain|0|true
+BOOK|1051|The Adventures of Huckleberry Finn|Mark Twain|0|true
+BOOK|1052|The Adventures of Huckleberry Finn|Mark Twain|0|true
+BOOK|1053|The Adventures of Huckleberry Finn|Mark Twain|0|true
+BOOK|1054|The Adventures of Huckleberry Finn|Mark Twain|0|true
+BOOK|1055|The Adventures of Huckleberry Finn|Mark Twain|0|true
+BOOK|1056|The Adventures of Huckleberry Finn|Mark Twain|0|true
+BOOK|1057|The Adventures of Huckleberry Finn|Mark Twain|0|true
+BOOK|1058|The Adventures of Huckleberry Finn|Mark Twain|0|true
+BOOK|1059|The Adventures of Huckleberry Finn|Mark Twain|0|true
+BOOK|1060|The Adventures of Huckleberry Finn|Mark Twain|0|true
+BOOK|1061|The Adventures of Huckleberry Finn|Mark Twain|0|true
+BOOK|1062|The Adventures of Huckleberry Finn|Mark Twain|0|true
+BOOK|1063|The Adventures of Huckleberry Finn|Mark Twain|0|true
+BOOK|1064|The Adventures of Huckleberry Finn|Mark Twain|0|true
+BOOK|1065|The Adventures of Huckleberry Finn|Mark Twain|0|true
+BOOK|1066|The Adventures of Huckleberry Finn|Mark Twain|0|true
+BOOK|1067|The Adventures of Huckleberry Finn|Mark Twain|0|true
+BOOK|1068|The Adventures of Huckleberry Finn|Mark Twain|0|true
+BOOK|1069|The Adventures of Huckleberry Finn|Mark Twain|0|true
+BOOK|1070|The Adventures of Tom Sawyer|Mark Twain|0|true
+BOOK|1071|The Adventures of Tom Sawyer|Mark Twain|0|true
+BOOK|1072|The Adventures of Tom Sawyer|Mark Twain|0|true
+BOOK|1073|The Adventures of Tom Sawyer|Mark Twain|0|true
+BOOK|1074|The Adventures of Tom Sawyer|Mark Twain|0|true
+BOOK|1075|The Adventures of Tom Sawyer|Mark Twain|0|true
+BOOK|1076|The Adventures of Tom Sawyer|Mark Twain|0|true
+BOOK|1077|The Adventures of Tom Sawyer|Mark Twain|0|true
+BOOK|1078|The Adventures of Tom Sawyer|Mark Twain|0|true
+BOOK|1079|The Adventures of Tom Sawyer|Mark Twain|0|true
+BOOK|1080|The Adventures of Tom Sawyer|Mark Twain|0|true
+BOOK|1081|The Adventures of Tom Sawyer|Mark Twain|0|true
+BOOK|1082|The Adventures of Tom Sawyer|Mark Twain|0|true
+BOOK|1083|The Adventures of Tom Sawyer|Mark Twain|0|true
+BOOK|1084|The Adventures of Tom Sawyer|Mark Twain|0|true
+BOOK|1085|The Adventures of Tom Sawyer|Mark Twain|0|true
+BOOK|1086|The Adventures of Tom Sawyer|Mark Twain|0|true
+BOOK|1087|The Adventures of Tom Sawyer|Mark Twain|0|true
+BOOK|1088|The Adventures of Tom Sawyer|Mark Twain|0|true
+BOOK|1089|The Adventures of Tom Sawyer|Mark Twain|0|true
+BOOK|1090|The Adventures of Tom Sawyer|Mark Twain|0|true
+BOOK|1091|The Adventures of Tom Sawyer|Mark Twain|0|true
+BOOK|1092|The Adventures of Tom Sawyer|Mark Twain|0|true
+BOOK|1093|The Adventures of Tom Sawyer|Mark Twain|0|true
+BOOK|1094|The Adventures of Tom Sawyer|Mark Twain|0|true
+BOOK|1095|The Adventures of Tom Sawyer|Mark Twain|0|true
+BOOK|1096|The Adventures of Tom Sawyer|Mark Twain|0|true
+BOOK|1097|The Adventures of Tom Sawyer|Mark Twain|0|true
+BOOK|1098|The Adventures of Tom Sawyer|Mark Twain|0|true
+BOOK|1099|The Adventures of Tom Sawyer|Mark Twain|0|true
+BOOK|1100|The Adventures of Tom Sawyer|Mark Twain|0|true
+BOOK|1101|The Adventures of Tom Sawyer|Mark Twain|0|true
+BOOK|1102|The Adventures of Tom Sawyer|Mark Twain|0|true
+BOOK|1103|The Adventures of Tom Sawyer|Mark Twain|0|true
+BOOK|1104|The Adventures of Tom Sawyer|Mark Twain|0|true
+BOOK|1105|The Adventures of Tom Sawyer|Mark Twain|0|true
+BOOK|1106|The Adventures of Tom Sawyer|Mark Twain|0|true
+BOOK|1107|The Adventures of Tom Sawyer|Mark Twain|0|true
+BOOK|1108|The Adventures of Tom Sawyer|Mark Twain|0|true
+BOOK|1109|The Adventures of Tom Sawyer|Mark Twain|0|true
+BOOK|1110|The Adventures of Tom Sawyer|Mark Twain|0|true
+BOOK|1111|The Adventures of Tom Sawyer|Mark Twain|0|true
+BOOK|1112|The Adventures of Tom Sawyer|Mark Twain|0|true
+BOOK|1113|The Adventures of Tom Sawyer|Mark Twain|0|true
+BOOK|1114|The Adventures of Tom Sawyer|Mark Twain|0|true
+BOOK|1115|The Adventures of Tom Sawyer|Mark Twain|0|true
+BOOK|1116|The Adventures of Tom Sawyer|Mark Twain|0|true
+BOOK|1117|The Adventures of Tom Sawyer|Mark Twain|0|true
+BOOK|1118|The Adventures of Tom Sawyer|Mark Twain|0|true
+BOOK|1119|The Adventures of Tom Sawyer|Mark Twain|0|true
+BOOK|1120|The Adventures of Tom Sawyer|Mark Twain|0|true
+BOOK|1121|The Adventures of Tom Sawyer|Mark Twain|0|true
+BOOK|1122|The Adventures of Tom Sawyer|Mark Twain|0|true
+BOOK|1123|The Adventures of Tom Sawyer|Mark Twain|0|true
+BOOK|1124|Treasure Island|Robert Louis Stevenson|0|true
+BOOK|1125|Treasure Island|Robert Louis Stevenson|0|true
+BOOK|1126|Treasure Island|Robert Louis Stevenson|0|true
+BOOK|1127|Treasure Island|Robert Louis Stevenson|0|true
+BOOK|1128|Treasure Island|Robert Louis Stevenson|0|true
+BOOK|1129|Treasure Island|Robert Louis Stevenson|0|true
+BOOK|1130|Treasure Island|Robert Louis Stevenson|0|true
+BOOK|1131|Treasure Island|Robert Louis Stevenson|0|true
+BOOK|1132|Treasure Island|Robert Louis Stevenson|0|true
+BOOK|1133|Treasure Island|Robert Louis Stevenson|0|true
+BOOK|1134|Treasure Island|Robert Louis Stevenson|0|true
+BOOK|1135|Treasure Island|Robert Louis Stevenson|0|true
+BOOK|1136|Treasure Island|Robert Louis Stevenson|0|true
+BOOK|1137|Treasure Island|Robert Louis Stevenson|0|true
+BOOK|1138|Treasure Island|Robert Louis Stevenson|0|true
+BOOK|1139|Treasure Island|Robert Louis Stevenson|0|true
+BOOK|1140|Treasure Island|Robert Louis Stevenson|0|true
+BOOK|1141|Treasure Island|Robert Louis Stevenson|0|true
+BOOK|1142|Treasure Island|Robert Louis Stevenson|0|true
+BOOK|1143|Treasure Island|Robert Louis Stevenson|0|true
+BOOK|1144|Treasure Island|Robert Louis Stevenson|0|true
+BOOK|1145|Treasure Island|Robert Louis Stevenson|0|true
+BOOK|1146|Treasure Island|Robert Louis Stevenson|0|true
+BOOK|1147|Treasure Island|Robert Louis Stevenson|0|true
+BOOK|1148|Treasure Island|Robert Louis Stevenson|0|true
+BOOK|1149|Treasure Island|Robert Louis Stevenson|0|true
+BOOK|1150|Treasure Island|Robert Louis Stevenson|0|true
+BOOK|1151|Treasure Island|Robert Louis Stevenson|0|true
+BOOK|1152|Treasure Island|Robert Louis Stevenson|0|true
+BOOK|1153|Treasure Island|Robert Louis Stevenson|0|true
+BOOK|1154|Treasure Island|Robert Louis Stevenson|0|true
+BOOK|1155|Treasure Island|Robert Louis Stevenson|0|true
+BOOK|1156|Pride and Prejudice|Jane Austen|0|true
+BOOK|1157|Pride and Prejudice|Jane Austen|0|true
+BOOK|1158|Pride and Prejudice|Jane Austen|0|true
+BOOK|1159|Pride and Prejudice|Jane Austen|0|true
+BOOK|1160|Pride and Prejudice|Jane Austen|0|true
+BOOK|1161|Pride and Prejudice|Jane Austen|0|true
+BOOK|1162|Pride and Prejudice|Jane Austen|0|true
+BOOK|1163|Pride and Prejudice|Jane Austen|0|true
+BOOK|1164|Pride and Prejudice|Jane Austen|0|true
+BOOK|1165|Pride and Prejudice|Jane Austen|0|true
+BOOK|1166|Pride and Prejudice|Jane Austen|0|true
+BOOK|1167|Pride and Prejudice|Jane Austen|0|true
+BOOK|1168|Pride and Prejudice|Jane Austen|0|true
+BOOK|1169|Pride and Prejudice|Jane Austen|0|true
+BOOK|1170|Pride and Prejudice|Jane Austen|0|true
+BOOK|1171|Pride and Prejudice|Jane Austen|0|true
+BOOK|1172|Pride and Prejudice|Jane Austen|0|true
+BOOK|1173|Pride and Prejudice|Jane Austen|0|true
+BOOK|1174|Pride and Prejudice|Jane Austen|0|true
+BOOK|1175|Pride and Prejudice|Jane Austen|0|true
+BOOK|1176|Pride and Prejudice|Jane Austen|0|true
+BOOK|1177|Wuthering Heights|Emily Brontë|0|true
+BOOK|1178|Wuthering Heights|Emily Brontë|0|true
+BOOK|1179|Wuthering Heights|Emily Brontë|0|true
+BOOK|1180|Wuthering Heights|Emily Brontë|0|true
+BOOK|1181|Wuthering Heights|Emily Brontë|0|true
+BOOK|1182|Wuthering Heights|Emily Brontë|0|true
+BOOK|1183|Wuthering Heights|Emily Brontë|0|true
+BOOK|1184|Wuthering Heights|Emily Brontë|0|true
+BOOK|1185|Wuthering Heights|Emily Brontë|0|true
+BOOK|1186|Wuthering Heights|Emily Brontë|0|true
+BOOK|1187|Wuthering Heights|Emily Brontë|0|true
+BOOK|1188|Wuthering Heights|Emily Brontë|0|true
+BOOK|1189|Wuthering Heights|Emily Brontë|0|true
+BOOK|1190|Wuthering Heights|Emily Brontë|0|true
+BOOK|1191|Wuthering Heights|Emily Brontë|0|true
+BOOK|1192|Wuthering Heights|Emily Brontë|0|true
+BOOK|1193|Wuthering Heights|Emily Brontë|0|true
+BOOK|1194|Wuthering Heights|Emily Brontë|0|true
+BOOK|1195|Wuthering Heights|Emily Brontë|0|true
+BOOK|1196|Wuthering Heights|Emily Brontë|0|true
+BOOK|1197|Wuthering Heights|Emily Brontë|0|true
+BOOK|1198|Wuthering Heights|Emily Brontë|0|true
+BOOK|1199|Wuthering Heights|Emily Brontë|0|true
+BOOK|1200|Wuthering Heights|Emily Brontë|0|true
+BOOK|1201|Wuthering Heights|Emily Brontë|0|true
+BOOK|1202|Wuthering Heights|Emily Brontë|0|true
+BOOK|1203|Wuthering Heights|Emily Brontë|0|true
+BOOK|1204|Wuthering Heights|Emily Brontë|0|true
+BOOK|1205|Jane Eyre|Charlotte Brontë|0|true
+BOOK|1206|Jane Eyre|Charlotte Brontë|0|true
+BOOK|1207|Jane Eyre|Charlotte Brontë|0|true
+BOOK|1208|Jane Eyre|Charlotte Brontë|0|true
+BOOK|1209|Jane Eyre|Charlotte Brontë|0|true
+BOOK|1210|Jane Eyre|Charlotte Brontë|0|true
+BOOK|1211|Jane Eyre|Charlotte Brontë|0|true
+BOOK|1212|Jane Eyre|Charlotte Brontë|0|true
+BOOK|1213|Jane Eyre|Charlotte Brontë|0|true
+BOOK|1214|Jane Eyre|Charlotte Brontë|0|true
+BOOK|1215|Jane Eyre|Charlotte Brontë|0|true
+BOOK|1216|Jane Eyre|Charlotte Brontë|0|true
+BOOK|1217|Jane Eyre|Charlotte Brontë|0|true
+BOOK|1218|Jane Eyre|Charlotte Brontë|0|true
+BOOK|1219|Jane Eyre|Charlotte Brontë|0|true
+BOOK|1220|Jane Eyre|Charlotte Brontë|0|true
+BOOK|1221|Jane Eyre|Charlotte Brontë|0|true
+BOOK|1222|Jane Eyre|Charlotte Brontë|0|true
+BOOK|1223|Jane Eyre|Charlotte Brontë|0|true
+BOOK|1224|Jane Eyre|Charlotte Brontë|0|true
+BOOK|1225|Jane Eyre|Charlotte Brontë|0|true
+BOOK|1226|Jane Eyre|Charlotte Brontë|0|true
+BOOK|1227|Jane Eyre|Charlotte Brontë|0|true
+BOOK|1228|Jane Eyre|Charlotte Brontë|0|true
+BOOK|1229|Jane Eyre|Charlotte Brontë|0|true
+BOOK|1230|Jane Eyre|Charlotte Brontë|0|true
+BOOK|1231|Jane Eyre|Charlotte Brontë|0|true
+BOOK|1232|Moby Dick|Herman Melville|0|true
+BOOK|1233|Moby Dick|Herman Melville|0|true
+BOOK|1234|Moby Dick|Herman Melville|0|true
+BOOK|1235|Moby Dick|Herman Melville|0|true
+BOOK|1236|Moby Dick|Herman Melville|0|true
+BOOK|1237|Moby Dick|Herman Melville|0|true
+BOOK|1238|Moby Dick|Herman Melville|0|true
+BOOK|1239|Moby Dick|Herman Melville|0|true
+BOOK|1240|Moby Dick|Herman Melville|0|true
+BOOK|1241|Moby Dick|Herman Melville|0|true
+BOOK|1242|Moby Dick|Herman Melville|0|true
+BOOK|1243|Moby Dick|Herman Melville|0|true
+BOOK|1244|The Scarlet Letter|Nathaniel Hawthorne|0|true
+BOOK|1245|The Scarlet Letter|Nathaniel Hawthorne|0|true
+BOOK|1246|The Scarlet Letter|Nathaniel Hawthorne|0|true
+BOOK|1247|The Scarlet Letter|Nathaniel Hawthorne|0|true
+BOOK|1248|The Scarlet Letter|Nathaniel Hawthorne|0|true
+BOOK|1249|The Scarlet Letter|Nathaniel Hawthorne|0|true
+BOOK|1250|The Scarlet Letter|Nathaniel Hawthorne|0|true
+BOOK|1251|The Scarlet Letter|Nathaniel Hawthorne|0|true
+BOOK|1252|The Scarlet Letter|Nathaniel Hawthorne|0|true
+BOOK|1253|The Scarlet Letter|Nathaniel Hawthorne|0|true
+BOOK|1254|The Scarlet Letter|Nathaniel Hawthorne|0|true
+BOOK|1255|The Scarlet Letter|Nathaniel Hawthorne|0|true
+BOOK|1256|The Scarlet Letter|Nathaniel Hawthorne|0|true
+BOOK|1257|The Scarlet Letter|Nathaniel Hawthorne|0|true
+BOOK|1258|The Scarlet Letter|Nathaniel Hawthorne|0|true
+BOOK|1259|The Scarlet Letter|Nathaniel Hawthorne|0|true
+BOOK|1260|The Scarlet Letter|Nathaniel Hawthorne|0|true
+BOOK|1261|The Scarlet Letter|Nathaniel Hawthorne|0|true
+BOOK|1262|The Scarlet Letter|Nathaniel Hawthorne|0|true
+BOOK|1263|The Scarlet Letter|Nathaniel Hawthorne|0|true
+BOOK|1264|The Scarlet Letter|Nathaniel Hawthorne|0|true
+BOOK|1265|The Scarlet Letter|Nathaniel Hawthorne|0|true
+BOOK|1266|The Scarlet Letter|Nathaniel Hawthorne|0|true
+BOOK|1267|The Scarlet Letter|Nathaniel Hawthorne|0|true
+BOOK|1268|The Scarlet Letter|Nathaniel Hawthorne|0|true
+BOOK|1269|The Scarlet Letter|Nathaniel Hawthorne|0|true
+BOOK|1270|The Scarlet Letter|Nathaniel Hawthorne|0|true
+BOOK|1271|The Scarlet Letter|Nathaniel Hawthorne|0|true
+BOOK|1272|The Scarlet Letter|Nathaniel Hawthorne|0|true
+BOOK|1273|The Scarlet Letter|Nathaniel Hawthorne|0|true
+BOOK|1274|The Scarlet Letter|Nathaniel Hawthorne|0|true
+BOOK|1275|The Scarlet Letter|Nathaniel Hawthorne|0|true
+BOOK|1276|The Scarlet Letter|Nathaniel Hawthorne|0|true
+BOOK|1277|The Scarlet Letter|Nathaniel Hawthorne|0|true
+BOOK|1278|The Scarlet Letter|Nathaniel Hawthorne|0|true
+BOOK|1279|The Scarlet Letter|Nathaniel Hawthorne|0|true
+BOOK|1280|The Scarlet Letter|Nathaniel Hawthorne|0|true
+BOOK|1281|The Scarlet Letter|Nathaniel Hawthorne|0|true
+BOOK|1282|The Scarlet Letter|Nathaniel Hawthorne|0|true
+BOOK|1283|The Scarlet Letter|Nathaniel Hawthorne|0|true
+BOOK|1284|The Scarlet Letter|Nathaniel Hawthorne|0|true
+BOOK|1285|The Scarlet Letter|Nathaniel Hawthorne|0|true
+BOOK|1286|The Scarlet Letter|Nathaniel Hawthorne|0|true
+BOOK|1287|The Scarlet Letter|Nathaniel Hawthorne|0|true
+BOOK|1288|The Scarlet Letter|Nathaniel Hawthorne|0|true
+BOOK|1289|The Scarlet Letter|Nathaniel Hawthorne|0|true
+BOOK|1290|The Scarlet Letter|Nathaniel Hawthorne|0|true
+BOOK|1291|Gulliver's Travels|Jonathan Swift|0|true
+BOOK|1292|Gulliver's Travels|Jonathan Swift|0|true
+BOOK|1293|Gulliver's Travels|Jonathan Swift|0|true
+BOOK|1294|Gulliver's Travels|Jonathan Swift|0|true
+BOOK|1295|Gulliver's Travels|Jonathan Swift|0|true
+BOOK|1296|Gulliver's Travels|Jonathan Swift|0|true
+BOOK|1297|Gulliver's Travels|Jonathan Swift|0|true
+BOOK|1298|Gulliver's Travels|Jonathan Swift|0|true
+BOOK|1299|Gulliver's Travels|Jonathan Swift|0|true
+BOOK|1300|Gulliver's Travels|Jonathan Swift|0|true
+BOOK|1301|Gulliver's Travels|Jonathan Swift|0|true
+BOOK|1302|Gulliver's Travels|Jonathan Swift|0|true
+BOOK|1303|Gulliver's Travels|Jonathan Swift|0|true
+BOOK|1304|The Pilgrim's Progress|John Bunyan|0|true
+BOOK|1305|The Pilgrim's Progress|John Bunyan|0|true
+BOOK|1306|The Pilgrim's Progress|John Bunyan|0|true
+BOOK|1307|The Pilgrim's Progress|John Bunyan|0|true
+BOOK|1308|The Pilgrim's Progress|John Bunyan|0|true
+BOOK|1309|The Pilgrim's Progress|John Bunyan|0|true
+BOOK|1310|The Pilgrim's Progress|John Bunyan|0|true
+BOOK|1311|The Pilgrim's Progress|John Bunyan|0|true
+BOOK|1312|The Pilgrim's Progress|John Bunyan|0|true
+BOOK|1313|The Pilgrim's Progress|John Bunyan|0|true
+BOOK|1314|The Pilgrim's Progress|John Bunyan|0|true
+BOOK|1315|The Pilgrim's Progress|John Bunyan|0|true
+BOOK|1316|The Pilgrim's Progress|John Bunyan|0|true
+BOOK|1317|The Pilgrim's Progress|John Bunyan|0|true
+BOOK|1318|The Pilgrim's Progress|John Bunyan|0|true
+BOOK|1319|The Pilgrim's Progress|John Bunyan|0|true
+BOOK|1320|The Pilgrim's Progress|John Bunyan|0|true
+BOOK|1321|The Pilgrim's Progress|John Bunyan|0|true
+BOOK|1322|The Pilgrim's Progress|John Bunyan|0|true
+BOOK|1323|The Pilgrim's Progress|John Bunyan|0|true
+BOOK|1324|The Pilgrim's Progress|John Bunyan|0|true
+BOOK|1325|The Pilgrim's Progress|John Bunyan|0|true
+BOOK|1326|The Pilgrim's Progress|John Bunyan|0|true
+BOOK|1327|The Pilgrim's Progress|John Bunyan|0|true
+BOOK|1328|The Pilgrim's Progress|John Bunyan|0|true
+BOOK|1329|The Pilgrim's Progress|John Bunyan|0|true
+BOOK|1330|The Pilgrim's Progress|John Bunyan|0|true
+BOOK|1331|The Pilgrim's Progress|John Bunyan|0|true
+BOOK|1332|The Pilgrim's Progress|John Bunyan|0|true
+BOOK|1333|The Pilgrim's Progress|John Bunyan|0|true
+BOOK|1334|A Christmas Carol|Charles Dickens|0|true
+BOOK|1335|A Christmas Carol|Charles Dickens|0|true
+BOOK|1336|A Christmas Carol|Charles Dickens|0|true
+BOOK|1337|A Christmas Carol|Charles Dickens|0|true
+BOOK|1338|A Christmas Carol|Charles Dickens|0|true
+BOOK|1339|A Christmas Carol|Charles Dickens|0|true
+BOOK|1340|A Christmas Carol|Charles Dickens|0|true
+BOOK|1341|A Christmas Carol|Charles Dickens|0|true
+BOOK|1342|A Christmas Carol|Charles Dickens|0|true
+BOOK|1343|A Christmas Carol|Charles Dickens|0|true
+BOOK|1344|A Christmas Carol|Charles Dickens|0|true
+BOOK|1345|A Christmas Carol|Charles Dickens|0|true
+BOOK|1346|David Copperfield|Charles Dickens|0|true
+BOOK|1347|David Copperfield|Charles Dickens|0|true
+BOOK|1348|David Copperfield|Charles Dickens|0|true
+BOOK|1349|David Copperfield|Charles Dickens|0|true
+BOOK|1350|David Copperfield|Charles Dickens|0|true
+BOOK|1351|David Copperfield|Charles Dickens|0|true
+BOOK|1352|David Copperfield|Charles Dickens|0|true
+BOOK|1353|David Copperfield|Charles Dickens|0|true
+BOOK|1354|David Copperfield|Charles Dickens|0|true
+BOOK|1355|David Copperfield|Charles Dickens|0|true
+BOOK|1356|David Copperfield|Charles Dickens|0|true
+BOOK|1357|David Copperfield|Charles Dickens|0|true
+BOOK|1358|David Copperfield|Charles Dickens|0|true
+BOOK|1359|David Copperfield|Charles Dickens|0|true
+BOOK|1360|David Copperfield|Charles Dickens|0|true
+BOOK|1361|David Copperfield|Charles Dickens|0|true
+BOOK|1362|David Copperfield|Charles Dickens|0|true
+BOOK|1363|David Copperfield|Charles Dickens|0|true
+BOOK|1364|David Copperfield|Charles Dickens|0|true
+BOOK|1365|David Copperfield|Charles Dickens|0|true
+BOOK|1366|David Copperfield|Charles Dickens|0|true
+BOOK|1367|David Copperfield|Charles Dickens|0|true
+BOOK|1368|David Copperfield|Charles Dickens|0|true
+BOOK|1369|David Copperfield|Charles Dickens|0|true
+BOOK|1370|David Copperfield|Charles Dickens|0|true
+BOOK|1371|David Copperfield|Charles Dickens|0|true
+BOOK|1372|David Copperfield|Charles Dickens|0|true
+BOOK|1373|David Copperfield|Charles Dickens|0|true
+BOOK|1374|David Copperfield|Charles Dickens|0|true
+BOOK|1375|David Copperfield|Charles Dickens|0|true
+BOOK|1376|David Copperfield|Charles Dickens|0|true
+BOOK|1377|David Copperfield|Charles Dickens|0|true
+BOOK|1378|David Copperfield|Charles Dickens|0|true
+BOOK|1379|David Copperfield|Charles Dickens|0|true
+BOOK|1380|David Copperfield|Charles Dickens|0|true
+BOOK|1381|David Copperfield|Charles Dickens|0|true
+BOOK|1382|David Copperfield|Charles Dickens|0|true
+BOOK|1383|David Copperfield|Charles Dickens|0|true
+BOOK|1384|David Copperfield|Charles Dickens|0|true
+BOOK|1385|David Copperfield|Charles Dickens|0|true
+BOOK|1386|David Copperfield|Charles Dickens|0|true
+BOOK|1387|David Copperfield|Charles Dickens|0|true
+BOOK|1388|David Copperfield|Charles Dickens|0|true
+BOOK|1389|David Copperfield|Charles Dickens|0|true
+BOOK|1390|David Copperfield|Charles Dickens|0|true
+BOOK|1391|David Copperfield|Charles Dickens|0|true
+BOOK|1392|David Copperfield|Charles Dickens|0|true
+BOOK|1393|David Copperfield|Charles Dickens|0|true
+BOOK|1394|David Copperfield|Charles Dickens|0|true
+BOOK|1395|A Tale of Two Cities|Charles Dickens|0|true
+BOOK|1396|A Tale of Two Cities|Charles Dickens|0|true
+BOOK|1397|A Tale of Two Cities|Charles Dickens|0|true
+BOOK|1398|A Tale of Two Cities|Charles Dickens|0|true
+BOOK|1399|A Tale of Two Cities|Charles Dickens|0|true
+BOOK|1400|A Tale of Two Cities|Charles Dickens|0|true
+BOOK|1401|A Tale of Two Cities|Charles Dickens|0|true
+BOOK|1402|A Tale of Two Cities|Charles Dickens|0|true
+BOOK|1403|A Tale of Two Cities|Charles Dickens|0|true
+BOOK|1404|A Tale of Two Cities|Charles Dickens|0|true
+BOOK|1405|A Tale of Two Cities|Charles Dickens|0|true
+BOOK|1406|A Tale of Two Cities|Charles Dickens|0|true
+BOOK|1407|A Tale of Two Cities|Charles Dickens|0|true
+BOOK|1408|A Tale of Two Cities|Charles Dickens|0|true
+BOOK|1409|A Tale of Two Cities|Charles Dickens|0|true
+BOOK|1410|A Tale of Two Cities|Charles Dickens|0|true
+BOOK|1411|A Tale of Two Cities|Charles Dickens|0|true
+BOOK|1412|A Tale of Two Cities|Charles Dickens|0|true
+BOOK|1413|A Tale of Two Cities|Charles Dickens|0|true
+BOOK|1414|Little Women|Louisa May Alcott|0|true
+BOOK|1415|Little Women|Louisa May Alcott|0|true
+BOOK|1416|Little Women|Louisa May Alcott|0|true
+BOOK|1417|Little Women|Louisa May Alcott|0|true
+BOOK|1418|Little Women|Louisa May Alcott|0|true
+BOOK|1419|Little Women|Louisa May Alcott|0|true
+BOOK|1420|Little Women|Louisa May Alcott|0|true
+BOOK|1421|Little Women|Louisa May Alcott|0|true
+BOOK|1422|Little Women|Louisa May Alcott|0|true
+BOOK|1423|Little Women|Louisa May Alcott|0|true
+BOOK|1424|Little Women|Louisa May Alcott|0|true
+BOOK|1425|Little Women|Louisa May Alcott|0|true
+BOOK|1426|Little Women|Louisa May Alcott|0|true
+BOOK|1427|Little Women|Louisa May Alcott|0|true
+BOOK|1428|Little Women|Louisa May Alcott|0|true
+BOOK|1429|Little Women|Louisa May Alcott|0|true
+BOOK|1430|Little Women|Louisa May Alcott|0|true
+BOOK|1431|Little Women|Louisa May Alcott|0|true
+BOOK|1432|Little Women|Louisa May Alcott|0|true
+BOOK|1433|Little Women|Louisa May Alcott|0|true
+BOOK|1434|Little Women|Louisa May Alcott|0|true
+BOOK|1435|Little Women|Louisa May Alcott|0|true
+BOOK|1436|Little Women|Louisa May Alcott|0|true
+BOOK|1437|Little Women|Louisa May Alcott|0|true
+BOOK|1438|Little Women|Louisa May Alcott|0|true
+BOOK|1439|Little Women|Louisa May Alcott|0|true
+BOOK|1440|Little Women|Louisa May Alcott|0|true
+BOOK|1441|Little Women|Louisa May Alcott|0|true
+BOOK|1442|Little Women|Louisa May Alcott|0|true
+BOOK|1443|Little Women|Louisa May Alcott|0|true
+BOOK|1444|Little Women|Louisa May Alcott|0|true
+BOOK|1445|Little Women|Louisa May Alcott|0|true
+BOOK|1446|Little Women|Louisa May Alcott|0|true
+BOOK|1447|Little Women|Louisa May Alcott|0|true
+BOOK|1448|Little Women|Louisa May Alcott|0|true
+BOOK|1449|Little Women|Louisa May Alcott|0|true
+BOOK|1450|Little Women|Louisa May Alcott|0|true
+BOOK|1451|Little Women|Louisa May Alcott|0|true
+BOOK|1452|Little Women|Louisa May Alcott|0|true
+BOOK|1453|Little Women|Louisa May Alcott|0|true
+BOOK|1454|Little Women|Louisa May Alcott|0|true
+BOOK|1455|Little Women|Louisa May Alcott|0|true
+BOOK|1456|Little Women|Louisa May Alcott|0|true
+BOOK|1457|Little Women|Louisa May Alcott|0|true
+BOOK|1458|Little Women|Louisa May Alcott|0|true
+BOOK|1459|Little Women|Louisa May Alcott|0|true
+BOOK|1460|Great Expectations|Charles Dickens|0|true
+BOOK|1461|Great Expectations|Charles Dickens|0|true
+BOOK|1462|Great Expectations|Charles Dickens|0|true
+BOOK|1463|Great Expectations|Charles Dickens|0|true
+BOOK|1464|Great Expectations|Charles Dickens|0|true
+BOOK|1465|Great Expectations|Charles Dickens|0|true
+BOOK|1466|Great Expectations|Charles Dickens|0|true
+BOOK|1467|Great Expectations|Charles Dickens|0|true
+BOOK|1468|Great Expectations|Charles Dickens|0|true
+BOOK|1469|Great Expectations|Charles Dickens|0|true
+BOOK|1470|Great Expectations|Charles Dickens|0|true
+BOOK|1471|Great Expectations|Charles Dickens|0|true
+BOOK|1472|Great Expectations|Charles Dickens|0|true
+BOOK|1473|Great Expectations|Charles Dickens|0|true
+BOOK|1474|Great Expectations|Charles Dickens|0|true
+BOOK|1475|Great Expectations|Charles Dickens|0|true
+BOOK|1476|Great Expectations|Charles Dickens|0|true
+BOOK|1477|Great Expectations|Charles Dickens|0|true
+BOOK|1478|Great Expectations|Charles Dickens|0|true
+BOOK|1479|Great Expectations|Charles Dickens|0|true
+BOOK|1480|Great Expectations|Charles Dickens|0|true
+BOOK|1481|Great Expectations|Charles Dickens|0|true
+BOOK|1482|Great Expectations|Charles Dickens|0|true
+BOOK|1483|Great Expectations|Charles Dickens|0|true
+BOOK|1484|Great Expectations|Charles Dickens|0|true
+BOOK|1485|Great Expectations|Charles Dickens|0|true
+BOOK|1486|Great Expectations|Charles Dickens|0|true
+BOOK|1487|Great Expectations|Charles Dickens|0|true
+BOOK|1488|Great Expectations|Charles Dickens|0|true
+BOOK|1489|Great Expectations|Charles Dickens|0|true
+BOOK|1490|Great Expectations|Charles Dickens|0|true
+BOOK|1491|Great Expectations|Charles Dickens|0|true
+BOOK|1492|Great Expectations|Charles Dickens|0|true
+BOOK|1493|Great Expectations|Charles Dickens|0|true
+BOOK|1494|Great Expectations|Charles Dickens|0|true
+BOOK|1495|Great Expectations|Charles Dickens|0|true
+BOOK|1496|Great Expectations|Charles Dickens|0|true
+BOOK|1497|Great Expectations|Charles Dickens|0|true
+BOOK|1498|Great Expectations|Charles Dickens|0|true
+BOOK|1499|Great Expectations|Charles Dickens|0|true
+BOOK|1500|Great Expectations|Charles Dickens|0|true
+BOOK|1501|Great Expectations|Charles Dickens|0|true
+BOOK|1502|Great Expectations|Charles Dickens|0|true
+BOOK|1503|Great Expectations|Charles Dickens|0|true
+BOOK|1504|Great Expectations|Charles Dickens|0|true
+BOOK|1505|Great Expectations|Charles Dickens|0|true
+BOOK|1506|Great Expectations|Charles Dickens|0|true
+BOOK|1507|Great Expectations|Charles Dickens|0|true
+BOOK|1508|Great Expectations|Charles Dickens|0|true
+BOOK|1509|Great Expectations|Charles Dickens|0|true
+BOOK|1510|Great Expectations|Charles Dickens|0|true
+BOOK|1511|Great Expectations|Charles Dickens|0|true
+BOOK|1512|Great Expectations|Charles Dickens|0|true
+BOOK|1513|The Hobbit, or, There and Back Again|J.R.R. Tolkien|0|true
+BOOK|1514|The Hobbit, or, There and Back Again|J.R.R. Tolkien|0|true
+BOOK|1515|The Hobbit, or, There and Back Again|J.R.R. Tolkien|0|true
+BOOK|1516|The Hobbit, or, There and Back Again|J.R.R. Tolkien|0|true
+BOOK|1517|The Hobbit, or, There and Back Again|J.R.R. Tolkien|0|true
+BOOK|1518|The Hobbit, or, There and Back Again|J.R.R. Tolkien|0|true
+BOOK|1519|The Hobbit, or, There and Back Again|J.R.R. Tolkien|0|true
+BOOK|1520|The Hobbit, or, There and Back Again|J.R.R. Tolkien|0|true
+BOOK|1521|The Hobbit, or, There and Back Again|J.R.R. Tolkien|0|true
+BOOK|1522|The Hobbit, or, There and Back Again|J.R.R. Tolkien|0|true
+BOOK|1523|The Hobbit, or, There and Back Again|J.R.R. Tolkien|0|true
+BOOK|1524|The Hobbit, or, There and Back Again|J.R.R. Tolkien|0|true
+BOOK|1525|The Hobbit, or, There and Back Again|J.R.R. Tolkien|0|true
+BOOK|1526|The Hobbit, or, There and Back Again|J.R.R. Tolkien|0|true
+BOOK|1527|The Hobbit, or, There and Back Again|J.R.R. Tolkien|0|true
+BOOK|1528|The Hobbit, or, There and Back Again|J.R.R. Tolkien|0|true
+BOOK|1529|The Hobbit, or, There and Back Again|J.R.R. Tolkien|0|true
+BOOK|1530|The Hobbit, or, There and Back Again|J.R.R. Tolkien|0|true
+BOOK|1531|The Hobbit, or, There and Back Again|J.R.R. Tolkien|0|true
+BOOK|1532|The Hobbit, or, There and Back Again|J.R.R. Tolkien|0|true
+BOOK|1533|The Hobbit, or, There and Back Again|J.R.R. Tolkien|0|true
+BOOK|1534|The Hobbit, or, There and Back Again|J.R.R. Tolkien|0|true
+BOOK|1535|The Hobbit, or, There and Back Again|J.R.R. Tolkien|0|true
+BOOK|1536|The Hobbit, or, There and Back Again|J.R.R. Tolkien|0|true
+BOOK|1537|The Hobbit, or, There and Back Again|J.R.R. Tolkien|0|true
+BOOK|1538|The Hobbit, or, There and Back Again|J.R.R. Tolkien|0|true
+BOOK|1539|The Hobbit, or, There and Back Again|J.R.R. Tolkien|0|true
+BOOK|1540|The Hobbit, or, There and Back Again|J.R.R. Tolkien|0|true
+BOOK|1541|The Hobbit, or, There and Back Again|J.R.R. Tolkien|0|true
+BOOK|1542|The Hobbit, or, There and Back Again|J.R.R. Tolkien|0|true
+BOOK|1543|The Hobbit, or, There and Back Again|J.R.R. Tolkien|0|true
+BOOK|1544|The Hobbit, or, There and Back Again|J.R.R. Tolkien|0|true
+BOOK|1545|The Hobbit, or, There and Back Again|J.R.R. Tolkien|0|true
+BOOK|1546|The Hobbit, or, There and Back Again|J.R.R. Tolkien|0|true
+BOOK|1547|The Hobbit, or, There and Back Again|J.R.R. Tolkien|0|true
+BOOK|1548|The Hobbit, or, There and Back Again|J.R.R. Tolkien|0|true
+BOOK|1549|The Hobbit, or, There and Back Again|J.R.R. Tolkien|0|true
+BOOK|1550|The Hobbit, or, There and Back Again|J.R.R. Tolkien|0|true
+BOOK|1551|The Hobbit, or, There and Back Again|J.R.R. Tolkien|0|true
+BOOK|1552|The Hobbit, or, There and Back Again|J.R.R. Tolkien|0|true
+BOOK|1553|The Hobbit, or, There and Back Again|J.R.R. Tolkien|0|true
+BOOK|1554|The Hobbit, or, There and Back Again|J.R.R. Tolkien|0|true
+BOOK|1555|Frankenstein, or, the Modern Prometheus|Mary Shelley|0|true
+BOOK|1556|Frankenstein, or, the Modern Prometheus|Mary Shelley|0|true
+BOOK|1557|Frankenstein, or, the Modern Prometheus|Mary Shelley|0|true
+BOOK|1558|Frankenstein, or, the Modern Prometheus|Mary Shelley|0|true
+BOOK|1559|Frankenstein, or, the Modern Prometheus|Mary Shelley|0|true
+BOOK|1560|Frankenstein, or, the Modern Prometheus|Mary Shelley|0|true
+BOOK|1561|Frankenstein, or, the Modern Prometheus|Mary Shelley|0|true
+BOOK|1562|Frankenstein, or, the Modern Prometheus|Mary Shelley|0|true
+BOOK|1563|Frankenstein, or, the Modern Prometheus|Mary Shelley|0|true
+BOOK|1564|Frankenstein, or, the Modern Prometheus|Mary Shelley|0|true
+BOOK|1565|Frankenstein, or, the Modern Prometheus|Mary Shelley|0|true
+BOOK|1566|Frankenstein, or, the Modern Prometheus|Mary Shelley|0|true
+BOOK|1567|Frankenstein, or, the Modern Prometheus|Mary Shelley|0|true
+BOOK|1568|Frankenstein, or, the Modern Prometheus|Mary Shelley|0|true
+BOOK|1569|Frankenstein, or, the Modern Prometheus|Mary Shelley|0|true
+BOOK|1570|Oliver Twist|Charles Dickens|0|true
+BOOK|1571|Oliver Twist|Charles Dickens|0|true
+BOOK|1572|Oliver Twist|Charles Dickens|0|true
+BOOK|1573|Oliver Twist|Charles Dickens|0|true
+BOOK|1574|Oliver Twist|Charles Dickens|0|true
+BOOK|1575|Oliver Twist|Charles Dickens|0|true
+BOOK|1576|Oliver Twist|Charles Dickens|0|true
+BOOK|1577|Oliver Twist|Charles Dickens|0|true
+BOOK|1578|Oliver Twist|Charles Dickens|0|true
+BOOK|1579|Oliver Twist|Charles Dickens|0|true
+BOOK|1580|Oliver Twist|Charles Dickens|0|true
+BOOK|1581|Oliver Twist|Charles Dickens|0|true
+BOOK|1582|Oliver Twist|Charles Dickens|0|true
+BOOK|1583|Oliver Twist|Charles Dickens|0|true
+BOOK|1584|Oliver Twist|Charles Dickens|0|true
+BOOK|1585|Oliver Twist|Charles Dickens|0|true
+BOOK|1586|Oliver Twist|Charles Dickens|0|true
+BOOK|1587|Oliver Twist|Charles Dickens|0|true
+BOOK|1588|Oliver Twist|Charles Dickens|0|true
+BOOK|1589|Oliver Twist|Charles Dickens|0|true
+BOOK|1590|Oliver Twist|Charles Dickens|0|true
+BOOK|1591|Oliver Twist|Charles Dickens|0|true
+BOOK|1592|Oliver Twist|Charles Dickens|0|true
+BOOK|1593|Oliver Twist|Charles Dickens|0|true
+BOOK|1594|Oliver Twist|Charles Dickens|0|true
+BOOK|1595|Oliver Twist|Charles Dickens|0|true
+BOOK|1596|Oliver Twist|Charles Dickens|0|true
+BOOK|1597|Oliver Twist|Charles Dickens|0|true
+BOOK|1598|Oliver Twist|Charles Dickens|0|true
+BOOK|1599|Oliver Twist|Charles Dickens|0|true
+BOOK|1600|Oliver Twist|Charles Dickens|0|true
+BOOK|1601|Oliver Twist|Charles Dickens|0|true
+BOOK|1602|Oliver Twist|Charles Dickens|0|true
+BOOK|1603|Oliver Twist|Charles Dickens|0|true
+BOOK|1604|Oliver Twist|Charles Dickens|0|true
+BOOK|1605|Oliver Twist|Charles Dickens|0|true
+BOOK|1606|Oliver Twist|Charles Dickens|0|true
+BOOK|1607|Oliver Twist|Charles Dickens|0|true
+BOOK|1608|Oliver Twist|Charles Dickens|0|true
+BOOK|1609|Oliver Twist|Charles Dickens|0|true
+BOOK|1610|Oliver Twist|Charles Dickens|0|true
+BOOK|1611|Oliver Twist|Charles Dickens|0|true
+BOOK|1612|Oliver Twist|Charles Dickens|0|true
+BOOK|1613|Oliver Twist|Charles Dickens|0|true
+BOOK|1614|Oliver Twist|Charles Dickens|0|true
+BOOK|1615|Oliver Twist|Charles Dickens|0|true
+BOOK|1616|Oliver Twist|Charles Dickens|0|true
+BOOK|1617|Oliver Twist|Charles Dickens|0|true
+BOOK|1618|Oliver Twist|Charles Dickens|0|true
+BOOK|1619|Oliver Twist|Charles Dickens|0|true
+BOOK|1620|Oliver Twist|Charles Dickens|0|true
+BOOK|1621|Oliver Twist|Charles Dickens|0|true
+BOOK|1622|Oliver Twist|Charles Dickens|0|true
+BOOK|1623|Oliver Twist|Charles Dickens|0|true
+BOOK|1624|Oliver Twist|Charles Dickens|0|true
+BOOK|1625|Uncle Tom's Cabin|Harriet Beecher Stowe|0|true
+BOOK|1626|Uncle Tom's Cabin|Harriet Beecher Stowe|0|true
+BOOK|1627|Uncle Tom's Cabin|Harriet Beecher Stowe|0|true
+BOOK|1628|Uncle Tom's Cabin|Harriet Beecher Stowe|0|true
+BOOK|1629|Uncle Tom's Cabin|Harriet Beecher Stowe|0|true
+BOOK|1630|Uncle Tom's Cabin|Harriet Beecher Stowe|0|true
+BOOK|1631|Uncle Tom's Cabin|Harriet Beecher Stowe|0|true
+BOOK|1632|Uncle Tom's Cabin|Harriet Beecher Stowe|0|true
+BOOK|1633|Uncle Tom's Cabin|Harriet Beecher Stowe|0|true
+BOOK|1634|Uncle Tom's Cabin|Harriet Beecher Stowe|0|true
+BOOK|1635|Uncle Tom's Cabin|Harriet Beecher Stowe|0|true
+BOOK|1636|Uncle Tom's Cabin|Harriet Beecher Stowe|0|true
+BOOK|1637|Uncle Tom's Cabin|Harriet Beecher Stowe|0|true
+BOOK|1638|Uncle Tom's Cabin|Harriet Beecher Stowe|0|true
+BOOK|1639|Uncle Tom's Cabin|Harriet Beecher Stowe|0|true
+BOOK|1640|Uncle Tom's Cabin|Harriet Beecher Stowe|0|true
+BOOK|1641|Uncle Tom's Cabin|Harriet Beecher Stowe|0|true
+BOOK|1642|Uncle Tom's Cabin|Harriet Beecher Stowe|0|true
+BOOK|1643|Uncle Tom's Cabin|Harriet Beecher Stowe|0|true
+BOOK|1644|Uncle Tom's Cabin|Harriet Beecher Stowe|0|true
+BOOK|1645|Uncle Tom's Cabin|Harriet Beecher Stowe|0|true
+BOOK|1646|Uncle Tom's Cabin|Harriet Beecher Stowe|0|true
+BOOK|1647|Uncle Tom's Cabin|Harriet Beecher Stowe|0|true
+BOOK|1648|Uncle Tom's Cabin|Harriet Beecher Stowe|0|true
+BOOK|1649|Uncle Tom's Cabin|Harriet Beecher Stowe|0|true
+BOOK|1650|Uncle Tom's Cabin|Harriet Beecher Stowe|0|true
+BOOK|1651|Uncle Tom's Cabin|Harriet Beecher Stowe|0|true
+BOOK|1652|Uncle Tom's Cabin|Harriet Beecher Stowe|0|true
+BOOK|1653|Uncle Tom's Cabin|Harriet Beecher Stowe|0|true
+BOOK|1654|Uncle Tom's Cabin|Harriet Beecher Stowe|0|true
+BOOK|1655|Uncle Tom's Cabin|Harriet Beecher Stowe|0|true
+BOOK|1656|Uncle Tom's Cabin|Harriet Beecher Stowe|0|true
+BOOK|1657|Uncle Tom's Cabin|Harriet Beecher Stowe|0|true
+BOOK|1658|Uncle Tom's Cabin|Harriet Beecher Stowe|0|true
+BOOK|1659|Uncle Tom's Cabin|Harriet Beecher Stowe|0|true
+BOOK|1660|Uncle Tom's Cabin|Harriet Beecher Stowe|0|true
+BOOK|1661|Uncle Tom's Cabin|Harriet Beecher Stowe|0|true
+BOOK|1662|Uncle Tom's Cabin|Harriet Beecher Stowe|0|true
+BOOK|1663|Crime and Punishment|Fyodor Dostoyevsky|0|true
+BOOK|1664|Crime and Punishment|Fyodor Dostoyevsky|0|true
+BOOK|1665|Crime and Punishment|Fyodor Dostoyevsky|0|true
+BOOK|1666|Crime and Punishment|Fyodor Dostoyevsky|0|true
+BOOK|1667|Crime and Punishment|Fyodor Dostoyevsky|0|true
+BOOK|1668|Crime and Punishment|Fyodor Dostoyevsky|0|true
+BOOK|1669|Crime and Punishment|Fyodor Dostoyevsky|0|true
+BOOK|1670|Crime and Punishment|Fyodor Dostoyevsky|0|true
+BOOK|1671|Crime and Punishment|Fyodor Dostoyevsky|0|true
+BOOK|1672|Crime and Punishment|Fyodor Dostoyevsky|0|true
+BOOK|1673|Crime and Punishment|Fyodor Dostoyevsky|0|true
+BOOK|1674|Crime and Punishment|Fyodor Dostoyevsky|0|true
+BOOK|1675|Crime and Punishment|Fyodor Dostoyevsky|0|true
+BOOK|1676|Crime and Punishment|Fyodor Dostoyevsky|0|true
+BOOK|1677|Crime and Punishment|Fyodor Dostoyevsky|0|true
+BOOK|1678|Crime and Punishment|Fyodor Dostoyevsky|0|true
+BOOK|1679|Crime and Punishment|Fyodor Dostoyevsky|0|true
+BOOK|1680|Crime and Punishment|Fyodor Dostoyevsky|0|true
+BOOK|1681|Crime and Punishment|Fyodor Dostoyevsky|0|true
+BOOK|1682|Crime and Punishment|Fyodor Dostoyevsky|0|true
+BOOK|1683|Crime and Punishment|Fyodor Dostoyevsky|0|true
+BOOK|1684|Crime and Punishment|Fyodor Dostoyevsky|0|true
+BOOK|1685|Crime and Punishment|Fyodor Dostoyevsky|0|true
+BOOK|1686|Crime and Punishment|Fyodor Dostoyevsky|0|true
+BOOK|1687|Crime and Punishment|Fyodor Dostoyevsky|0|true
+BOOK|1688|Crime and Punishment|Fyodor Dostoyevsky|0|true
+BOOK|1689|Crime and Punishment|Fyodor Dostoyevsky|0|true
+BOOK|1690|Crime and Punishment|Fyodor Dostoyevsky|0|true
+BOOK|1691|Crime and Punishment|Fyodor Dostoyevsky|0|true
+BOOK|1692|Crime and Punishment|Fyodor Dostoyevsky|0|true
+BOOK|1693|Crime and Punishment|Fyodor Dostoyevsky|0|true
+BOOK|1694|Crime and Punishment|Fyodor Dostoyevsky|0|true
+BOOK|1695|Crime and Punishment|Fyodor Dostoyevsky|0|true
+BOOK|1696|Crime and Punishment|Fyodor Dostoyevsky|0|true
+BOOK|1697|Crime and Punishment|Fyodor Dostoyevsky|0|true
+BOOK|1698|Crime and Punishment|Fyodor Dostoyevsky|0|true
+BOOK|1699|Crime and Punishment|Fyodor Dostoyevsky|0|true
+BOOK|1700|Crime and Punishment|Fyodor Dostoyevsky|0|true
+BOOK|1701|Crime and Punishment|Fyodor Dostoyevsky|0|true
+BOOK|1702|Crime and Punishment|Fyodor Dostoyevsky|0|true
+BOOK|1703|Crime and Punishment|Fyodor Dostoyevsky|0|true
+BOOK|1704|Crime and Punishment|Fyodor Dostoyevsky|0|true
+BOOK|1705|Crime and Punishment|Fyodor Dostoyevsky|0|true
+BOOK|1706|Madame Bovary: Patterns of Provincial life|Gustave Flaubert|0|true
+BOOK|1707|Madame Bovary: Patterns of Provincial life|Gustave Flaubert|0|true
+BOOK|1708|Madame Bovary: Patterns of Provincial life|Gustave Flaubert|0|true
+BOOK|1709|Madame Bovary: Patterns of Provincial life|Gustave Flaubert|0|true
+BOOK|1710|Madame Bovary: Patterns of Provincial life|Gustave Flaubert|0|true
+BOOK|1711|Madame Bovary: Patterns of Provincial life|Gustave Flaubert|0|true
+BOOK|1712|Madame Bovary: Patterns of Provincial life|Gustave Flaubert|0|true
+BOOK|1713|Madame Bovary: Patterns of Provincial life|Gustave Flaubert|0|true
+BOOK|1714|Madame Bovary: Patterns of Provincial life|Gustave Flaubert|0|true
+BOOK|1715|Madame Bovary: Patterns of Provincial life|Gustave Flaubert|0|true
+BOOK|1716|Madame Bovary: Patterns of Provincial life|Gustave Flaubert|0|true
+BOOK|1717|Madame Bovary: Patterns of Provincial life|Gustave Flaubert|0|true
+BOOK|1718|Madame Bovary: Patterns of Provincial life|Gustave Flaubert|0|true
+BOOK|1719|Madame Bovary: Patterns of Provincial life|Gustave Flaubert|0|true
+BOOK|1720|Madame Bovary: Patterns of Provincial life|Gustave Flaubert|0|true
+BOOK|1721|Madame Bovary: Patterns of Provincial life|Gustave Flaubert|0|true
+BOOK|1722|Madame Bovary: Patterns of Provincial life|Gustave Flaubert|0|true
+BOOK|1723|Madame Bovary: Patterns of Provincial life|Gustave Flaubert|0|true
+BOOK|1724|Madame Bovary: Patterns of Provincial life|Gustave Flaubert|0|true
+BOOK|1725|Madame Bovary: Patterns of Provincial life|Gustave Flaubert|0|true
+BOOK|1726|Madame Bovary: Patterns of Provincial life|Gustave Flaubert|0|true
+BOOK|1727|Madame Bovary: Patterns of Provincial life|Gustave Flaubert|0|true
+BOOK|1728|Madame Bovary: Patterns of Provincial life|Gustave Flaubert|0|true
+BOOK|1729|Madame Bovary: Patterns of Provincial life|Gustave Flaubert|0|true
+BOOK|1730|Madame Bovary: Patterns of Provincial life|Gustave Flaubert|0|true
+BOOK|1731|Madame Bovary: Patterns of Provincial life|Gustave Flaubert|0|true
+BOOK|1732|Madame Bovary: Patterns of Provincial life|Gustave Flaubert|0|true
+BOOK|1733|Madame Bovary: Patterns of Provincial life|Gustave Flaubert|0|true
+BOOK|1734|Madame Bovary: Patterns of Provincial life|Gustave Flaubert|0|true
+BOOK|1735|The Return of the King|J.R.R. Tolkien|0|true
+BOOK|1736|The Return of the King|J.R.R. Tolkien|0|true
+BOOK|1737|The Return of the King|J.R.R. Tolkien|0|true
+BOOK|1738|The Return of the King|J.R.R. Tolkien|0|true
+BOOK|1739|The Return of the King|J.R.R. Tolkien|0|true
+BOOK|1740|The Return of the King|J.R.R. Tolkien|0|true
+BOOK|1741|The Return of the King|J.R.R. Tolkien|0|true
+BOOK|1742|The Return of the King|J.R.R. Tolkien|0|true
+BOOK|1743|The Return of the King|J.R.R. Tolkien|0|true
+BOOK|1744|The Return of the King|J.R.R. Tolkien|0|true
+BOOK|1745|The Return of the King|J.R.R. Tolkien|0|true
+BOOK|1746|The Return of the King|J.R.R. Tolkien|0|true
+BOOK|1747|The Return of the King|J.R.R. Tolkien|0|true
+BOOK|1748|The Return of the King|J.R.R. Tolkien|0|true
+BOOK|1749|The Return of the King|J.R.R. Tolkien|0|true
+BOOK|1750|The Return of the King|J.R.R. Tolkien|0|true
+BOOK|1751|The Return of the King|J.R.R. Tolkien|0|true
+BOOK|1752|The Return of the King|J.R.R. Tolkien|0|true
+BOOK|1753|The Return of the King|J.R.R. Tolkien|0|true
+BOOK|1754|The Return of the King|J.R.R. Tolkien|0|true
+BOOK|1755|The Return of the King|J.R.R. Tolkien|0|true
+BOOK|1756|The Return of the King|J.R.R. Tolkien|0|true
+BOOK|1757|The Return of the King|J.R.R. Tolkien|0|true
+BOOK|1758|The Return of the King|J.R.R. Tolkien|0|true
+BOOK|1759|The Return of the King|J.R.R. Tolkien|0|true
+BOOK|1760|The Return of the King|J.R.R. Tolkien|0|true
+BOOK|1761|The Return of the King|J.R.R. Tolkien|0|true
+BOOK|1762|The Return of the King|J.R.R. Tolkien|0|true
+BOOK|1763|The Return of the King|J.R.R. Tolkien|0|true
+BOOK|1764|The Return of the King|J.R.R. Tolkien|0|true
+BOOK|1765|The Return of the King|J.R.R. Tolkien|0|true
+BOOK|1766|The Return of the King|J.R.R. Tolkien|0|true
+BOOK|1767|Dracula|Bram Stoker|0|true
+BOOK|1768|Dracula|Bram Stoker|0|true
+BOOK|1769|Dracula|Bram Stoker|0|true
+BOOK|1770|Dracula|Bram Stoker|0|true
+BOOK|1771|Dracula|Bram Stoker|0|true
+BOOK|1772|Dracula|Bram Stoker|0|true
+BOOK|1773|Dracula|Bram Stoker|0|true
+BOOK|1774|Dracula|Bram Stoker|0|true
+BOOK|1775|Dracula|Bram Stoker|0|true
+BOOK|1776|Dracula|Bram Stoker|0|true
+BOOK|1777|Dracula|Bram Stoker|0|true
+BOOK|1778|Dracula|Bram Stoker|0|true
+BOOK|1779|Dracula|Bram Stoker|0|true
+BOOK|1780|Dracula|Bram Stoker|0|true
+BOOK|1781|Dracula|Bram Stoker|0|true
+BOOK|1782|Dracula|Bram Stoker|0|true
+BOOK|1783|Dracula|Bram Stoker|0|true
+BOOK|1784|Dracula|Bram Stoker|0|true
+BOOK|1785|Dracula|Bram Stoker|0|true
+BOOK|1786|Dracula|Bram Stoker|0|true
+BOOK|1787|Dracula|Bram Stoker|0|true
+BOOK|1788|Dracula|Bram Stoker|0|true
+BOOK|1789|Dracula|Bram Stoker|0|true
+BOOK|1790|Dracula|Bram Stoker|0|true
+BOOK|1791|Dracula|Bram Stoker|0|true
+BOOK|1792|Dracula|Bram Stoker|0|true
+BOOK|1793|Dracula|Bram Stoker|0|true
+BOOK|1794|Dracula|Bram Stoker|0|true
+BOOK|1795|Dracula|Bram Stoker|0|true
+BOOK|1796|Dracula|Bram Stoker|0|true
+BOOK|1797|Dracula|Bram Stoker|0|true
+BOOK|1798|Dracula|Bram Stoker|0|true
+BOOK|1799|Dracula|Bram Stoker|0|true
+BOOK|1800|Dracula|Bram Stoker|0|true
+BOOK|1801|Dracula|Bram Stoker|0|true
+BOOK|1802|Dracula|Bram Stoker|0|true
+BOOK|1803|Dracula|Bram Stoker|0|true
+BOOK|1804|Dracula|Bram Stoker|0|true
+BOOK|1805|Dracula|Bram Stoker|0|true
+BOOK|1806|Dracula|Bram Stoker|0|true
+BOOK|1807|Dracula|Bram Stoker|0|true
+BOOK|1808|The Three Musketeers|Alexandre Dumas|0|true
+BOOK|1809|The Three Musketeers|Alexandre Dumas|0|true
+BOOK|1810|The Three Musketeers|Alexandre Dumas|0|true
+BOOK|1811|The Three Musketeers|Alexandre Dumas|0|true
+BOOK|1812|The Three Musketeers|Alexandre Dumas|0|true
+BOOK|1813|The Three Musketeers|Alexandre Dumas|0|true
+BOOK|1814|The Three Musketeers|Alexandre Dumas|0|true
+BOOK|1815|The Three Musketeers|Alexandre Dumas|0|true
+BOOK|1816|The Three Musketeers|Alexandre Dumas|0|true
+BOOK|1817|The Three Musketeers|Alexandre Dumas|0|true
+BOOK|1818|The Three Musketeers|Alexandre Dumas|0|true
+BOOK|1819|The Three Musketeers|Alexandre Dumas|0|true
+BOOK|1820|The Three Musketeers|Alexandre Dumas|0|true
+BOOK|1821|The Three Musketeers|Alexandre Dumas|0|true
+BOOK|1822|The Three Musketeers|Alexandre Dumas|0|true
+BOOK|1823|The Three Musketeers|Alexandre Dumas|0|true
+BOOK|1824|The Three Musketeers|Alexandre Dumas|0|true
+BOOK|1825|The Three Musketeers|Alexandre Dumas|0|true
+BOOK|1826|The Three Musketeers|Alexandre Dumas|0|true
+BOOK|1827|The Three Musketeers|Alexandre Dumas|0|true
+BOOK|1828|The Three Musketeers|Alexandre Dumas|0|true
+BOOK|1829|The Three Musketeers|Alexandre Dumas|0|true
+BOOK|1830|The Three Musketeers|Alexandre Dumas|0|true
+BOOK|1831|The Three Musketeers|Alexandre Dumas|0|true
+BOOK|1832|The Three Musketeers|Alexandre Dumas|0|true
+BOOK|1833|The Three Musketeers|Alexandre Dumas|0|true
+BOOK|1834|The Three Musketeers|Alexandre Dumas|0|true
+BOOK|1835|The Three Musketeers|Alexandre Dumas|0|true
+BOOK|1836|The Three Musketeers|Alexandre Dumas|0|true
+BOOK|1837|The Three Musketeers|Alexandre Dumas|0|true
+BOOK|1838|The Three Musketeers|Alexandre Dumas|0|true
+BOOK|1839|The Three Musketeers|Alexandre Dumas|0|true
+BOOK|1840|The Three Musketeers|Alexandre Dumas|0|true
+BOOK|1841|The Three Musketeers|Alexandre Dumas|0|true
+BOOK|1842|The Three Musketeers|Alexandre Dumas|0|true
+BOOK|1843|The Three Musketeers|Alexandre Dumas|0|true
+BOOK|1844|The Three Musketeers|Alexandre Dumas|0|true
+BOOK|1845|The Three Musketeers|Alexandre Dumas|0|true
+BOOK|1846|The Three Musketeers|Alexandre Dumas|0|true
+BOOK|1847|The Three Musketeers|Alexandre Dumas|0|true
+BOOK|1848|The Three Musketeers|Alexandre Dumas|0|true
+BOOK|1849|The Three Musketeers|Alexandre Dumas|0|true
+BOOK|1850|The Three Musketeers|Alexandre Dumas|0|true
+BOOK|1851|The Three Musketeers|Alexandre Dumas|0|true
+BOOK|1852|The Three Musketeers|Alexandre Dumas|0|true
+BOOK|1853|The Three Musketeers|Alexandre Dumas|0|true
+BOOK|1854|The Three Musketeers|Alexandre Dumas|0|true
+BOOK|1855|The Three Musketeers|Alexandre Dumas|0|true
+BOOK|1856|The Three Musketeers|Alexandre Dumas|0|true
+BOOK|1857|The Three Musketeers|Alexandre Dumas|0|true
+BOOK|1858|The Three Musketeers|Alexandre Dumas|0|true
+BOOK|1859|The Three Musketeers|Alexandre Dumas|0|true
+BOOK|1860|The Three Musketeers|Alexandre Dumas|0|true
+BOOK|1861|Brave New World|Aldous Huxley|0|true
+BOOK|1862|Brave New World|Aldous Huxley|0|true
+BOOK|1863|Brave New World|Aldous Huxley|0|true
+BOOK|1864|Brave New World|Aldous Huxley|0|true
+BOOK|1865|Brave New World|Aldous Huxley|0|true
+BOOK|1866|Brave New World|Aldous Huxley|0|true
+BOOK|1867|Brave New World|Aldous Huxley|0|true
+BOOK|1868|Brave New World|Aldous Huxley|0|true
+BOOK|1869|Brave New World|Aldous Huxley|0|true
+BOOK|1870|Brave New World|Aldous Huxley|0|true
+BOOK|1871|Brave New World|Aldous Huxley|0|true
+BOOK|1872|War and Peace|Leo Tolstoy|0|true
+BOOK|1873|War and Peace|Leo Tolstoy|0|true
+BOOK|1874|War and Peace|Leo Tolstoy|0|true
+BOOK|1875|War and Peace|Leo Tolstoy|0|true
+BOOK|1876|War and Peace|Leo Tolstoy|0|true
+BOOK|1877|War and Peace|Leo Tolstoy|0|true
+BOOK|1878|War and Peace|Leo Tolstoy|0|true
+BOOK|1879|War and Peace|Leo Tolstoy|0|true
+BOOK|1880|War and Peace|Leo Tolstoy|0|true
+BOOK|1881|War and Peace|Leo Tolstoy|0|true
+BOOK|1882|War and Peace|Leo Tolstoy|0|true
+BOOK|1883|War and Peace|Leo Tolstoy|0|true
+BOOK|1884|War and Peace|Leo Tolstoy|0|true
+BOOK|1885|War and Peace|Leo Tolstoy|0|true
+BOOK|1886|War and Peace|Leo Tolstoy|0|true
+BOOK|1887|War and Peace|Leo Tolstoy|0|true
+BOOK|1888|War and Peace|Leo Tolstoy|0|true
+BOOK|1889|War and Peace|Leo Tolstoy|0|true
+BOOK|1890|War and Peace|Leo Tolstoy|0|true
+BOOK|1891|War and Peace|Leo Tolstoy|0|true
+BOOK|1892|War and Peace|Leo Tolstoy|0|true
+BOOK|1893|War and Peace|Leo Tolstoy|0|true
+BOOK|1894|War and Peace|Leo Tolstoy|0|true
+BOOK|1895|War and Peace|Leo Tolstoy|0|true
+BOOK|1896|War and Peace|Leo Tolstoy|0|true
+BOOK|1897|War and Peace|Leo Tolstoy|0|true
+BOOK|1898|War and Peace|Leo Tolstoy|0|true
+BOOK|1899|War and Peace|Leo Tolstoy|0|true
+BOOK|1900|To Kill a Mockingbird|Harper Lee|0|true
+BOOK|1901|To Kill a Mockingbird|Harper Lee|0|true
+BOOK|1902|To Kill a Mockingbird|Harper Lee|0|true
+BOOK|1903|To Kill a Mockingbird|Harper Lee|0|true
+BOOK|1904|To Kill a Mockingbird|Harper Lee|0|true
+BOOK|1905|To Kill a Mockingbird|Harper Lee|0|true
+BOOK|1906|To Kill a Mockingbird|Harper Lee|0|true
+BOOK|1907|To Kill a Mockingbird|Harper Lee|0|true
+BOOK|1908|To Kill a Mockingbird|Harper Lee|0|true
+BOOK|1909|To Kill a Mockingbird|Harper Lee|0|true
+BOOK|1910|To Kill a Mockingbird|Harper Lee|0|true
+BOOK|1911|To Kill a Mockingbird|Harper Lee|0|true
+BOOK|1912|To Kill a Mockingbird|Harper Lee|0|true
+BOOK|1913|To Kill a Mockingbird|Harper Lee|0|true
+BOOK|1914|To Kill a Mockingbird|Harper Lee|0|true
+BOOK|1915|To Kill a Mockingbird|Harper Lee|0|true
+BOOK|1916|To Kill a Mockingbird|Harper Lee|0|true
+BOOK|1917|To Kill a Mockingbird|Harper Lee|0|true
+BOOK|1918|To Kill a Mockingbird|Harper Lee|0|true
+BOOK|1919|To Kill a Mockingbird|Harper Lee|0|true
+BOOK|1920|To Kill a Mockingbird|Harper Lee|0|true
+BOOK|1921|To Kill a Mockingbird|Harper Lee|0|true
+BOOK|1922|To Kill a Mockingbird|Harper Lee|0|true
+BOOK|1923|To Kill a Mockingbird|Harper Lee|0|true
+BOOK|1924|To Kill a Mockingbird|Harper Lee|0|true
+BOOK|1925|To Kill a Mockingbird|Harper Lee|0|true
+BOOK|1926|To Kill a Mockingbird|Harper Lee|0|true
+BOOK|1927|To Kill a Mockingbird|Harper Lee|0|true
+BOOK|1928|To Kill a Mockingbird|Harper Lee|0|true
+BOOK|1929|To Kill a Mockingbird|Harper Lee|0|true
+BOOK|1930|The Wizard of Oz|L. Frank Baum|0|true
+BOOK|1931|The Wizard of Oz|L. Frank Baum|0|true
+BOOK|1932|The Wizard of Oz|L. Frank Baum|0|true
+BOOK|1933|The Wizard of Oz|L. Frank Baum|0|true
+BOOK|1934|The Wizard of Oz|L. Frank Baum|0|true
+BOOK|1935|The Wizard of Oz|L. Frank Baum|0|true
+BOOK|1936|The Wizard of Oz|L. Frank Baum|0|true
+BOOK|1937|The Wizard of Oz|L. Frank Baum|0|true
+BOOK|1938|The Wizard of Oz|L. Frank Baum|0|true
+BOOK|1939|The Wizard of Oz|L. Frank Baum|0|true
+BOOK|1940|The Wizard of Oz|L. Frank Baum|0|true
+BOOK|1941|The Wizard of Oz|L. Frank Baum|0|true
+BOOK|1942|The Wizard of Oz|L. Frank Baum|0|true
+BOOK|1943|The Wizard of Oz|L. Frank Baum|0|true
+BOOK|1944|The Wizard of Oz|L. Frank Baum|0|true
+BOOK|1945|The Wizard of Oz|L. Frank Baum|0|true
+BOOK|1946|The Wizard of Oz|L. Frank Baum|0|true
+BOOK|1947|The Wizard of Oz|L. Frank Baum|0|true
+BOOK|1948|The Wizard of Oz|L. Frank Baum|0|true
+BOOK|1949|The Wizard of Oz|L. Frank Baum|0|true
+BOOK|1950|The Wizard of Oz|L. Frank Baum|0|true
+BOOK|1951|The Wizard of Oz|L. Frank Baum|0|true
+BOOK|1952|Les Misérables|Victor Hugo|0|true
+BOOK|1953|Les Misérables|Victor Hugo|0|true
+BOOK|1954|Les Misérables|Victor Hugo|0|true
+BOOK|1955|Les Misérables|Victor Hugo|0|true
+BOOK|1956|Les Misérables|Victor Hugo|0|true
+BOOK|1957|Les Misérables|Victor Hugo|0|true
+BOOK|1958|Les Misérables|Victor Hugo|0|true
+BOOK|1959|Les Misérables|Victor Hugo|0|true
+BOOK|1960|Les Misérables|Victor Hugo|0|true
+BOOK|1961|Les Misérables|Victor Hugo|0|true
+BOOK|1962|Les Misérables|Victor Hugo|0|true
+BOOK|1963|Les Misérables|Victor Hugo|0|true
+BOOK|1964|Les Misérables|Victor Hugo|0|true
+BOOK|1965|Les Misérables|Victor Hugo|0|true
+BOOK|1966|Les Misérables|Victor Hugo|0|true
+BOOK|1967|Les Misérables|Victor Hugo|0|true
+BOOK|1968|Les Misérables|Victor Hugo|0|true
+BOOK|1969|Les Misérables|Victor Hugo|0|true
+BOOK|1970|Les Misérables|Victor Hugo|0|true
+BOOK|1971|Les Misérables|Victor Hugo|0|true
+BOOK|1972|Les Misérables|Victor Hugo|0|true
+BOOK|1973|Les Misérables|Victor Hugo|0|true
+BOOK|1974|Les Misérables|Victor Hugo|0|true
+BOOK|1975|Les Misérables|Victor Hugo|0|true
+BOOK|1976|Les Misérables|Victor Hugo|0|true
+BOOK|1977|Les Misérables|Victor Hugo|0|true
+BOOK|1978|Les Misérables|Victor Hugo|0|true
+BOOK|1979|Les Misérables|Victor Hugo|0|true
+BOOK|1980|Les Misérables|Victor Hugo|0|true
+BOOK|1981|Les Misérables|Victor Hugo|0|true
+BOOK|1982|Les Misérables|Victor Hugo|0|true
+BOOK|1983|Les Misérables|Victor Hugo|0|true
+BOOK|1984|Les Misérables|Victor Hugo|0|true
+BOOK|1985|Les Misérables|Victor Hugo|0|true
+BOOK|1986|Les Misérables|Victor Hugo|0|true
+BOOK|1987|Les Misérables|Victor Hugo|0|true
+BOOK|1988|Les Misérables|Victor Hugo|0|true
+BOOK|1989|Les Misérables|Victor Hugo|0|true
+BOOK|1990|Les Misérables|Victor Hugo|0|true
+BOOK|1991|Les Misérables|Victor Hugo|0|true
+BOOK|1992|Les Misérables|Victor Hugo|0|true
+BOOK|1993|Les Misérables|Victor Hugo|0|true
+BOOK|1994|Les Misérables|Victor Hugo|0|true
+BOOK|1995|Les Misérables|Victor Hugo|0|true
+BOOK|1996|Les Misérables|Victor Hugo|0|true
+BOOK|1997|Les Misérables|Victor Hugo|0|true
+BOOK|1998|Les Misérables|Victor Hugo|0|true
+BOOK|1999|Les Misérables|Victor Hugo|0|true
+BOOK|2000|The Secret Garden|Frances Hodgson Burnett|0|true
+BOOK|2001|The Secret Garden|Frances Hodgson Burnett|0|true
+BOOK|2002|The Secret Garden|Frances Hodgson Burnett|0|true
+BOOK|2003|The Secret Garden|Frances Hodgson Burnett|0|true
+BOOK|2004|The Secret Garden|Frances Hodgson Burnett|0|true
+BOOK|2005|The Secret Garden|Frances Hodgson Burnett|0|true
+BOOK|2006|The Secret Garden|Frances Hodgson Burnett|0|true
+BOOK|2007|The Secret Garden|Frances Hodgson Burnett|0|true
+BOOK|2008|The Secret Garden|Frances Hodgson Burnett|0|true
+BOOK|2009|The Secret Garden|Frances Hodgson Burnett|0|true
+BOOK|2010|The Secret Garden|Frances Hodgson Burnett|0|true
+BOOK|2011|The Secret Garden|Frances Hodgson Burnett|0|true
+BOOK|2012|The Secret Garden|Frances Hodgson Burnett|0|true
+BOOK|2013|The Secret Garden|Frances Hodgson Burnett|0|true
+BOOK|2014|The Secret Garden|Frances Hodgson Burnett|0|true
+BOOK|2015|The Secret Garden|Frances Hodgson Burnett|0|true
+BOOK|2016|The Secret Garden|Frances Hodgson Burnett|0|true
+BOOK|2017|The Secret Garden|Frances Hodgson Burnett|0|true
+BOOK|2018|The Secret Garden|Frances Hodgson Burnett|0|true
+BOOK|2019|The Secret Garden|Frances Hodgson Burnett|0|true
+BOOK|2020|The Secret Garden|Frances Hodgson Burnett|0|true
+BOOK|2021|The Secret Garden|Frances Hodgson Burnett|0|true
+BOOK|2022|The Secret Garden|Frances Hodgson Burnett|0|true
+BOOK|2023|The Secret Garden|Frances Hodgson Burnett|0|true
+BOOK|2024|The Secret Garden|Frances Hodgson Burnett|0|true
+BOOK|2025|The Secret Garden|Frances Hodgson Burnett|0|true
+BOOK|2026|The Secret Garden|Frances Hodgson Burnett|0|true
+BOOK|2027|The Secret Garden|Frances Hodgson Burnett|0|true
+BOOK|2028|The Secret Garden|Frances Hodgson Burnett|0|true
+BOOK|2029|The Secret Garden|Frances Hodgson Burnett|0|true
+BOOK|2030|The Secret Garden|Frances Hodgson Burnett|0|true
+BOOK|2031|The Secret Garden|Frances Hodgson Burnett|0|true
+BOOK|2032|The Secret Garden|Frances Hodgson Burnett|0|true
+BOOK|2033|The Secret Garden|Frances Hodgson Burnett|0|true
+BOOK|2034|The Secret Garden|Frances Hodgson Burnett|0|true
+BOOK|2035|The Secret Garden|Frances Hodgson Burnett|0|true
+BOOK|2036|The Secret Garden|Frances Hodgson Burnett|0|true
+BOOK|2037|The Secret Garden|Frances Hodgson Burnett|0|true
+BOOK|2038|The Secret Garden|Frances Hodgson Burnett|0|true
+BOOK|2039|The Secret Garden|Frances Hodgson Burnett|0|true
+BOOK|2040|The Secret Garden|Frances Hodgson Burnett|0|true
+BOOK|2041|Animal Farm|George Orwell|0|true
+BOOK|2042|Animal Farm|George Orwell|0|true
+BOOK|2043|Animal Farm|George Orwell|0|true
+BOOK|2044|Animal Farm|George Orwell|0|true
+BOOK|2045|Animal Farm|George Orwell|0|true
+BOOK|2046|Animal Farm|George Orwell|0|true
+BOOK|2047|Animal Farm|George Orwell|0|true
+BOOK|2048|Animal Farm|George Orwell|0|true
+BOOK|2049|Animal Farm|George Orwell|0|true
+BOOK|2050|Animal Farm|George Orwell|0|true
+BOOK|2051|Animal Farm|George Orwell|0|true
+BOOK|2052|Animal Farm|George Orwell|0|true
+BOOK|2053|Animal Farm|George Orwell|0|true
+BOOK|2054|Animal Farm|George Orwell|0|true
+BOOK|2055|Animal Farm|George Orwell|0|true
+BOOK|2056|The Great Gatsby|F. Scott Fitzgerald|0|true
+BOOK|2057|The Great Gatsby|F. Scott Fitzgerald|0|true
+BOOK|2058|The Great Gatsby|F. Scott Fitzgerald|0|true
+BOOK|2059|The Great Gatsby|F. Scott Fitzgerald|0|true
+BOOK|2060|The Great Gatsby|F. Scott Fitzgerald|0|true
+BOOK|2061|The Great Gatsby|F. Scott Fitzgerald|0|true
+BOOK|2062|The Great Gatsby|F. Scott Fitzgerald|0|true
+BOOK|2063|The Great Gatsby|F. Scott Fitzgerald|0|true
+BOOK|2064|The Great Gatsby|F. Scott Fitzgerald|0|true
+BOOK|2065|The Great Gatsby|F. Scott Fitzgerald|0|true
+BOOK|2066|The Great Gatsby|F. Scott Fitzgerald|0|true
+BOOK|2067|The Great Gatsby|F. Scott Fitzgerald|0|true
+BOOK|2068|The Great Gatsby|F. Scott Fitzgerald|0|true
+BOOK|2069|The Great Gatsby|F. Scott Fitzgerald|0|true
+BOOK|2070|The Great Gatsby|F. Scott Fitzgerald|0|true
+BOOK|2071|The Great Gatsby|F. Scott Fitzgerald|0|true
+BOOK|2072|The Great Gatsby|F. Scott Fitzgerald|0|true
+BOOK|2073|The Great Gatsby|F. Scott Fitzgerald|0|true
+BOOK|2074|The Great Gatsby|F. Scott Fitzgerald|0|true
+BOOK|2075|The Great Gatsby|F. Scott Fitzgerald|0|true
+BOOK|2076|The Great Gatsby|F. Scott Fitzgerald|0|true
+BOOK|2077|The Great Gatsby|F. Scott Fitzgerald|0|true
+BOOK|2078|The Great Gatsby|F. Scott Fitzgerald|0|true
+BOOK|2079|The Great Gatsby|F. Scott Fitzgerald|0|true
+BOOK|2080|The Great Gatsby|F. Scott Fitzgerald|0|true
+BOOK|2081|The Great Gatsby|F. Scott Fitzgerald|0|true
+BOOK|2082|The Great Gatsby|F. Scott Fitzgerald|0|true
+BOOK|2083|The Great Gatsby|F. Scott Fitzgerald|0|true
+BOOK|2084|The Great Gatsby|F. Scott Fitzgerald|0|true
+BOOK|2085|The Great Gatsby|F. Scott Fitzgerald|0|true
+BOOK|2086|The Great Gatsby|F. Scott Fitzgerald|0|true
+BOOK|2087|The Great Gatsby|F. Scott Fitzgerald|0|true
+BOOK|2088|The Great Gatsby|F. Scott Fitzgerald|0|true
+BOOK|2089|The Great Gatsby|F. Scott Fitzgerald|0|true
+BOOK|2090|The Great Gatsby|F. Scott Fitzgerald|0|true
+BOOK|2091|The Great Gatsby|F. Scott Fitzgerald|0|true
+BOOK|2092|The Great Gatsby|F. Scott Fitzgerald|0|true
+BOOK|2093|The Great Gatsby|F. Scott Fitzgerald|0|true
+BOOK|2094|The Great Gatsby|F. Scott Fitzgerald|0|true
+BOOK|2095|The Great Gatsby|F. Scott Fitzgerald|0|true
+BOOK|2096|The Great Gatsby|F. Scott Fitzgerald|0|true
+BOOK|2097|The Great Gatsby|F. Scott Fitzgerald|0|true
+BOOK|2098|The Great Gatsby|F. Scott Fitzgerald|0|true
+BOOK|2099|The Great Gatsby|F. Scott Fitzgerald|0|true
+BOOK|2100|The Great Gatsby|F. Scott Fitzgerald|0|true
+BOOK|2101|The Great Gatsby|F. Scott Fitzgerald|0|true
+BOOK|2102|The Great Gatsby|F. Scott Fitzgerald|0|true
+BOOK|2103|The Great Gatsby|F. Scott Fitzgerald|0|true
+BOOK|2104|The Great Gatsby|F. Scott Fitzgerald|0|true
+BOOK|2105|The Great Gatsby|F. Scott Fitzgerald|0|true
+BOOK|2106|The Great Gatsby|F. Scott Fitzgerald|0|true
+BOOK|2107|The Little Prince|Antoine de Saint-Exupéry|0|true
+BOOK|2108|The Little Prince|Antoine de Saint-Exupéry|0|true
+BOOK|2109|The Little Prince|Antoine de Saint-Exupéry|0|true
+BOOK|2110|The Little Prince|Antoine de Saint-Exupéry|0|true
+BOOK|2111|The Little Prince|Antoine de Saint-Exupéry|0|true
+BOOK|2112|The Little Prince|Antoine de Saint-Exupéry|0|true
+BOOK|2113|The Little Prince|Antoine de Saint-Exupéry|0|true
+BOOK|2114|The Little Prince|Antoine de Saint-Exupéry|0|true
+BOOK|2115|The Little Prince|Antoine de Saint-Exupéry|0|true
+BOOK|2116|The Little Prince|Antoine de Saint-Exupéry|0|true
+BOOK|2117|The Little Prince|Antoine de Saint-Exupéry|0|true
+BOOK|2118|The Little Prince|Antoine de Saint-Exupéry|0|true
+BOOK|2119|The Little Prince|Antoine de Saint-Exupéry|0|true
+BOOK|2120|The Little Prince|Antoine de Saint-Exupéry|0|true
+BOOK|2121|The Little Prince|Antoine de Saint-Exupéry|0|true
+BOOK|2122|The Little Prince|Antoine de Saint-Exupéry|0|true
+BOOK|2123|The Little Prince|Antoine de Saint-Exupéry|0|true
+BOOK|2124|The Little Prince|Antoine de Saint-Exupéry|0|true
+BOOK|2125|The Little Prince|Antoine de Saint-Exupéry|0|true
+BOOK|2126|The Little Prince|Antoine de Saint-Exupéry|0|true
+BOOK|2127|The Little Prince|Antoine de Saint-Exupéry|0|true
+BOOK|2128|The Little Prince|Antoine de Saint-Exupéry|0|true
+BOOK|2129|The Little Prince|Antoine de Saint-Exupéry|0|true
+BOOK|2130|The Little Prince|Antoine de Saint-Exupéry|0|true
+BOOK|2131|The Little Prince|Antoine de Saint-Exupéry|0|true
+BOOK|2132|The Little Prince|Antoine de Saint-Exupéry|0|true
+BOOK|2133|The Little Prince|Antoine de Saint-Exupéry|0|true
+BOOK|2134|The Little Prince|Antoine de Saint-Exupéry|0|true
+BOOK|2135|The Little Prince|Antoine de Saint-Exupéry|0|true
+BOOK|2136|The Little Prince|Antoine de Saint-Exupéry|0|true
+BOOK|2137|The Little Prince|Antoine de Saint-Exupéry|0|true
+BOOK|2138|The Little Prince|Antoine de Saint-Exupéry|0|true
+BOOK|2139|The Little Prince|Antoine de Saint-Exupéry|0|true
+BOOK|2140|The Little Prince|Antoine de Saint-Exupéry|0|true
+BOOK|2141|The Little Prince|Antoine de Saint-Exupéry|0|true
+BOOK|2142|The Call of the Wild|Jack London|0|true
+BOOK|2143|The Call of the Wild|Jack London|0|true
+BOOK|2144|The Call of the Wild|Jack London|0|true
+BOOK|2145|The Call of the Wild|Jack London|0|true
+BOOK|2146|The Call of the Wild|Jack London|0|true
+BOOK|2147|The Call of the Wild|Jack London|0|true
+BOOK|2148|The Call of the Wild|Jack London|0|true
+BOOK|2149|The Call of the Wild|Jack London|0|true
+BOOK|2150|The Call of the Wild|Jack London|0|true
+BOOK|2151|The Call of the Wild|Jack London|0|true
+BOOK|2152|The Call of the Wild|Jack London|0|true
+BOOK|2153|The Call of the Wild|Jack London|0|true
+BOOK|2154|The Call of the Wild|Jack London|0|true
+BOOK|2155|The Call of the Wild|Jack London|0|true
+BOOK|2156|The Call of the Wild|Jack London|0|true
+BOOK|2157|The Call of the Wild|Jack London|0|true
+BOOK|2158|The Call of the Wild|Jack London|0|true
+BOOK|2159|The Call of the Wild|Jack London|0|true
+BOOK|2160|The Call of the Wild|Jack London|0|true
+BOOK|2161|The Call of the Wild|Jack London|0|true
+BOOK|2162|The Call of the Wild|Jack London|0|true
+BOOK|2163|The Call of the Wild|Jack London|0|true
+BOOK|2164|The Call of the Wild|Jack London|0|true
+BOOK|2165|The Call of the Wild|Jack London|0|true
+BOOK|2166|The Call of the Wild|Jack London|0|true
+BOOK|2167|The Call of the Wild|Jack London|0|true
+BOOK|2168|The Call of the Wild|Jack London|0|true
+BOOK|2169|The Call of the Wild|Jack London|0|true
+BOOK|2170|20,000 Leagues Under the Sea|Jules Verne|0|true
+BOOK|2171|20,000 Leagues Under the Sea|Jules Verne|0|true
+BOOK|2172|20,000 Leagues Under the Sea|Jules Verne|0|true
+BOOK|2173|20,000 Leagues Under the Sea|Jules Verne|0|true
+BOOK|2174|20,000 Leagues Under the Sea|Jules Verne|0|true
+BOOK|2175|20,000 Leagues Under the Sea|Jules Verne|0|true
+BOOK|2176|20,000 Leagues Under the Sea|Jules Verne|0|true
+BOOK|2177|20,000 Leagues Under the Sea|Jules Verne|0|true
+BOOK|2178|20,000 Leagues Under the Sea|Jules Verne|0|true
+BOOK|2179|20,000 Leagues Under the Sea|Jules Verne|0|true
+BOOK|2180|20,000 Leagues Under the Sea|Jules Verne|0|true
+BOOK|2181|20,000 Leagues Under the Sea|Jules Verne|0|true
+BOOK|2182|20,000 Leagues Under the Sea|Jules Verne|0|true
+BOOK|2183|20,000 Leagues Under the Sea|Jules Verne|0|true
+BOOK|2184|20,000 Leagues Under the Sea|Jules Verne|0|true
+BOOK|2185|20,000 Leagues Under the Sea|Jules Verne|0|true
+BOOK|2186|20,000 Leagues Under the Sea|Jules Verne|0|true
+BOOK|2187|20,000 Leagues Under the Sea|Jules Verne|0|true
+BOOK|2188|20,000 Leagues Under the Sea|Jules Verne|0|true
+BOOK|2189|20,000 Leagues Under the Sea|Jules Verne|0|true
+BOOK|2190|20,000 Leagues Under the Sea|Jules Verne|0|true
+BOOK|2191|20,000 Leagues Under the Sea|Jules Verne|0|true
+BOOK|2192|Anna Karenina|Leo Tolstoy|0|true
+BOOK|2193|Anna Karenina|Leo Tolstoy|0|true
+BOOK|2194|Anna Karenina|Leo Tolstoy|0|true
+BOOK|2195|Anna Karenina|Leo Tolstoy|0|true
+BOOK|2196|Anna Karenina|Leo Tolstoy|0|true
+BOOK|2197|Anna Karenina|Leo Tolstoy|0|true
+BOOK|2198|Anna Karenina|Leo Tolstoy|0|true
+BOOK|2199|Anna Karenina|Leo Tolstoy|0|true
+BOOK|2200|Anna Karenina|Leo Tolstoy|0|true
+BOOK|2201|Anna Karenina|Leo Tolstoy|0|true
+BOOK|2202|Anna Karenina|Leo Tolstoy|0|true
+BOOK|2203|Anna Karenina|Leo Tolstoy|0|true
+BOOK|2204|Anna Karenina|Leo Tolstoy|0|true
+BOOK|2205|Anna Karenina|Leo Tolstoy|0|true
+BOOK|2206|Anna Karenina|Leo Tolstoy|0|true
+BOOK|2207|Anna Karenina|Leo Tolstoy|0|true
+BOOK|2208|Anna Karenina|Leo Tolstoy|0|true
+BOOK|2209|Anna Karenina|Leo Tolstoy|0|true
+BOOK|2210|Anna Karenina|Leo Tolstoy|0|true
+BOOK|2211|Anna Karenina|Leo Tolstoy|0|true
+BOOK|2212|Anna Karenina|Leo Tolstoy|0|true
+BOOK|2213|Anna Karenina|Leo Tolstoy|0|true
+BOOK|2214|Anna Karenina|Leo Tolstoy|0|true
+BOOK|2215|Anna Karenina|Leo Tolstoy|0|true
+BOOK|2216|Anna Karenina|Leo Tolstoy|0|true
+BOOK|2217|Anna Karenina|Leo Tolstoy|0|true
+BOOK|2218|Anna Karenina|Leo Tolstoy|0|true
+BOOK|2219|Anna Karenina|Leo Tolstoy|0|true
+BOOK|2220|Anna Karenina|Leo Tolstoy|0|true
+BOOK|2221|Anna Karenina|Leo Tolstoy|0|true
+BOOK|2222|Anna Karenina|Leo Tolstoy|0|true
+BOOK|2223|Anna Karenina|Leo Tolstoy|0|true
+BOOK|2224|Anna Karenina|Leo Tolstoy|0|true
+BOOK|2225|Anna Karenina|Leo Tolstoy|0|true
+BOOK|2226|Anna Karenina|Leo Tolstoy|0|true
+BOOK|2227|Anna Karenina|Leo Tolstoy|0|true
+BOOK|2228|Anna Karenina|Leo Tolstoy|0|true
+BOOK|2229|Anna Karenina|Leo Tolstoy|0|true
+BOOK|2230|Anna Karenina|Leo Tolstoy|0|true
+BOOK|2231|Anna Karenina|Leo Tolstoy|0|true
+BOOK|2232|Anna Karenina|Leo Tolstoy|0|true
+BOOK|2233|Anna Karenina|Leo Tolstoy|0|true
+BOOK|2234|Anna Karenina|Leo Tolstoy|0|true
+BOOK|2235|Anna Karenina|Leo Tolstoy|0|true
+BOOK|2236|Anna Karenina|Leo Tolstoy|0|true
+BOOK|2237|Anna Karenina|Leo Tolstoy|0|true
+BOOK|2238|The Wind in the Willows|Kenneth Grahame|0|true
+BOOK|2239|The Wind in the Willows|Kenneth Grahame|0|true
+BOOK|2240|The Wind in the Willows|Kenneth Grahame|0|true
+BOOK|2241|The Wind in the Willows|Kenneth Grahame|0|true
+BOOK|2242|The Wind in the Willows|Kenneth Grahame|0|true
+BOOK|2243|The Wind in the Willows|Kenneth Grahame|0|true
+BOOK|2244|The Wind in the Willows|Kenneth Grahame|0|true
+BOOK|2245|The Wind in the Willows|Kenneth Grahame|0|true
+BOOK|2246|The Wind in the Willows|Kenneth Grahame|0|true
+BOOK|2247|The Wind in the Willows|Kenneth Grahame|0|true
+BOOK|2248|The Wind in the Willows|Kenneth Grahame|0|true
+BOOK|2249|The Wind in the Willows|Kenneth Grahame|0|true
+BOOK|2250|The Wind in the Willows|Kenneth Grahame|0|true
+BOOK|2251|The Wind in the Willows|Kenneth Grahame|0|true
+BOOK|2252|The Wind in the Willows|Kenneth Grahame|0|true
+BOOK|2253|The Wind in the Willows|Kenneth Grahame|0|true
+BOOK|2254|The Wind in the Willows|Kenneth Grahame|0|true
+BOOK|2255|The Wind in the Willows|Kenneth Grahame|0|true
+BOOK|2256|The Wind in the Willows|Kenneth Grahame|0|true
+BOOK|2257|The Wind in the Willows|Kenneth Grahame|0|true
+BOOK|2258|The Wind in the Willows|Kenneth Grahame|0|true
+BOOK|2259|The Wind in the Willows|Kenneth Grahame|0|true
+BOOK|2260|The Wind in the Willows|Kenneth Grahame|0|true
+BOOK|2261|The Wind in the Willows|Kenneth Grahame|0|true
+BOOK|2262|The Wind in the Willows|Kenneth Grahame|0|true
+BOOK|2263|The Wind in the Willows|Kenneth Grahame|0|true
+BOOK|2264|The Wind in the Willows|Kenneth Grahame|0|true
+BOOK|2265|The Wind in the Willows|Kenneth Grahame|0|true
+BOOK|2266|The Wind in the Willows|Kenneth Grahame|0|true
+BOOK|2267|The Wind in the Willows|Kenneth Grahame|0|true
+BOOK|2268|The Wind in the Willows|Kenneth Grahame|0|true
+BOOK|2269|The Wind in the Willows|Kenneth Grahame|0|true
+BOOK|2270|The Wind in the Willows|Kenneth Grahame|0|true
+BOOK|2271|The Wind in the Willows|Kenneth Grahame|0|true
+BOOK|2272|The Wind in the Willows|Kenneth Grahame|0|true
+BOOK|2273|The Wind in the Willows|Kenneth Grahame|0|true
+BOOK|2274|The Wind in the Willows|Kenneth Grahame|0|true
+BOOK|2275|The Wind in the Willows|Kenneth Grahame|0|true
+BOOK|2276|The Wind in the Willows|Kenneth Grahame|0|true
+BOOK|2277|The Wind in the Willows|Kenneth Grahame|0|true
+BOOK|2278|The Wind in the Willows|Kenneth Grahame|0|true
+BOOK|2279|The Wind in the Willows|Kenneth Grahame|0|true
+BOOK|2280|The Wind in the Willows|Kenneth Grahame|0|true
+BOOK|2281|The Wind in the Willows|Kenneth Grahame|0|true
+BOOK|2282|The Wind in the Willows|Kenneth Grahame|0|true
+BOOK|2283|The Wind in the Willows|Kenneth Grahame|0|true
+BOOK|2284|The Wind in the Willows|Kenneth Grahame|0|true
+BOOK|2285|The Wind in the Willows|Kenneth Grahame|0|true
+BOOK|2286|The Wind in the Willows|Kenneth Grahame|0|true
+BOOK|2287|The Wind in the Willows|Kenneth Grahame|0|true
+BOOK|2288|The Picture of Dorian Gray|Oscar Wilde|0|true
+BOOK|2289|The Picture of Dorian Gray|Oscar Wilde|0|true
+BOOK|2290|The Picture of Dorian Gray|Oscar Wilde|0|true
+BOOK|2291|The Picture of Dorian Gray|Oscar Wilde|0|true
+BOOK|2292|The Picture of Dorian Gray|Oscar Wilde|0|true
+BOOK|2293|The Picture of Dorian Gray|Oscar Wilde|0|true
+BOOK|2294|The Picture of Dorian Gray|Oscar Wilde|0|true
+BOOK|2295|The Picture of Dorian Gray|Oscar Wilde|0|true
+BOOK|2296|The Picture of Dorian Gray|Oscar Wilde|0|true
+BOOK|2297|The Picture of Dorian Gray|Oscar Wilde|0|true
+BOOK|2298|The Picture of Dorian Gray|Oscar Wilde|0|true
+BOOK|2299|The Picture of Dorian Gray|Oscar Wilde|0|true
+BOOK|2300|The Picture of Dorian Gray|Oscar Wilde|0|true
+BOOK|2301|The Picture of Dorian Gray|Oscar Wilde|0|true
+BOOK|2302|The Picture of Dorian Gray|Oscar Wilde|0|true
+BOOK|2303|The Picture of Dorian Gray|Oscar Wilde|0|true
+BOOK|2304|The Picture of Dorian Gray|Oscar Wilde|0|true
+BOOK|2305|The Picture of Dorian Gray|Oscar Wilde|0|true
+BOOK|2306|The Picture of Dorian Gray|Oscar Wilde|0|true
+BOOK|2307|The Picture of Dorian Gray|Oscar Wilde|0|true
+BOOK|2308|The Picture of Dorian Gray|Oscar Wilde|0|true
+BOOK|2309|The Picture of Dorian Gray|Oscar Wilde|0|true
+BOOK|2310|The Picture of Dorian Gray|Oscar Wilde|0|true
+BOOK|2311|The Picture of Dorian Gray|Oscar Wilde|0|true
+BOOK|2312|The Picture of Dorian Gray|Oscar Wilde|0|true
+BOOK|2313|The Picture of Dorian Gray|Oscar Wilde|0|true
+BOOK|2314|The Picture of Dorian Gray|Oscar Wilde|0|true
+BOOK|2315|The Picture of Dorian Gray|Oscar Wilde|0|true
+BOOK|2316|The Picture of Dorian Gray|Oscar Wilde|0|true
+BOOK|2317|The Picture of Dorian Gray|Oscar Wilde|0|true
+BOOK|2318|The Picture of Dorian Gray|Oscar Wilde|0|true
+BOOK|2319|The Picture of Dorian Gray|Oscar Wilde|0|true
+BOOK|2320|The Picture of Dorian Gray|Oscar Wilde|0|true
+BOOK|2321|The Picture of Dorian Gray|Oscar Wilde|0|true
+BOOK|2322|The Picture of Dorian Gray|Oscar Wilde|0|true
+BOOK|2323|The Picture of Dorian Gray|Oscar Wilde|0|true
+BOOK|2324|The Picture of Dorian Gray|Oscar Wilde|0|true
+BOOK|2325|The Grapes of Wrath|John Steinbeck|0|true
+BOOK|2326|The Grapes of Wrath|John Steinbeck|0|true
+BOOK|2327|The Grapes of Wrath|John Steinbeck|0|true
+BOOK|2328|The Grapes of Wrath|John Steinbeck|0|true
+BOOK|2329|The Grapes of Wrath|John Steinbeck|0|true
+BOOK|2330|The Grapes of Wrath|John Steinbeck|0|true
+BOOK|2331|The Grapes of Wrath|John Steinbeck|0|true
+BOOK|2332|The Grapes of Wrath|John Steinbeck|0|true
+BOOK|2333|The Grapes of Wrath|John Steinbeck|0|true
+BOOK|2334|The Grapes of Wrath|John Steinbeck|0|true
+BOOK|2335|The Grapes of Wrath|John Steinbeck|0|true
+BOOK|2336|Sense and Sensibility|Jane Austen|0|true
+BOOK|2337|Sense and Sensibility|Jane Austen|0|true
+BOOK|2338|Sense and Sensibility|Jane Austen|0|true
+BOOK|2339|Sense and Sensibility|Jane Austen|0|true
+BOOK|2340|Sense and Sensibility|Jane Austen|0|true
+BOOK|2341|Sense and Sensibility|Jane Austen|0|true
+BOOK|2342|Sense and Sensibility|Jane Austen|0|true
+BOOK|2343|Sense and Sensibility|Jane Austen|0|true
+BOOK|2344|Sense and Sensibility|Jane Austen|0|true
+BOOK|2345|Sense and Sensibility|Jane Austen|0|true
+BOOK|2346|Sense and Sensibility|Jane Austen|0|true
+BOOK|2347|Sense and Sensibility|Jane Austen|0|true
+BOOK|2348|Sense and Sensibility|Jane Austen|0|true
+BOOK|2349|Sense and Sensibility|Jane Austen|0|true
+BOOK|2350|Sense and Sensibility|Jane Austen|0|true
+BOOK|2351|Sense and Sensibility|Jane Austen|0|true
+BOOK|2352|Sense and Sensibility|Jane Austen|0|true
+BOOK|2353|Sense and Sensibility|Jane Austen|0|true
+BOOK|2354|Sense and Sensibility|Jane Austen|0|true
+BOOK|2355|Sense and Sensibility|Jane Austen|0|true
+BOOK|2356|Sense and Sensibility|Jane Austen|0|true
+BOOK|2357|Sense and Sensibility|Jane Austen|0|true
+BOOK|2358|Sense and Sensibility|Jane Austen|0|true
+BOOK|2359|Sense and Sensibility|Jane Austen|0|true
+BOOK|2360|Sense and Sensibility|Jane Austen|0|true
+BOOK|2361|Sense and Sensibility|Jane Austen|0|true
+BOOK|2362|Sense and Sensibility|Jane Austen|0|true
+BOOK|2363|Sense and Sensibility|Jane Austen|0|true
+BOOK|2364|Sense and Sensibility|Jane Austen|0|true
+BOOK|2365|Sense and Sensibility|Jane Austen|0|true
+BOOK|2366|Sense and Sensibility|Jane Austen|0|true
+BOOK|2367|Sense and Sensibility|Jane Austen|0|true
+BOOK|2368|Sense and Sensibility|Jane Austen|0|true
+BOOK|2369|Sense and Sensibility|Jane Austen|0|true
+BOOK|2370|The Last of the Mohicans|James Fenimore Cooper|0|true
+BOOK|2371|The Last of the Mohicans|James Fenimore Cooper|0|true
+BOOK|2372|The Last of the Mohicans|James Fenimore Cooper|0|true
+BOOK|2373|The Last of the Mohicans|James Fenimore Cooper|0|true
+BOOK|2374|The Last of the Mohicans|James Fenimore Cooper|0|true
+BOOK|2375|The Last of the Mohicans|James Fenimore Cooper|0|true
+BOOK|2376|The Last of the Mohicans|James Fenimore Cooper|0|true
+BOOK|2377|The Last of the Mohicans|James Fenimore Cooper|0|true
+BOOK|2378|The Last of the Mohicans|James Fenimore Cooper|0|true
+BOOK|2379|The Last of the Mohicans|James Fenimore Cooper|0|true
+BOOK|2380|The Last of the Mohicans|James Fenimore Cooper|0|true
+BOOK|2381|The Last of the Mohicans|James Fenimore Cooper|0|true
+BOOK|2382|The Last of the Mohicans|James Fenimore Cooper|0|true
+BOOK|2383|The Last of the Mohicans|James Fenimore Cooper|0|true
+BOOK|2384|The Last of the Mohicans|James Fenimore Cooper|0|true
+BOOK|2385|The Last of the Mohicans|James Fenimore Cooper|0|true
+BOOK|2386|The Last of the Mohicans|James Fenimore Cooper|0|true
+BOOK|2387|The Last of the Mohicans|James Fenimore Cooper|0|true
+BOOK|2388|The Last of the Mohicans|James Fenimore Cooper|0|true
+BOOK|2389|The Last of the Mohicans|James Fenimore Cooper|0|true
+BOOK|2390|The Last of the Mohicans|James Fenimore Cooper|0|true
+BOOK|2391|The Last of the Mohicans|James Fenimore Cooper|0|true
+BOOK|2392|The Last of the Mohicans|James Fenimore Cooper|0|true
+BOOK|2393|The Last of the Mohicans|James Fenimore Cooper|0|true
+BOOK|2394|The Last of the Mohicans|James Fenimore Cooper|0|true
+BOOK|2395|The Last of the Mohicans|James Fenimore Cooper|0|true
+BOOK|2396|The Last of the Mohicans|James Fenimore Cooper|0|true
+BOOK|2397|The Last of the Mohicans|James Fenimore Cooper|0|true
+BOOK|2398|The Last of the Mohicans|James Fenimore Cooper|0|true
+BOOK|2399|The Last of the Mohicans|James Fenimore Cooper|0|true
+BOOK|2400|The Last of the Mohicans|James Fenimore Cooper|0|true
+BOOK|2401|The Last of the Mohicans|James Fenimore Cooper|0|true
+BOOK|2402|The Last of the Mohicans|James Fenimore Cooper|0|true
+BOOK|2403|The Last of the Mohicans|James Fenimore Cooper|0|true
+BOOK|2404|The Last of the Mohicans|James Fenimore Cooper|0|true
+BOOK|2405|The Last of the Mohicans|James Fenimore Cooper|0|true
+BOOK|2406|The Last of the Mohicans|James Fenimore Cooper|0|true
+BOOK|2407|The Last of the Mohicans|James Fenimore Cooper|0|true
+BOOK|2408|The Last of the Mohicans|James Fenimore Cooper|0|true
+BOOK|2409|The Last of the Mohicans|James Fenimore Cooper|0|true
+BOOK|2410|The Last of the Mohicans|James Fenimore Cooper|0|true
+BOOK|2411|Tess of the d'Urbervilles|Thomas Hardy|0|true
+BOOK|2412|Tess of the d'Urbervilles|Thomas Hardy|0|true
+BOOK|2413|Tess of the d'Urbervilles|Thomas Hardy|0|true
+BOOK|2414|Tess of the d'Urbervilles|Thomas Hardy|0|true
+BOOK|2415|Tess of the d'Urbervilles|Thomas Hardy|0|true
+BOOK|2416|Tess of the d'Urbervilles|Thomas Hardy|0|true
+BOOK|2417|Tess of the d'Urbervilles|Thomas Hardy|0|true
+BOOK|2418|Tess of the d'Urbervilles|Thomas Hardy|0|true
+BOOK|2419|Tess of the d'Urbervilles|Thomas Hardy|0|true
+BOOK|2420|Tess of the d'Urbervilles|Thomas Hardy|0|true
+BOOK|2421|Tess of the d'Urbervilles|Thomas Hardy|0|true
+BOOK|2422|Tess of the d'Urbervilles|Thomas Hardy|0|true
+BOOK|2423|Tess of the d'Urbervilles|Thomas Hardy|0|true
+BOOK|2424|Tess of the d'Urbervilles|Thomas Hardy|0|true
+BOOK|2425|Tess of the d'Urbervilles|Thomas Hardy|0|true
+BOOK|2426|Tess of the d'Urbervilles|Thomas Hardy|0|true
+BOOK|2427|Harry Potter and the Sorcerer's Stone|J.K. Rowling|0|true
+BOOK|2428|Harry Potter and the Sorcerer's Stone|J.K. Rowling|0|true
+BOOK|2429|Harry Potter and the Sorcerer's Stone|J.K. Rowling|0|true
+BOOK|2430|Harry Potter and the Sorcerer's Stone|J.K. Rowling|0|true
+BOOK|2431|Harry Potter and the Sorcerer's Stone|J.K. Rowling|0|true
+BOOK|2432|Harry Potter and the Sorcerer's Stone|J.K. Rowling|0|true
+BOOK|2433|Harry Potter and the Sorcerer's Stone|J.K. Rowling|0|true
+BOOK|2434|Harry Potter and the Sorcerer's Stone|J.K. Rowling|0|true
+BOOK|2435|Harry Potter and the Sorcerer's Stone|J.K. Rowling|0|true
+BOOK|2436|Harry Potter and the Sorcerer's Stone|J.K. Rowling|0|true
+BOOK|2437|Harry Potter and the Sorcerer's Stone|J.K. Rowling|0|true
+BOOK|2438|Harry Potter and the Sorcerer's Stone|J.K. Rowling|0|true
+BOOK|2439|Harry Potter and the Sorcerer's Stone|J.K. Rowling|0|true
+BOOK|2440|Harry Potter and the Sorcerer's Stone|J.K. Rowling|0|true
+BOOK|2441|Harry Potter and the Sorcerer's Stone|J.K. Rowling|0|true
+BOOK|2442|Harry Potter and the Sorcerer's Stone|J.K. Rowling|0|true
+BOOK|2443|Harry Potter and the Sorcerer's Stone|J.K. Rowling|0|true
+BOOK|2444|Harry Potter and the Sorcerer's Stone|J.K. Rowling|0|true
+BOOK|2445|Harry Potter and the Sorcerer's Stone|J.K. Rowling|0|true
+BOOK|2446|Harry Potter and the Sorcerer's Stone|J.K. Rowling|0|true
+BOOK|2447|Harry Potter and the Sorcerer's Stone|J.K. Rowling|0|true
+BOOK|2448|Harry Potter and the Sorcerer's Stone|J.K. Rowling|0|true
+BOOK|2449|Harry Potter and the Sorcerer's Stone|J.K. Rowling|0|true
+BOOK|2450|Harry Potter and the Sorcerer's Stone|J.K. Rowling|0|true
+BOOK|2451|Harry Potter and the Sorcerer's Stone|J.K. Rowling|0|true
+BOOK|2452|Harry Potter and the Sorcerer's Stone|J.K. Rowling|0|true
+BOOK|2453|Harry Potter and the Sorcerer's Stone|J.K. Rowling|0|true
+BOOK|2454|Harry Potter and the Sorcerer's Stone|J.K. Rowling|0|true
+BOOK|2455|Harry Potter and the Sorcerer's Stone|J.K. Rowling|0|true
+BOOK|2456|Harry Potter and the Sorcerer's Stone|J.K. Rowling|0|true
+BOOK|2457|Harry Potter and the Sorcerer's Stone|J.K. Rowling|0|true
+BOOK|2458|Harry Potter and the Sorcerer's Stone|J.K. Rowling|0|true
+BOOK|2459|Harry Potter and the Sorcerer's Stone|J.K. Rowling|0|true
+BOOK|2460|Harry Potter and the Sorcerer's Stone|J.K. Rowling|0|true
+BOOK|2461|Harry Potter and the Sorcerer's Stone|J.K. Rowling|0|true
+BOOK|2462|Harry Potter and the Sorcerer's Stone|J.K. Rowling|0|true
+BOOK|2463|Harry Potter and the Sorcerer's Stone|J.K. Rowling|0|true
+BOOK|2464|Harry Potter and the Sorcerer's Stone|J.K. Rowling|0|true
+BOOK|2465|Harry Potter and the Sorcerer's Stone|J.K. Rowling|0|true
+BOOK|2466|Harry Potter and the Sorcerer's Stone|J.K. Rowling|0|true
+BOOK|2467|Harry Potter and the Sorcerer's Stone|J.K. Rowling|0|true
+BOOK|2468|Harry Potter and the Sorcerer's Stone|J.K. Rowling|0|true
+BOOK|2469|Harry Potter and the Sorcerer's Stone|J.K. Rowling|0|true
+BOOK|2470|Harry Potter and the Sorcerer's Stone|J.K. Rowling|0|true
+BOOK|2471|Harry Potter and the Sorcerer's Stone|J.K. Rowling|0|true
+BOOK|2472|Harry Potter and the Sorcerer's Stone|J.K. Rowling|0|true
+BOOK|2473|Harry Potter and the Sorcerer's Stone|J.K. Rowling|0|true
+BOOK|2474|Harry Potter and the Sorcerer's Stone|J.K. Rowling|0|true
+BOOK|2475|Harry Potter and the Sorcerer's Stone|J.K. Rowling|0|true
+BOOK|2476|Harry Potter and the Sorcerer's Stone|J.K. Rowling|0|true
+BOOK|2477|Harry Potter and the Sorcerer's Stone|J.K. Rowling|0|true
+BOOK|2478|Harry Potter and the Sorcerer's Stone|J.K. Rowling|0|true
+BOOK|2479|Heidi|Johanna Spyri|0|true
+BOOK|2480|Heidi|Johanna Spyri|0|true
+BOOK|2481|Heidi|Johanna Spyri|0|true
+BOOK|2482|Heidi|Johanna Spyri|0|true
+BOOK|2483|Heidi|Johanna Spyri|0|true
+BOOK|2484|Heidi|Johanna Spyri|0|true
+BOOK|2485|Heidi|Johanna Spyri|0|true
+BOOK|2486|Heidi|Johanna Spyri|0|true
+BOOK|2487|Heidi|Johanna Spyri|0|true
+BOOK|2488|Heidi|Johanna Spyri|0|true
+BOOK|2489|Heidi|Johanna Spyri|0|true
+BOOK|2490|Heidi|Johanna Spyri|0|true
+BOOK|2491|Heidi|Johanna Spyri|0|true
+BOOK|2492|Heidi|Johanna Spyri|0|true
+BOOK|2493|Heidi|Johanna Spyri|0|true
+BOOK|2494|Ulysses|James Joyce|0|true
+BOOK|2495|Ulysses|James Joyce|0|true
+BOOK|2496|Ulysses|James Joyce|0|true
+BOOK|2497|Ulysses|James Joyce|0|true
+BOOK|2498|Ulysses|James Joyce|0|true
+BOOK|2499|Ulysses|James Joyce|0|true
+BOOK|2500|Ulysses|James Joyce|0|true
+BOOK|2501|Ulysses|James Joyce|0|true
+BOOK|2502|Ulysses|James Joyce|0|true
+BOOK|2503|Ulysses|James Joyce|0|true
+BOOK|2504|Ulysses|James Joyce|0|true
+BOOK|2505|Ulysses|James Joyce|0|true
+BOOK|2506|Ulysses|James Joyce|0|true
+BOOK|2507|Ulysses|James Joyce|0|true
+BOOK|2508|Ulysses|James Joyce|0|true
+BOOK|2509|Ulysses|James Joyce|0|true
+BOOK|2510|Ulysses|James Joyce|0|true
+BOOK|2511|Ulysses|James Joyce|0|true
+BOOK|2512|Ulysses|James Joyce|0|true
+BOOK|2513|Ulysses|James Joyce|0|true
+BOOK|2514|Ulysses|James Joyce|0|true
+BOOK|2515|Ulysses|James Joyce|0|true
+BOOK|2516|Ulysses|James Joyce|0|true
+BOOK|2517|Ulysses|James Joyce|0|true
+BOOK|2518|Ulysses|James Joyce|0|true
+BOOK|2519|Ulysses|James Joyce|0|true
+BOOK|2520|Ulysses|James Joyce|0|true
+BOOK|2521|Ulysses|James Joyce|0|true
+BOOK|2522|Ulysses|James Joyce|0|true
+BOOK|2523|Ulysses|James Joyce|0|true
+BOOK|2524|Ulysses|James Joyce|0|true
+BOOK|2525|Ulysses|James Joyce|0|true
+BOOK|2526|Ulysses|James Joyce|0|true
+BOOK|2527|Ulysses|James Joyce|0|true
+BOOK|2528|Ulysses|James Joyce|0|true
+BOOK|2529|Ulysses|James Joyce|0|true
+BOOK|2530|Ulysses|James Joyce|0|true
+BOOK|2531|Ulysses|James Joyce|0|true
+BOOK|2532|Ulysses|James Joyce|0|true
+BOOK|2533|Ulysses|James Joyce|0|true
+BOOK|2534|Ulysses|James Joyce|0|true
+BOOK|2535|Ulysses|James Joyce|0|true
+BOOK|2536|Ulysses|James Joyce|0|true
+BOOK|2537|Ulysses|James Joyce|0|true
+BOOK|2538|Ulysses|James Joyce|0|true
+BOOK|2539|Ulysses|James Joyce|0|true
+BOOK|2540|Ulysses|James Joyce|0|true
+BOOK|2541|Ulysses|James Joyce|0|true
+BOOK|2542|Ulysses|James Joyce|0|true
+BOOK|2543|Ulysses|James Joyce|0|true
+BOOK|2544|Ulysses|James Joyce|0|true
+BOOK|2545|Ulysses|James Joyce|0|true
+BOOK|2546|Ulysses|James Joyce|0|true
+BOOK|2547|Ulysses|James Joyce|0|true
+BOOK|2548|Ulysses|James Joyce|0|true
+BOOK|2549|The Complete Sherlock Holmes|Arthur Conan Doyle|0|true
+BOOK|2550|The Complete Sherlock Holmes|Arthur Conan Doyle|0|true
+BOOK|2551|The Complete Sherlock Holmes|Arthur Conan Doyle|0|true
+BOOK|2552|The Complete Sherlock Holmes|Arthur Conan Doyle|0|true
+BOOK|2553|The Complete Sherlock Holmes|Arthur Conan Doyle|0|true
+BOOK|2554|The Complete Sherlock Holmes|Arthur Conan Doyle|0|true
+BOOK|2555|The Complete Sherlock Holmes|Arthur Conan Doyle|0|true
+BOOK|2556|The Complete Sherlock Holmes|Arthur Conan Doyle|0|true
+BOOK|2557|The Complete Sherlock Holmes|Arthur Conan Doyle|0|true
+BOOK|2558|The Complete Sherlock Holmes|Arthur Conan Doyle|0|true
+BOOK|2559|The Complete Sherlock Holmes|Arthur Conan Doyle|0|true
+BOOK|2560|The Complete Sherlock Holmes|Arthur Conan Doyle|0|true
+BOOK|2561|The Complete Sherlock Holmes|Arthur Conan Doyle|0|true
+BOOK|2562|The Complete Sherlock Holmes|Arthur Conan Doyle|0|true
+BOOK|2563|The Complete Sherlock Holmes|Arthur Conan Doyle|0|true
+BOOK|2564|The Complete Sherlock Holmes|Arthur Conan Doyle|0|true
+BOOK|2565|The Complete Sherlock Holmes|Arthur Conan Doyle|0|true
+BOOK|2566|The Complete Sherlock Holmes|Arthur Conan Doyle|0|true
+BOOK|2567|The Complete Sherlock Holmes|Arthur Conan Doyle|0|true
+BOOK|2568|The Complete Sherlock Holmes|Arthur Conan Doyle|0|true
+BOOK|2569|The Complete Sherlock Holmes|Arthur Conan Doyle|0|true
+BOOK|2570|The Complete Sherlock Holmes|Arthur Conan Doyle|0|true
+BOOK|2571|The Count of Monte Cristo|Alexandre Dumas|0|true
+BOOK|2572|The Count of Monte Cristo|Alexandre Dumas|0|true
+BOOK|2573|The Count of Monte Cristo|Alexandre Dumas|0|true
+BOOK|2574|The Count of Monte Cristo|Alexandre Dumas|0|true
+BOOK|2575|The Count of Monte Cristo|Alexandre Dumas|0|true
+BOOK|2576|The Count of Monte Cristo|Alexandre Dumas|0|true
+BOOK|2577|The Count of Monte Cristo|Alexandre Dumas|0|true
+BOOK|2578|The Count of Monte Cristo|Alexandre Dumas|0|true
+BOOK|2579|The Count of Monte Cristo|Alexandre Dumas|0|true
+BOOK|2580|The Count of Monte Cristo|Alexandre Dumas|0|true
+BOOK|2581|The Count of Monte Cristo|Alexandre Dumas|0|true
+BOOK|2582|The Count of Monte Cristo|Alexandre Dumas|0|true
+BOOK|2583|The Count of Monte Cristo|Alexandre Dumas|0|true
+BOOK|2584|The Count of Monte Cristo|Alexandre Dumas|0|true
+BOOK|2585|The Count of Monte Cristo|Alexandre Dumas|0|true
+BOOK|2586|The Count of Monte Cristo|Alexandre Dumas|0|true
+BOOK|2587|The Count of Monte Cristo|Alexandre Dumas|0|true
+BOOK|2588|The Count of Monte Cristo|Alexandre Dumas|0|true
+BOOK|2589|The Count of Monte Cristo|Alexandre Dumas|0|true
+BOOK|2590|The Count of Monte Cristo|Alexandre Dumas|0|true
+BOOK|2591|The Count of Monte Cristo|Alexandre Dumas|0|true
+BOOK|2592|The Count of Monte Cristo|Alexandre Dumas|0|true
+BOOK|2593|The Count of Monte Cristo|Alexandre Dumas|0|true
+BOOK|2594|The Count of Monte Cristo|Alexandre Dumas|0|true
+BOOK|2595|The Count of Monte Cristo|Alexandre Dumas|0|true
+BOOK|2596|The Old Man and the Sea|Ernest Hemingway|0|true
+BOOK|2597|The Old Man and the Sea|Ernest Hemingway|0|true
+BOOK|2598|The Old Man and the Sea|Ernest Hemingway|0|true
+BOOK|2599|The Old Man and the Sea|Ernest Hemingway|0|true
+BOOK|2600|The Old Man and the Sea|Ernest Hemingway|0|true
+BOOK|2601|The Old Man and the Sea|Ernest Hemingway|0|true
+BOOK|2602|The Old Man and the Sea|Ernest Hemingway|0|true
+BOOK|2603|The Old Man and the Sea|Ernest Hemingway|0|true
+BOOK|2604|The Old Man and the Sea|Ernest Hemingway|0|true
+BOOK|2605|The Old Man and the Sea|Ernest Hemingway|0|true
+BOOK|2606|The Old Man and the Sea|Ernest Hemingway|0|true
+BOOK|2607|The Old Man and the Sea|Ernest Hemingway|0|true
+BOOK|2608|The Old Man and the Sea|Ernest Hemingway|0|true
+BOOK|2609|The Old Man and the Sea|Ernest Hemingway|0|true
+BOOK|2610|The Old Man and the Sea|Ernest Hemingway|0|true
+BOOK|2611|The Old Man and the Sea|Ernest Hemingway|0|true
+BOOK|2612|The Old Man and the Sea|Ernest Hemingway|0|true
+BOOK|2613|The Old Man and the Sea|Ernest Hemingway|0|true
+BOOK|2614|The Old Man and the Sea|Ernest Hemingway|0|true
+BOOK|2615|The Old Man and the Sea|Ernest Hemingway|0|true
+BOOK|2616|The Old Man and the Sea|Ernest Hemingway|0|true
+BOOK|2617|The Old Man and the Sea|Ernest Hemingway|0|true
+BOOK|2618|The Old Man and the Sea|Ernest Hemingway|0|true
+BOOK|2619|The Old Man and the Sea|Ernest Hemingway|0|true
+BOOK|2620|The Old Man and the Sea|Ernest Hemingway|0|true
+BOOK|2621|The Old Man and the Sea|Ernest Hemingway|0|true
+BOOK|2622|The Old Man and the Sea|Ernest Hemingway|0|true
+BOOK|2623|The Old Man and the Sea|Ernest Hemingway|0|true
+BOOK|2624|The Old Man and the Sea|Ernest Hemingway|0|true
+BOOK|2625|The Old Man and the Sea|Ernest Hemingway|0|true
+BOOK|2626|The Old Man and the Sea|Ernest Hemingway|0|true
+BOOK|2627|The Old Man and the Sea|Ernest Hemingway|0|true
+BOOK|2628|The Old Man and the Sea|Ernest Hemingway|0|true
+BOOK|2629|The Old Man and the Sea|Ernest Hemingway|0|true
+BOOK|2630|The Old Man and the Sea|Ernest Hemingway|0|true
+BOOK|2631|The Old Man and the Sea|Ernest Hemingway|0|true
+BOOK|2632|The Old Man and the Sea|Ernest Hemingway|0|true
+BOOK|2633|The Old Man and the Sea|Ernest Hemingway|0|true
+BOOK|2634|The Old Man and the Sea|Ernest Hemingway|0|true
+BOOK|2635|The Old Man and the Sea|Ernest Hemingway|0|true
+BOOK|2636|The Lion, the Witch, and the Wardrobe|C.S. Lewis|0|true
+BOOK|2637|The Lion, the Witch, and the Wardrobe|C.S. Lewis|0|true
+BOOK|2638|The Lion, the Witch, and the Wardrobe|C.S. Lewis|0|true
+BOOK|2639|The Lion, the Witch, and the Wardrobe|C.S. Lewis|0|true
+BOOK|2640|The Lion, the Witch, and the Wardrobe|C.S. Lewis|0|true
+BOOK|2641|The Lion, the Witch, and the Wardrobe|C.S. Lewis|0|true
+BOOK|2642|The Lion, the Witch, and the Wardrobe|C.S. Lewis|0|true
+BOOK|2643|The Lion, the Witch, and the Wardrobe|C.S. Lewis|0|true
+BOOK|2644|The Lion, the Witch, and the Wardrobe|C.S. Lewis|0|true
+BOOK|2645|The Lion, the Witch, and the Wardrobe|C.S. Lewis|0|true
+BOOK|2646|The Lion, the Witch, and the Wardrobe|C.S. Lewis|0|true
+BOOK|2647|The Lion, the Witch, and the Wardrobe|C.S. Lewis|0|true
+BOOK|2648|The Lion, the Witch, and the Wardrobe|C.S. Lewis|0|true
+BOOK|2649|The Lion, the Witch, and the Wardrobe|C.S. Lewis|0|true
+BOOK|2650|The Lion, the Witch, and the Wardrobe|C.S. Lewis|0|true
+BOOK|2651|The Lion, the Witch, and the Wardrobe|C.S. Lewis|0|true
+BOOK|2652|The Lion, the Witch, and the Wardrobe|C.S. Lewis|0|true
+BOOK|2653|The Lion, the Witch, and the Wardrobe|C.S. Lewis|0|true
+BOOK|2654|The Lion, the Witch, and the Wardrobe|C.S. Lewis|0|true
+BOOK|2655|The Lion, the Witch, and the Wardrobe|C.S. Lewis|0|true
+BOOK|2656|The Lion, the Witch, and the Wardrobe|C.S. Lewis|0|true
+BOOK|2657|The Lion, the Witch, and the Wardrobe|C.S. Lewis|0|true
+BOOK|2658|The Lion, the Witch, and the Wardrobe|C.S. Lewis|0|true
+BOOK|2659|The Lion, the Witch, and the Wardrobe|C.S. Lewis|0|true
+BOOK|2660|The Lion, the Witch, and the Wardrobe|C.S. Lewis|0|true
+BOOK|2661|The Lion, the Witch, and the Wardrobe|C.S. Lewis|0|true
+BOOK|2662|The Lion, the Witch, and the Wardrobe|C.S. Lewis|0|true
+BOOK|2663|The Lion, the Witch, and the Wardrobe|C.S. Lewis|0|true
+BOOK|2664|The Lion, the Witch, and the Wardrobe|C.S. Lewis|0|true
+BOOK|2665|The Lion, the Witch, and the Wardrobe|C.S. Lewis|0|true
+BOOK|2666|The Lion, the Witch, and the Wardrobe|C.S. Lewis|0|true
+BOOK|2667|The Lion, the Witch, and the Wardrobe|C.S. Lewis|0|true
+BOOK|2668|The Lion, the Witch, and the Wardrobe|C.S. Lewis|0|true
+BOOK|2669|The Lion, the Witch, and the Wardrobe|C.S. Lewis|0|true
+BOOK|2670|The Lion, the Witch, and the Wardrobe|C.S. Lewis|0|true
+BOOK|2671|The Lion, the Witch, and the Wardrobe|C.S. Lewis|0|true
+BOOK|2672|The Lion, the Witch, and the Wardrobe|C.S. Lewis|0|true
+BOOK|2673|The Lion, the Witch, and the Wardrobe|C.S. Lewis|0|true
+BOOK|2674|The Lion, the Witch, and the Wardrobe|C.S. Lewis|0|true
+BOOK|2675|The Lion, the Witch, and the Wardrobe|C.S. Lewis|0|true
+BOOK|2676|The Lion, the Witch, and the Wardrobe|C.S. Lewis|0|true
+BOOK|2677|The Lion, the Witch, and the Wardrobe|C.S. Lewis|0|true
+BOOK|2678|The Lion, the Witch, and the Wardrobe|C.S. Lewis|0|true
+BOOK|2679|The Lion, the Witch, and the Wardrobe|C.S. Lewis|0|true
+BOOK|2680|The Lion, the Witch, and the Wardrobe|C.S. Lewis|0|true
+BOOK|2681|The Lion, the Witch, and the Wardrobe|C.S. Lewis|0|true
+BOOK|2682|The Lion, the Witch, and the Wardrobe|C.S. Lewis|0|true
+BOOK|2683|The Lion, the Witch, and the Wardrobe|C.S. Lewis|0|true
+BOOK|2684|The Lion, the Witch, and the Wardrobe|C.S. Lewis|0|true
+BOOK|2685|The Lion, the Witch, and the Wardrobe|C.S. Lewis|0|true
+BOOK|2686|The Lion, the Witch, and the Wardrobe|C.S. Lewis|0|true
+BOOK|2687|The Lion, the Witch, and the Wardrobe|C.S. Lewis|0|true
+BOOK|2688|The Hunchback of Notre Dame|Victor Hugo|0|true
+BOOK|2689|The Hunchback of Notre Dame|Victor Hugo|0|true
+BOOK|2690|The Hunchback of Notre Dame|Victor Hugo|0|true
+BOOK|2691|The Hunchback of Notre Dame|Victor Hugo|0|true
+BOOK|2692|The Hunchback of Notre Dame|Victor Hugo|0|true
+BOOK|2693|The Hunchback of Notre Dame|Victor Hugo|0|true
+BOOK|2694|The Hunchback of Notre Dame|Victor Hugo|0|true
+BOOK|2695|The Hunchback of Notre Dame|Victor Hugo|0|true
+BOOK|2696|The Hunchback of Notre Dame|Victor Hugo|0|true
+BOOK|2697|The Hunchback of Notre Dame|Victor Hugo|0|true
+BOOK|2698|The Hunchback of Notre Dame|Victor Hugo|0|true
+BOOK|2699|The Hunchback of Notre Dame|Victor Hugo|0|true
+BOOK|2700|The Hunchback of Notre Dame|Victor Hugo|0|true
+BOOK|2701|The Hunchback of Notre Dame|Victor Hugo|0|true
+BOOK|2702|The Hunchback of Notre Dame|Victor Hugo|0|true
+BOOK|2703|The Hunchback of Notre Dame|Victor Hugo|0|true
+BOOK|2704|The Hunchback of Notre Dame|Victor Hugo|0|true
+BOOK|2705|The Hunchback of Notre Dame|Victor Hugo|0|true
+BOOK|2706|The Hunchback of Notre Dame|Victor Hugo|0|true
+BOOK|2707|The Hunchback of Notre Dame|Victor Hugo|0|true
+BOOK|2708|The Hunchback of Notre Dame|Victor Hugo|0|true
+BOOK|2709|The Hunchback of Notre Dame|Victor Hugo|0|true
+BOOK|2710|The Hunchback of Notre Dame|Victor Hugo|0|true
+BOOK|2711|The Hunchback of Notre Dame|Victor Hugo|0|true
+BOOK|2712|The Hunchback of Notre Dame|Victor Hugo|0|true
+BOOK|2713|The Hunchback of Notre Dame|Victor Hugo|0|true
+BOOK|2714|The Hunchback of Notre Dame|Victor Hugo|0|true
+BOOK|2715|The Hunchback of Notre Dame|Victor Hugo|0|true
+BOOK|2716|The Hunchback of Notre Dame|Victor Hugo|0|true
+BOOK|2717|The Hunchback of Notre Dame|Victor Hugo|0|true
+BOOK|2718|The Hunchback of Notre Dame|Victor Hugo|0|true
+BOOK|2719|The Hunchback of Notre Dame|Victor Hugo|0|true
+BOOK|2720|The Hunchback of Notre Dame|Victor Hugo|0|true
+BOOK|2721|The Hunchback of Notre Dame|Victor Hugo|0|true
+BOOK|2722|The Hunchback of Notre Dame|Victor Hugo|0|true
+BOOK|2723|The Hunchback of Notre Dame|Victor Hugo|0|true
+BOOK|2724|The Hunchback of Notre Dame|Victor Hugo|0|true
+BOOK|2725|The Hunchback of Notre Dame|Victor Hugo|0|true
+BOOK|2726|The Hunchback of Notre Dame|Victor Hugo|0|true
+BOOK|2727|The Hunchback of Notre Dame|Victor Hugo|0|true
+BOOK|2728|The Hunchback of Notre Dame|Victor Hugo|0|true
+BOOK|2729|The Hunchback of Notre Dame|Victor Hugo|0|true
+BOOK|2730|The Hunchback of Notre Dame|Victor Hugo|0|true
+BOOK|2731|The Hunchback of Notre Dame|Victor Hugo|0|true
+BOOK|2732|The Hunchback of Notre Dame|Victor Hugo|0|true
+BOOK|2733|The Hunchback of Notre Dame|Victor Hugo|0|true
+BOOK|2734|The Hunchback of Notre Dame|Victor Hugo|0|true
+BOOK|2735|The Hunchback of Notre Dame|Victor Hugo|0|true
+BOOK|2736|The Hunchback of Notre Dame|Victor Hugo|0|true
+BOOK|2737|The Hunchback of Notre Dame|Victor Hugo|0|true
+BOOK|2738|The Hunchback of Notre Dame|Victor Hugo|0|true
+BOOK|2739|The Hunchback of Notre Dame|Victor Hugo|0|true
+BOOK|2740|The Hunchback of Notre Dame|Victor Hugo|0|true
+BOOK|2741|The Hunchback of Notre Dame|Victor Hugo|0|true
+BOOK|2742|The Hunchback of Notre Dame|Victor Hugo|0|true
+BOOK|2743|Pinocchio|Carlo Collodi|0|true
+BOOK|2744|Pinocchio|Carlo Collodi|0|true
+BOOK|2745|Pinocchio|Carlo Collodi|0|true
+BOOK|2746|Pinocchio|Carlo Collodi|0|true
+BOOK|2747|Pinocchio|Carlo Collodi|0|true
+BOOK|2748|Pinocchio|Carlo Collodi|0|true
+BOOK|2749|Pinocchio|Carlo Collodi|0|true
+BOOK|2750|Pinocchio|Carlo Collodi|0|true
+BOOK|2751|Pinocchio|Carlo Collodi|0|true
+BOOK|2752|Pinocchio|Carlo Collodi|0|true
+BOOK|2753|Pinocchio|Carlo Collodi|0|true
+BOOK|2754|Pinocchio|Carlo Collodi|0|true
+BOOK|2755|Pinocchio|Carlo Collodi|0|true
+BOOK|2756|Pinocchio|Carlo Collodi|0|true
+BOOK|2757|Pinocchio|Carlo Collodi|0|true
+BOOK|2758|Pinocchio|Carlo Collodi|0|true
+BOOK|2759|Pinocchio|Carlo Collodi|0|true
+BOOK|2760|Pinocchio|Carlo Collodi|0|true
+BOOK|2761|Pinocchio|Carlo Collodi|0|true
+BOOK|2762|Pinocchio|Carlo Collodi|0|true
+BOOK|2763|Pinocchio|Carlo Collodi|0|true
+BOOK|2764|Pinocchio|Carlo Collodi|0|true
+BOOK|2765|Pinocchio|Carlo Collodi|0|true
+BOOK|2766|Pinocchio|Carlo Collodi|0|true
+BOOK|2767|Pinocchio|Carlo Collodi|0|true
+BOOK|2768|Pinocchio|Carlo Collodi|0|true
+BOOK|2769|Pinocchio|Carlo Collodi|0|true
+BOOK|2770|Pinocchio|Carlo Collodi|0|true
+BOOK|2771|Pinocchio|Carlo Collodi|0|true
+BOOK|2772|Pinocchio|Carlo Collodi|0|true
+BOOK|2773|Pinocchio|Carlo Collodi|0|true
+BOOK|2774|Pinocchio|Carlo Collodi|0|true
+BOOK|2775|Pinocchio|Carlo Collodi|0|true
+BOOK|2776|Pinocchio|Carlo Collodi|0|true
+BOOK|2777|Pinocchio|Carlo Collodi|0|true
+BOOK|2778|Pinocchio|Carlo Collodi|0|true
+BOOK|2779|Pinocchio|Carlo Collodi|0|true
+BOOK|2780|Pinocchio|Carlo Collodi|0|true
+BOOK|2781|Pinocchio|Carlo Collodi|0|true
+BOOK|2782|Pinocchio|Carlo Collodi|0|true
+BOOK|2783|Pinocchio|Carlo Collodi|0|true
+BOOK|2784|Pinocchio|Carlo Collodi|0|true
+BOOK|2785|Pinocchio|Carlo Collodi|0|true
+BOOK|2786|Pinocchio|Carlo Collodi|0|true
+BOOK|2787|Pinocchio|Carlo Collodi|0|true
+BOOK|2788|Pinocchio|Carlo Collodi|0|true
+BOOK|2789|Pinocchio|Carlo Collodi|0|true
+BOOK|2790|One Hundred Years of Solitude|Gabriel García Márquez|0|true
+BOOK|2791|One Hundred Years of Solitude|Gabriel García Márquez|0|true
+BOOK|2792|One Hundred Years of Solitude|Gabriel García Márquez|0|true
+BOOK|2793|One Hundred Years of Solitude|Gabriel García Márquez|0|true
+BOOK|2794|One Hundred Years of Solitude|Gabriel García Márquez|0|true
+BOOK|2795|One Hundred Years of Solitude|Gabriel García Márquez|0|true
+BOOK|2796|One Hundred Years of Solitude|Gabriel García Márquez|0|true
+BOOK|2797|One Hundred Years of Solitude|Gabriel García Márquez|0|true
+BOOK|2798|One Hundred Years of Solitude|Gabriel García Márquez|0|true
+BOOK|2799|One Hundred Years of Solitude|Gabriel García Márquez|0|true
+BOOK|2800|One Hundred Years of Solitude|Gabriel García Márquez|0|true
+BOOK|2801|One Hundred Years of Solitude|Gabriel García Márquez|0|true
+BOOK|2802|One Hundred Years of Solitude|Gabriel García Márquez|0|true
+BOOK|2803|One Hundred Years of Solitude|Gabriel García Márquez|0|true
+BOOK|2804|One Hundred Years of Solitude|Gabriel García Márquez|0|true
+BOOK|2805|One Hundred Years of Solitude|Gabriel García Márquez|0|true
+BOOK|2806|One Hundred Years of Solitude|Gabriel García Márquez|0|true
+BOOK|2807|One Hundred Years of Solitude|Gabriel García Márquez|0|true
+BOOK|2808|One Hundred Years of Solitude|Gabriel García Márquez|0|true
+BOOK|2809|One Hundred Years of Solitude|Gabriel García Márquez|0|true
+BOOK|2810|One Hundred Years of Solitude|Gabriel García Márquez|0|true
+BOOK|2811|One Hundred Years of Solitude|Gabriel García Márquez|0|true
+BOOK|2812|One Hundred Years of Solitude|Gabriel García Márquez|0|true
+BOOK|2813|One Hundred Years of Solitude|Gabriel García Márquez|0|true
+BOOK|2814|One Hundred Years of Solitude|Gabriel García Márquez|0|true
+BOOK|2815|One Hundred Years of Solitude|Gabriel García Márquez|0|true
+BOOK|2816|One Hundred Years of Solitude|Gabriel García Márquez|0|true
+BOOK|2817|One Hundred Years of Solitude|Gabriel García Márquez|0|true
+BOOK|2818|One Hundred Years of Solitude|Gabriel García Márquez|0|true
+BOOK|2819|One Hundred Years of Solitude|Gabriel García Márquez|0|true
+BOOK|2820|One Hundred Years of Solitude|Gabriel García Márquez|0|true
+BOOK|2821|One Hundred Years of Solitude|Gabriel García Márquez|0|true
+BOOK|2822|One Hundred Years of Solitude|Gabriel García Márquez|0|true
+BOOK|2823|One Hundred Years of Solitude|Gabriel García Márquez|0|true
+BOOK|2824|Ivanhoe|Walter Scott|0|true
+BOOK|2825|Ivanhoe|Walter Scott|0|true
+BOOK|2826|Ivanhoe|Walter Scott|0|true
+BOOK|2827|Ivanhoe|Walter Scott|0|true
+BOOK|2828|Ivanhoe|Walter Scott|0|true
+BOOK|2829|Ivanhoe|Walter Scott|0|true
+BOOK|2830|Ivanhoe|Walter Scott|0|true
+BOOK|2831|Ivanhoe|Walter Scott|0|true
+BOOK|2832|Ivanhoe|Walter Scott|0|true
+BOOK|2833|Ivanhoe|Walter Scott|0|true
+BOOK|2834|Ivanhoe|Walter Scott|0|true
+BOOK|2835|Ivanhoe|Walter Scott|0|true
+BOOK|2836|Ivanhoe|Walter Scott|0|true
+BOOK|2837|Ivanhoe|Walter Scott|0|true
+BOOK|2838|Ivanhoe|Walter Scott|0|true
+BOOK|2839|Ivanhoe|Walter Scott|0|true
+BOOK|2840|Ivanhoe|Walter Scott|0|true
+BOOK|2841|Ivanhoe|Walter Scott|0|true
+BOOK|2842|Ivanhoe|Walter Scott|0|true
+BOOK|2843|Ivanhoe|Walter Scott|0|true
+BOOK|2844|The Red Badge of Courage|Stephen Crane|0|true
+BOOK|2845|The Red Badge of Courage|Stephen Crane|0|true
+BOOK|2846|The Red Badge of Courage|Stephen Crane|0|true
+BOOK|2847|The Red Badge of Courage|Stephen Crane|0|true
+BOOK|2848|The Red Badge of Courage|Stephen Crane|0|true
+BOOK|2849|The Red Badge of Courage|Stephen Crane|0|true
+BOOK|2850|The Red Badge of Courage|Stephen Crane|0|true
+BOOK|2851|The Red Badge of Courage|Stephen Crane|0|true
+BOOK|2852|The Red Badge of Courage|Stephen Crane|0|true
+BOOK|2853|The Red Badge of Courage|Stephen Crane|0|true
+BOOK|2854|The Red Badge of Courage|Stephen Crane|0|true
+BOOK|2855|The Red Badge of Courage|Stephen Crane|0|true
+BOOK|2856|The Red Badge of Courage|Stephen Crane|0|true
+BOOK|2857|The Red Badge of Courage|Stephen Crane|0|true
+BOOK|2858|The Red Badge of Courage|Stephen Crane|0|true
+BOOK|2859|The Red Badge of Courage|Stephen Crane|0|true
+BOOK|2860|The Red Badge of Courage|Stephen Crane|0|true
+BOOK|2861|The Red Badge of Courage|Stephen Crane|0|true
+BOOK|2862|The Red Badge of Courage|Stephen Crane|0|true
+BOOK|2863|The Red Badge of Courage|Stephen Crane|0|true
+BOOK|2864|The Red Badge of Courage|Stephen Crane|0|true
+BOOK|2865|The Red Badge of Courage|Stephen Crane|0|true
+BOOK|2866|The Red Badge of Courage|Stephen Crane|0|true
+BOOK|2867|The Red Badge of Courage|Stephen Crane|0|true
+BOOK|2868|The Red Badge of Courage|Stephen Crane|0|true
+BOOK|2869|Anne of Green Gables|L.M. Montgomery|0|true
+BOOK|2870|Anne of Green Gables|L.M. Montgomery|0|true
+BOOK|2871|Anne of Green Gables|L.M. Montgomery|0|true
+BOOK|2872|Anne of Green Gables|L.M. Montgomery|0|true
+BOOK|2873|Anne of Green Gables|L.M. Montgomery|0|true
+BOOK|2874|Anne of Green Gables|L.M. Montgomery|0|true
+BOOK|2875|Anne of Green Gables|L.M. Montgomery|0|true
+BOOK|2876|Anne of Green Gables|L.M. Montgomery|0|true
+BOOK|2877|Anne of Green Gables|L.M. Montgomery|0|true
+BOOK|2878|Anne of Green Gables|L.M. Montgomery|0|true
+BOOK|2879|Anne of Green Gables|L.M. Montgomery|0|true
+BOOK|2880|Anne of Green Gables|L.M. Montgomery|0|true
+BOOK|2881|Anne of Green Gables|L.M. Montgomery|0|true
+BOOK|2882|Anne of Green Gables|L.M. Montgomery|0|true
+BOOK|2883|Anne of Green Gables|L.M. Montgomery|0|true
+BOOK|2884|Black Beauty|Anna Sewell|0|true
+BOOK|2885|Black Beauty|Anna Sewell|0|true
+BOOK|2886|Black Beauty|Anna Sewell|0|true
+BOOK|2887|Black Beauty|Anna Sewell|0|true
+BOOK|2888|Black Beauty|Anna Sewell|0|true
+BOOK|2889|Black Beauty|Anna Sewell|0|true
+BOOK|2890|Black Beauty|Anna Sewell|0|true
+BOOK|2891|Black Beauty|Anna Sewell|0|true
+BOOK|2892|Black Beauty|Anna Sewell|0|true
+BOOK|2893|Black Beauty|Anna Sewell|0|true
+BOOK|2894|Black Beauty|Anna Sewell|0|true
+BOOK|2895|Black Beauty|Anna Sewell|0|true
+BOOK|2896|Black Beauty|Anna Sewell|0|true
+BOOK|2897|Black Beauty|Anna Sewell|0|true
+BOOK|2898|Black Beauty|Anna Sewell|0|true
+BOOK|2899|Black Beauty|Anna Sewell|0|true
+BOOK|2900|Black Beauty|Anna Sewell|0|true
+BOOK|2901|Black Beauty|Anna Sewell|0|true
+BOOK|2902|Black Beauty|Anna Sewell|0|true
+BOOK|2903|Black Beauty|Anna Sewell|0|true
+BOOK|2904|Black Beauty|Anna Sewell|0|true
+BOOK|2905|Black Beauty|Anna Sewell|0|true
+BOOK|2906|Black Beauty|Anna Sewell|0|true
+BOOK|2907|Black Beauty|Anna Sewell|0|true
+BOOK|2908|Black Beauty|Anna Sewell|0|true
+BOOK|2909|Black Beauty|Anna Sewell|0|true
+BOOK|2910|Black Beauty|Anna Sewell|0|true
+BOOK|2911|Black Beauty|Anna Sewell|0|true
+BOOK|2912|Black Beauty|Anna Sewell|0|true
+BOOK|2913|Black Beauty|Anna Sewell|0|true
+BOOK|2914|Black Beauty|Anna Sewell|0|true
+BOOK|2915|Black Beauty|Anna Sewell|0|true
+BOOK|2916|Black Beauty|Anna Sewell|0|true
+BOOK|2917|Black Beauty|Anna Sewell|0|true
+BOOK|2918|Black Beauty|Anna Sewell|0|true
+BOOK|2919|Black Beauty|Anna Sewell|0|true
+BOOK|2920|Peter Pan|J.M. Barrie|0|true
+BOOK|2921|Peter Pan|J.M. Barrie|0|true
+BOOK|2922|Peter Pan|J.M. Barrie|0|true
+BOOK|2923|Peter Pan|J.M. Barrie|0|true
+BOOK|2924|Peter Pan|J.M. Barrie|0|true
+BOOK|2925|Peter Pan|J.M. Barrie|0|true
+BOOK|2926|Peter Pan|J.M. Barrie|0|true
+BOOK|2927|Peter Pan|J.M. Barrie|0|true
+BOOK|2928|Peter Pan|J.M. Barrie|0|true
+BOOK|2929|Peter Pan|J.M. Barrie|0|true
+BOOK|2930|A Farewell to Arms|Ernest Hemingway|0|true
+BOOK|2931|A Farewell to Arms|Ernest Hemingway|0|true
+BOOK|2932|A Farewell to Arms|Ernest Hemingway|0|true
+BOOK|2933|A Farewell to Arms|Ernest Hemingway|0|true
+BOOK|2934|A Farewell to Arms|Ernest Hemingway|0|true
+BOOK|2935|A Farewell to Arms|Ernest Hemingway|0|true
+BOOK|2936|A Farewell to Arms|Ernest Hemingway|0|true
+BOOK|2937|A Farewell to Arms|Ernest Hemingway|0|true
+BOOK|2938|A Farewell to Arms|Ernest Hemingway|0|true
+BOOK|2939|A Farewell to Arms|Ernest Hemingway|0|true
+BOOK|2940|A Farewell to Arms|Ernest Hemingway|0|true
+BOOK|2941|A Farewell to Arms|Ernest Hemingway|0|true
+BOOK|2942|A Farewell to Arms|Ernest Hemingway|0|true
+BOOK|2943|A Farewell to Arms|Ernest Hemingway|0|true
+BOOK|2944|A Farewell to Arms|Ernest Hemingway|0|true
+BOOK|2945|A Farewell to Arms|Ernest Hemingway|0|true
+BOOK|2946|A Farewell to Arms|Ernest Hemingway|0|true
+BOOK|2947|A Farewell to Arms|Ernest Hemingway|0|true
+BOOK|2948|A Farewell to Arms|Ernest Hemingway|0|true
+BOOK|2949|A Farewell to Arms|Ernest Hemingway|0|true
+BOOK|2950|A Farewell to Arms|Ernest Hemingway|0|true
+BOOK|2951|A Farewell to Arms|Ernest Hemingway|0|true
+BOOK|2952|A Farewell to Arms|Ernest Hemingway|0|true
+BOOK|2953|A Farewell to Arms|Ernest Hemingway|0|true
+BOOK|2954|A Farewell to Arms|Ernest Hemingway|0|true
+BOOK|2955|A Farewell to Arms|Ernest Hemingway|0|true
+BOOK|2956|A Farewell to Arms|Ernest Hemingway|0|true
+BOOK|2957|A Farewell to Arms|Ernest Hemingway|0|true
+BOOK|2958|A Farewell to Arms|Ernest Hemingway|0|true
+BOOK|2959|A Farewell to Arms|Ernest Hemingway|0|true
+BOOK|2960|A Farewell to Arms|Ernest Hemingway|0|true
+BOOK|2961|A Farewell to Arms|Ernest Hemingway|0|true
+BOOK|2962|A Farewell to Arms|Ernest Hemingway|0|true
+BOOK|2963|A Farewell to Arms|Ernest Hemingway|0|true
+BOOK|2964|The House of the Seven Gables|Nathaniel Hawthorne|0|true
+BOOK|2965|The House of the Seven Gables|Nathaniel Hawthorne|0|true
+BOOK|2966|The House of the Seven Gables|Nathaniel Hawthorne|0|true
+BOOK|2967|The House of the Seven Gables|Nathaniel Hawthorne|0|true
+BOOK|2968|The House of the Seven Gables|Nathaniel Hawthorne|0|true
+BOOK|2969|The House of the Seven Gables|Nathaniel Hawthorne|0|true
+BOOK|2970|The House of the Seven Gables|Nathaniel Hawthorne|0|true
+BOOK|2971|The House of the Seven Gables|Nathaniel Hawthorne|0|true
+BOOK|2972|The House of the Seven Gables|Nathaniel Hawthorne|0|true
+BOOK|2973|The House of the Seven Gables|Nathaniel Hawthorne|0|true
+BOOK|2974|Lord of the Flies|William Golding|0|true
+BOOK|2975|Lord of the Flies|William Golding|0|true
+BOOK|2976|Lord of the Flies|William Golding|0|true
+BOOK|2977|Lord of the Flies|William Golding|0|true
+BOOK|2978|Lord of the Flies|William Golding|0|true
+BOOK|2979|Lord of the Flies|William Golding|0|true
+BOOK|2980|Lord of the Flies|William Golding|0|true
+BOOK|2981|Lord of the Flies|William Golding|0|true
+BOOK|2982|Lord of the Flies|William Golding|0|true
+BOOK|2983|Lord of the Flies|William Golding|0|true
+BOOK|2984|Lord of the Flies|William Golding|0|true
+BOOK|2985|Lord of the Flies|William Golding|0|true
+BOOK|2986|Lord of the Flies|William Golding|0|true
+BOOK|2987|Lord of the Flies|William Golding|0|true
+BOOK|2988|Lord of the Flies|William Golding|0|true
+BOOK|2989|Lord of the Flies|William Golding|0|true
+BOOK|2990|Lord of the Flies|William Golding|0|true
+BOOK|2991|Lord of the Flies|William Golding|0|true
+BOOK|2992|Lord of the Flies|William Golding|0|true
+BOOK|2993|Lord of the Flies|William Golding|0|true
+BOOK|2994|Lord of the Flies|William Golding|0|true
+BOOK|2995|Lord of the Flies|William Golding|0|true
+BOOK|2996|Lord of the Flies|William Golding|0|true
+BOOK|2997|Lord of the Flies|William Golding|0|true
+BOOK|2998|Lord of the Flies|William Golding|0|true
+BOOK|2999|Lord of the Flies|William Golding|0|true
+BOOK|3000|Lord of the Flies|William Golding|0|true
+BOOK|3001|Lord of the Flies|William Golding|0|true
+BOOK|3002|Lord of the Flies|William Golding|0|true
+BOOK|3003|Lord of the Flies|William Golding|0|true
+BOOK|3004|Lord of the Flies|William Golding|0|true
+BOOK|3005|Lord of the Flies|William Golding|0|true
+BOOK|3006|Lord of the Flies|William Golding|0|true
+BOOK|3007|Lord of the Flies|William Golding|0|true
+BOOK|3008|Lord of the Flies|William Golding|0|true
+BOOK|3009|Lord of the Flies|William Golding|0|true
+BOOK|3010|Lord of the Flies|William Golding|0|true
+BOOK|3011|Lord of the Flies|William Golding|0|true
+BOOK|3012|Lord of the Flies|William Golding|0|true
+BOOK|3013|Lord of the Flies|William Golding|0|true
+BOOK|3014|Lord of the Flies|William Golding|0|true
+BOOK|3015|Lord of the Flies|William Golding|0|true
+BOOK|3016|Lord of the Flies|William Golding|0|true
+BOOK|3017|Lord of the Flies|William Golding|0|true
+BOOK|3018|Lord of the Flies|William Golding|0|true
+BOOK|3019|Lord of the Flies|William Golding|0|true
+BOOK|3020|Lord of the Flies|William Golding|0|true
+BOOK|3021|Lord of the Flies|William Golding|0|true
+BOOK|3022|Lord of the Flies|William Golding|0|true
+BOOK|3023|Lord of the Flies|William Golding|0|true
+BOOK|3024|Lord of the Flies|William Golding|0|true
+BOOK|3025|The Prince and the Pauper|Mark Twain|0|true
+BOOK|3026|The Prince and the Pauper|Mark Twain|0|true
+BOOK|3027|The Prince and the Pauper|Mark Twain|0|true
+BOOK|3028|The Prince and the Pauper|Mark Twain|0|true
+BOOK|3029|The Prince and the Pauper|Mark Twain|0|true
+BOOK|3030|The Prince and the Pauper|Mark Twain|0|true
+BOOK|3031|The Prince and the Pauper|Mark Twain|0|true
+BOOK|3032|The Prince and the Pauper|Mark Twain|0|true
+BOOK|3033|The Prince and the Pauper|Mark Twain|0|true
+BOOK|3034|The Prince and the Pauper|Mark Twain|0|true
+BOOK|3035|The Prince and the Pauper|Mark Twain|0|true
+BOOK|3036|The Prince and the Pauper|Mark Twain|0|true
+BOOK|3037|The Prince and the Pauper|Mark Twain|0|true
+BOOK|3038|The Prince and the Pauper|Mark Twain|0|true
+BOOK|3039|The Prince and the Pauper|Mark Twain|0|true
+BOOK|3040|The Prince and the Pauper|Mark Twain|0|true
+BOOK|3041|The Prince and the Pauper|Mark Twain|0|true
+BOOK|3042|The Prince and the Pauper|Mark Twain|0|true
+BOOK|3043|A Portrait of the Artist as a Young Man|James Joyce|0|true
+BOOK|3044|A Portrait of the Artist as a Young Man|James Joyce|0|true
+BOOK|3045|A Portrait of the Artist as a Young Man|James Joyce|0|true
+BOOK|3046|A Portrait of the Artist as a Young Man|James Joyce|0|true
+BOOK|3047|A Portrait of the Artist as a Young Man|James Joyce|0|true
+BOOK|3048|A Portrait of the Artist as a Young Man|James Joyce|0|true
+BOOK|3049|A Portrait of the Artist as a Young Man|James Joyce|0|true
+BOOK|3050|A Portrait of the Artist as a Young Man|James Joyce|0|true
+BOOK|3051|A Portrait of the Artist as a Young Man|James Joyce|0|true
+BOOK|3052|A Portrait of the Artist as a Young Man|James Joyce|0|true
+BOOK|3053|A Portrait of the Artist as a Young Man|James Joyce|0|true
+BOOK|3054|A Portrait of the Artist as a Young Man|James Joyce|0|true
+BOOK|3055|A Portrait of the Artist as a Young Man|James Joyce|0|true
+BOOK|3056|A Portrait of the Artist as a Young Man|James Joyce|0|true
+BOOK|3057|A Portrait of the Artist as a Young Man|James Joyce|0|true
+BOOK|3058|A Portrait of the Artist as a Young Man|James Joyce|0|true
+BOOK|3059|A Portrait of the Artist as a Young Man|James Joyce|0|true
+BOOK|3060|A Portrait of the Artist as a Young Man|James Joyce|0|true
+BOOK|3061|A Portrait of the Artist as a Young Man|James Joyce|0|true
+BOOK|3062|A Portrait of the Artist as a Young Man|James Joyce|0|true
+BOOK|3063|A Portrait of the Artist as a Young Man|James Joyce|0|true
+BOOK|3064|A Portrait of the Artist as a Young Man|James Joyce|0|true
+BOOK|3065|A Portrait of the Artist as a Young Man|James Joyce|0|true
+BOOK|3066|A Portrait of the Artist as a Young Man|James Joyce|0|true
+BOOK|3067|A Portrait of the Artist as a Young Man|James Joyce|0|true
+BOOK|3068|A Portrait of the Artist as a Young Man|James Joyce|0|true
+BOOK|3069|A Portrait of the Artist as a Young Man|James Joyce|0|true
+BOOK|3070|A Portrait of the Artist as a Young Man|James Joyce|0|true
+BOOK|3071|A Portrait of the Artist as a Young Man|James Joyce|0|true
+BOOK|3072|A Portrait of the Artist as a Young Man|James Joyce|0|true
+BOOK|3073|A Portrait of the Artist as a Young Man|James Joyce|0|true
+BOOK|3074|A Portrait of the Artist as a Young Man|James Joyce|0|true
+BOOK|3075|A Portrait of the Artist as a Young Man|James Joyce|0|true
+BOOK|3076|A Portrait of the Artist as a Young Man|James Joyce|0|true
+BOOK|3077|A Portrait of the Artist as a Young Man|James Joyce|0|true
+BOOK|3078|A Portrait of the Artist as a Young Man|James Joyce|0|true
+BOOK|3079|Lord Jim|Joseph Conrad|0|true
+BOOK|3080|Lord Jim|Joseph Conrad|0|true
+BOOK|3081|Lord Jim|Joseph Conrad|0|true
+BOOK|3082|Lord Jim|Joseph Conrad|0|true
+BOOK|3083|Lord Jim|Joseph Conrad|0|true
+BOOK|3084|Lord Jim|Joseph Conrad|0|true
+BOOK|3085|Lord Jim|Joseph Conrad|0|true
+BOOK|3086|Lord Jim|Joseph Conrad|0|true
+BOOK|3087|Lord Jim|Joseph Conrad|0|true
+BOOK|3088|Lord Jim|Joseph Conrad|0|true
+BOOK|3089|Harry Potter and the Chamber of Secrets|J.K. Rowling|0|true
+BOOK|3090|Harry Potter and the Chamber of Secrets|J.K. Rowling|0|true
+BOOK|3091|Harry Potter and the Chamber of Secrets|J.K. Rowling|0|true
+BOOK|3092|Harry Potter and the Chamber of Secrets|J.K. Rowling|0|true
+BOOK|3093|Harry Potter and the Chamber of Secrets|J.K. Rowling|0|true
+BOOK|3094|Harry Potter and the Chamber of Secrets|J.K. Rowling|0|true
+BOOK|3095|Harry Potter and the Chamber of Secrets|J.K. Rowling|0|true
+BOOK|3096|Harry Potter and the Chamber of Secrets|J.K. Rowling|0|true
+BOOK|3097|Harry Potter and the Chamber of Secrets|J.K. Rowling|0|true
+BOOK|3098|Harry Potter and the Chamber of Secrets|J.K. Rowling|0|true
+BOOK|3099|The Red & the Black|Stendhal|0|true
+BOOK|3100|The Red & the Black|Stendhal|0|true
+BOOK|3101|The Red & the Black|Stendhal|0|true
+BOOK|3102|The Red & the Black|Stendhal|0|true
+BOOK|3103|The Red & the Black|Stendhal|0|true
+BOOK|3104|The Red & the Black|Stendhal|0|true
+BOOK|3105|The Red & the Black|Stendhal|0|true
+BOOK|3106|The Red & the Black|Stendhal|0|true
+BOOK|3107|The Red & the Black|Stendhal|0|true
+BOOK|3108|The Red & the Black|Stendhal|0|true
+BOOK|3109|The Red & the Black|Stendhal|0|true
+BOOK|3110|The Red & the Black|Stendhal|0|true
+BOOK|3111|The Red & the Black|Stendhal|0|true
+BOOK|3112|The Red & the Black|Stendhal|0|true
+BOOK|3113|The Red & the Black|Stendhal|0|true
+BOOK|3114|The Red & the Black|Stendhal|0|true
+BOOK|3115|The Red & the Black|Stendhal|0|true
+BOOK|3116|The Red & the Black|Stendhal|0|true
+BOOK|3117|The Red & the Black|Stendhal|0|true
+BOOK|3118|The Red & the Black|Stendhal|0|true
+BOOK|3119|The Red & the Black|Stendhal|0|true
+BOOK|3120|The Red & the Black|Stendhal|0|true
+BOOK|3121|The Red & the Black|Stendhal|0|true
+BOOK|3122|The Red & the Black|Stendhal|0|true
+BOOK|3123|The Red & the Black|Stendhal|0|true
+BOOK|3124|The Red & the Black|Stendhal|0|true
+BOOK|3125|The Red & the Black|Stendhal|0|true
+BOOK|3126|The Red & the Black|Stendhal|0|true
+BOOK|3127|The Red & the Black|Stendhal|0|true
+BOOK|3128|The Red & the Black|Stendhal|0|true
+BOOK|3129|The Red & the Black|Stendhal|0|true
+BOOK|3130|The Red & the Black|Stendhal|0|true
+BOOK|3131|The Red & the Black|Stendhal|0|true
+BOOK|3132|The Red & the Black|Stendhal|0|true
+BOOK|3133|The Red & the Black|Stendhal|0|true
+BOOK|3134|The Red & the Black|Stendhal|0|true
+BOOK|3135|The Red & the Black|Stendhal|0|true
+BOOK|3136|The Red & the Black|Stendhal|0|true
+BOOK|3137|The Red & the Black|Stendhal|0|true
+BOOK|3138|The Red & the Black|Stendhal|0|true
+BOOK|3139|The Red & the Black|Stendhal|0|true
+BOOK|3140|The Red & the Black|Stendhal|0|true
+BOOK|3141|The Red & the Black|Stendhal|0|true
+BOOK|3142|The Red & the Black|Stendhal|0|true
+BOOK|3143|The Red & the Black|Stendhal|0|true
+BOOK|3144|The Red & the Black|Stendhal|0|true
+BOOK|3145|The Red & the Black|Stendhal|0|true
+BOOK|3146|The Red & the Black|Stendhal|0|true
+BOOK|3147|The Red & the Black|Stendhal|0|true
+BOOK|3148|The Red & the Black|Stendhal|0|true
+BOOK|3149|The Red & the Black|Stendhal|0|true
+BOOK|3150|The Stranger|Albert Camus|0|true
+BOOK|3151|The Stranger|Albert Camus|0|true
+BOOK|3152|The Stranger|Albert Camus|0|true
+BOOK|3153|The Stranger|Albert Camus|0|true
+BOOK|3154|The Stranger|Albert Camus|0|true
+BOOK|3155|The Stranger|Albert Camus|0|true
+BOOK|3156|The Stranger|Albert Camus|0|true
+BOOK|3157|The Stranger|Albert Camus|0|true
+BOOK|3158|The Stranger|Albert Camus|0|true
+BOOK|3159|The Stranger|Albert Camus|0|true
+BOOK|3160|The Stranger|Albert Camus|0|true
+BOOK|3161|The Stranger|Albert Camus|0|true
+BOOK|3162|The Stranger|Albert Camus|0|true
+BOOK|3163|The Stranger|Albert Camus|0|true
+BOOK|3164|The Stranger|Albert Camus|0|true
+BOOK|3165|The Stranger|Albert Camus|0|true
+BOOK|3166|The Stranger|Albert Camus|0|true
+BOOK|3167|The Stranger|Albert Camus|0|true
+BOOK|3168|The Stranger|Albert Camus|0|true
+BOOK|3169|The Stranger|Albert Camus|0|true
+BOOK|3170|The Stranger|Albert Camus|0|true
+BOOK|3171|The Stranger|Albert Camus|0|true
+BOOK|3172|The Stranger|Albert Camus|0|true
+BOOK|3173|The Stranger|Albert Camus|0|true
+BOOK|3174|The Stranger|Albert Camus|0|true
+BOOK|3175|The Trial|Franz Kafka|0|true
+BOOK|3176|The Trial|Franz Kafka|0|true
+BOOK|3177|The Trial|Franz Kafka|0|true
+BOOK|3178|The Trial|Franz Kafka|0|true
+BOOK|3179|The Trial|Franz Kafka|0|true
+BOOK|3180|The Trial|Franz Kafka|0|true
+BOOK|3181|The Trial|Franz Kafka|0|true
+BOOK|3182|The Trial|Franz Kafka|0|true
+BOOK|3183|The Trial|Franz Kafka|0|true
+BOOK|3184|The Trial|Franz Kafka|0|true
+BOOK|3185|The Trial|Franz Kafka|0|true
+BOOK|3186|The Trial|Franz Kafka|0|true
+BOOK|3187|The Trial|Franz Kafka|0|true
+BOOK|3188|The Trial|Franz Kafka|0|true
+BOOK|3189|The Trial|Franz Kafka|0|true
+BOOK|3190|The Trial|Franz Kafka|0|true
+BOOK|3191|The Trial|Franz Kafka|0|true
+BOOK|3192|The Trial|Franz Kafka|0|true
+BOOK|3193|The Trial|Franz Kafka|0|true
+BOOK|3194|The Trial|Franz Kafka|0|true
+BOOK|3195|The Trial|Franz Kafka|0|true
+BOOK|3196|The Trial|Franz Kafka|0|true
+BOOK|3197|The Trial|Franz Kafka|0|true
+BOOK|3198|The Trial|Franz Kafka|0|true
+BOOK|3199|The Trial|Franz Kafka|0|true
+BOOK|3200|The Trial|Franz Kafka|0|true
+BOOK|3201|The Trial|Franz Kafka|0|true
+BOOK|3202|The Trial|Franz Kafka|0|true
+BOOK|3203|The Trial|Franz Kafka|0|true
+BOOK|3204|The Trial|Franz Kafka|0|true
+BOOK|3205|The Trial|Franz Kafka|0|true
+BOOK|3206|The Trial|Franz Kafka|0|true
+BOOK|3207|The Trial|Franz Kafka|0|true
+BOOK|3208|The Trial|Franz Kafka|0|true
+BOOK|3209|The Trial|Franz Kafka|0|true
+BOOK|3210|The Trial|Franz Kafka|0|true
+BOOK|3211|The Trial|Franz Kafka|0|true
+BOOK|3212|The Trial|Franz Kafka|0|true
+BOOK|3213|The Trial|Franz Kafka|0|true
+BOOK|3214|The Trial|Franz Kafka|0|true
+BOOK|3215|Lady Chatterley's Lover|D.H. Lawrence|0|true
+BOOK|3216|Lady Chatterley's Lover|D.H. Lawrence|0|true
+BOOK|3217|Lady Chatterley's Lover|D.H. Lawrence|0|true
+BOOK|3218|Lady Chatterley's Lover|D.H. Lawrence|0|true
+BOOK|3219|Lady Chatterley's Lover|D.H. Lawrence|0|true
+BOOK|3220|Lady Chatterley's Lover|D.H. Lawrence|0|true
+BOOK|3221|Lady Chatterley's Lover|D.H. Lawrence|0|true
+BOOK|3222|Lady Chatterley's Lover|D.H. Lawrence|0|true
+BOOK|3223|Lady Chatterley's Lover|D.H. Lawrence|0|true
+BOOK|3224|Lady Chatterley's Lover|D.H. Lawrence|0|true
+BOOK|3225|Lady Chatterley's Lover|D.H. Lawrence|0|true
+BOOK|3226|Lady Chatterley's Lover|D.H. Lawrence|0|true
+BOOK|3227|Lady Chatterley's Lover|D.H. Lawrence|0|true
+BOOK|3228|Lady Chatterley's Lover|D.H. Lawrence|0|true
+BOOK|3229|Lady Chatterley's Lover|D.H. Lawrence|0|true
+BOOK|3230|Lady Chatterley's Lover|D.H. Lawrence|0|true
+BOOK|3231|Lady Chatterley's Lover|D.H. Lawrence|0|true
+BOOK|3232|Lady Chatterley's Lover|D.H. Lawrence|0|true
+BOOK|3233|Lady Chatterley's Lover|D.H. Lawrence|0|true
+BOOK|3234|Lady Chatterley's Lover|D.H. Lawrence|0|true
+BOOK|3235|Lady Chatterley's Lover|D.H. Lawrence|0|true
+BOOK|3236|Lady Chatterley's Lover|D.H. Lawrence|0|true
+BOOK|3237|Lady Chatterley's Lover|D.H. Lawrence|0|true
+BOOK|3238|Lady Chatterley's Lover|D.H. Lawrence|0|true
+BOOK|3239|Lady Chatterley's Lover|D.H. Lawrence|0|true
+BOOK|3240|Lady Chatterley's Lover|D.H. Lawrence|0|true
+BOOK|3241|Lady Chatterley's Lover|D.H. Lawrence|0|true
+BOOK|3242|Lady Chatterley's Lover|D.H. Lawrence|0|true
+BOOK|3243|Lady Chatterley's Lover|D.H. Lawrence|0|true
+BOOK|3244|Lady Chatterley's Lover|D.H. Lawrence|0|true
+BOOK|3245|Lady Chatterley's Lover|D.H. Lawrence|0|true
+BOOK|3246|Lady Chatterley's Lover|D.H. Lawrence|0|true
+BOOK|3247|Lady Chatterley's Lover|D.H. Lawrence|0|true
+BOOK|3248|Lady Chatterley's Lover|D.H. Lawrence|0|true
+BOOK|3249|Lady Chatterley's Lover|D.H. Lawrence|0|true
+BOOK|3250|Lady Chatterley's Lover|D.H. Lawrence|0|true
+BOOK|3251|Kidnapped: The Adventures of David Balfour|Robert Louis Stevenson|0|true
+BOOK|3252|Kidnapped: The Adventures of David Balfour|Robert Louis Stevenson|0|true
+BOOK|3253|Kidnapped: The Adventures of David Balfour|Robert Louis Stevenson|0|true
+BOOK|3254|Kidnapped: The Adventures of David Balfour|Robert Louis Stevenson|0|true
+BOOK|3255|Kidnapped: The Adventures of David Balfour|Robert Louis Stevenson|0|true
+BOOK|3256|Kidnapped: The Adventures of David Balfour|Robert Louis Stevenson|0|true
+BOOK|3257|Kidnapped: The Adventures of David Balfour|Robert Louis Stevenson|0|true
+BOOK|3258|Kidnapped: The Adventures of David Balfour|Robert Louis Stevenson|0|true
+BOOK|3259|Kidnapped: The Adventures of David Balfour|Robert Louis Stevenson|0|true
+BOOK|3260|Kidnapped: The Adventures of David Balfour|Robert Louis Stevenson|0|true
+BOOK|3261|Kidnapped: The Adventures of David Balfour|Robert Louis Stevenson|0|true
+BOOK|3262|Kidnapped: The Adventures of David Balfour|Robert Louis Stevenson|0|true
+BOOK|3263|Kidnapped: The Adventures of David Balfour|Robert Louis Stevenson|0|true
+BOOK|3264|Kidnapped: The Adventures of David Balfour|Robert Louis Stevenson|0|true
+BOOK|3265|Kidnapped: The Adventures of David Balfour|Robert Louis Stevenson|0|true
+BOOK|3266|Kidnapped: The Adventures of David Balfour|Robert Louis Stevenson|0|true
+BOOK|3267|Kidnapped: The Adventures of David Balfour|Robert Louis Stevenson|0|true
+BOOK|3268|Kidnapped: The Adventures of David Balfour|Robert Louis Stevenson|0|true
+BOOK|3269|Kidnapped: The Adventures of David Balfour|Robert Louis Stevenson|0|true
+BOOK|3270|Kidnapped: The Adventures of David Balfour|Robert Louis Stevenson|0|true
+BOOK|3271|Kidnapped: The Adventures of David Balfour|Robert Louis Stevenson|0|true
+BOOK|3272|Kidnapped: The Adventures of David Balfour|Robert Louis Stevenson|0|true
+BOOK|3273|Kidnapped: The Adventures of David Balfour|Robert Louis Stevenson|0|true
+BOOK|3274|Kidnapped: The Adventures of David Balfour|Robert Louis Stevenson|0|true
+BOOK|3275|Kidnapped: The Adventures of David Balfour|Robert Louis Stevenson|0|true
+BOOK|3276|Kidnapped: The Adventures of David Balfour|Robert Louis Stevenson|0|true
+BOOK|3277|Kidnapped: The Adventures of David Balfour|Robert Louis Stevenson|0|true
+BOOK|3278|Kidnapped: The Adventures of David Balfour|Robert Louis Stevenson|0|true
+BOOK|3279|Kidnapped: The Adventures of David Balfour|Robert Louis Stevenson|0|true
+BOOK|3280|Kidnapped: The Adventures of David Balfour|Robert Louis Stevenson|0|true
+BOOK|3281|Kidnapped: The Adventures of David Balfour|Robert Louis Stevenson|0|true
+BOOK|3282|Kidnapped: The Adventures of David Balfour|Robert Louis Stevenson|0|true
+BOOK|3283|Kidnapped: The Adventures of David Balfour|Robert Louis Stevenson|0|true
+BOOK|3284|Kidnapped: The Adventures of David Balfour|Robert Louis Stevenson|0|true
+BOOK|3285|Kidnapped: The Adventures of David Balfour|Robert Louis Stevenson|0|true
+BOOK|3286|Kidnapped: The Adventures of David Balfour|Robert Louis Stevenson|0|true
+BOOK|3287|Kidnapped: The Adventures of David Balfour|Robert Louis Stevenson|0|true
+BOOK|3288|Kidnapped: The Adventures of David Balfour|Robert Louis Stevenson|0|true
+BOOK|3289|Kidnapped: The Adventures of David Balfour|Robert Louis Stevenson|0|true
+BOOK|3290|Kidnapped: The Adventures of David Balfour|Robert Louis Stevenson|0|true
+BOOK|3291|The Catcher in the Rye|J.D. Salinger|0|true
+BOOK|3292|The Catcher in the Rye|J.D. Salinger|0|true
+BOOK|3293|The Catcher in the Rye|J.D. Salinger|0|true
+BOOK|3294|The Catcher in the Rye|J.D. Salinger|0|true
+BOOK|3295|The Catcher in the Rye|J.D. Salinger|0|true
+BOOK|3296|The Catcher in the Rye|J.D. Salinger|0|true
+BOOK|3297|The Catcher in the Rye|J.D. Salinger|0|true
+BOOK|3298|The Catcher in the Rye|J.D. Salinger|0|true
+BOOK|3299|The Catcher in the Rye|J.D. Salinger|0|true
+BOOK|3300|The Catcher in the Rye|J.D. Salinger|0|true
+BOOK|3301|Fahrenheit 451|Ray Bradbury|0|true
+BOOK|3302|Fahrenheit 451|Ray Bradbury|0|true
+BOOK|3303|Fahrenheit 451|Ray Bradbury|0|true
+BOOK|3304|Fahrenheit 451|Ray Bradbury|0|true
+BOOK|3305|Fahrenheit 451|Ray Bradbury|0|true
+BOOK|3306|Fahrenheit 451|Ray Bradbury|0|true
+BOOK|3307|Fahrenheit 451|Ray Bradbury|0|true
+BOOK|3308|Fahrenheit 451|Ray Bradbury|0|true
+BOOK|3309|Fahrenheit 451|Ray Bradbury|0|true
+BOOK|3310|Fahrenheit 451|Ray Bradbury|0|true
+BOOK|3311|Fahrenheit 451|Ray Bradbury|0|true
+BOOK|3312|Fahrenheit 451|Ray Bradbury|0|true
+BOOK|3313|Fahrenheit 451|Ray Bradbury|0|true
+BOOK|3314|Fahrenheit 451|Ray Bradbury|0|true
+BOOK|3315|Fahrenheit 451|Ray Bradbury|0|true
+BOOK|3316|Fahrenheit 451|Ray Bradbury|0|true
+BOOK|3317|Fahrenheit 451|Ray Bradbury|0|true
+BOOK|3318|Fahrenheit 451|Ray Bradbury|0|true
+BOOK|3319|Fahrenheit 451|Ray Bradbury|0|true
+BOOK|3320|Fahrenheit 451|Ray Bradbury|0|true
+BOOK|3321|Fahrenheit 451|Ray Bradbury|0|true
+BOOK|3322|Fahrenheit 451|Ray Bradbury|0|true
+BOOK|3323|Fahrenheit 451|Ray Bradbury|0|true
+BOOK|3324|Fahrenheit 451|Ray Bradbury|0|true
+BOOK|3325|Fahrenheit 451|Ray Bradbury|0|true
+BOOK|3326|Fahrenheit 451|Ray Bradbury|0|true
+BOOK|3327|Fahrenheit 451|Ray Bradbury|0|true
+BOOK|3328|Fahrenheit 451|Ray Bradbury|0|true
+BOOK|3329|Fahrenheit 451|Ray Bradbury|0|true
+BOOK|3330|Fahrenheit 451|Ray Bradbury|0|true
+BOOK|3331|Fahrenheit 451|Ray Bradbury|0|true
+BOOK|3332|Fahrenheit 451|Ray Bradbury|0|true
+BOOK|3333|Fahrenheit 451|Ray Bradbury|0|true
+BOOK|3334|Fahrenheit 451|Ray Bradbury|0|true
+BOOK|3335|Fahrenheit 451|Ray Bradbury|0|true
+BOOK|3336|Fahrenheit 451|Ray Bradbury|0|true
+BOOK|3337|Fahrenheit 451|Ray Bradbury|0|true
+BOOK|3338|Fahrenheit 451|Ray Bradbury|0|true
+BOOK|3339|Fahrenheit 451|Ray Bradbury|0|true
+BOOK|3340|Fahrenheit 451|Ray Bradbury|0|true
+BOOK|3341|Fahrenheit 451|Ray Bradbury|0|true
+BOOK|3342|Fahrenheit 451|Ray Bradbury|0|true
+BOOK|3343|Fahrenheit 451|Ray Bradbury|0|true
+BOOK|3344|Fahrenheit 451|Ray Bradbury|0|true
+BOOK|3345|Fahrenheit 451|Ray Bradbury|0|true
+BOOK|3346|Fahrenheit 451|Ray Bradbury|0|true
+BOOK|3347|Fahrenheit 451|Ray Bradbury|0|true
+BOOK|3348|A Journey to the Center of the Earth|Jules Verne|0|true
+BOOK|3349|A Journey to the Center of the Earth|Jules Verne|0|true
+BOOK|3350|A Journey to the Center of the Earth|Jules Verne|0|true
+BOOK|3351|A Journey to the Center of the Earth|Jules Verne|0|true
+BOOK|3352|A Journey to the Center of the Earth|Jules Verne|0|true
+BOOK|3353|A Journey to the Center of the Earth|Jules Verne|0|true
+BOOK|3354|A Journey to the Center of the Earth|Jules Verne|0|true
+BOOK|3355|A Journey to the Center of the Earth|Jules Verne|0|true
+BOOK|3356|A Journey to the Center of the Earth|Jules Verne|0|true
+BOOK|3357|A Journey to the Center of the Earth|Jules Verne|0|true
+BOOK|3358|A Journey to the Center of the Earth|Jules Verne|0|true
+BOOK|3359|A Journey to the Center of the Earth|Jules Verne|0|true
+BOOK|3360|A Journey to the Center of the Earth|Jules Verne|0|true
+BOOK|3361|Vanity Fair|William Makepeace Thackeray|0|true
+BOOK|3362|Vanity Fair|William Makepeace Thackeray|0|true
+BOOK|3363|Vanity Fair|William Makepeace Thackeray|0|true
+BOOK|3364|Vanity Fair|William Makepeace Thackeray|0|true
+BOOK|3365|Vanity Fair|William Makepeace Thackeray|0|true
+BOOK|3366|Vanity Fair|William Makepeace Thackeray|0|true
+BOOK|3367|Vanity Fair|William Makepeace Thackeray|0|true
+BOOK|3368|Vanity Fair|William Makepeace Thackeray|0|true
+BOOK|3369|Vanity Fair|William Makepeace Thackeray|0|true
+BOOK|3370|Vanity Fair|William Makepeace Thackeray|0|true
+BOOK|3371|Vanity Fair|William Makepeace Thackeray|0|true
+BOOK|3372|Vanity Fair|William Makepeace Thackeray|0|true
+BOOK|3373|Vanity Fair|William Makepeace Thackeray|0|true
+BOOK|3374|Vanity Fair|William Makepeace Thackeray|0|true
+BOOK|3375|Vanity Fair|William Makepeace Thackeray|0|true
+BOOK|3376|Vanity Fair|William Makepeace Thackeray|0|true
+BOOK|3377|Vanity Fair|William Makepeace Thackeray|0|true
+BOOK|3378|Vanity Fair|William Makepeace Thackeray|0|true
+BOOK|3379|Vanity Fair|William Makepeace Thackeray|0|true
+BOOK|3380|Vanity Fair|William Makepeace Thackeray|0|true
+BOOK|3381|Vanity Fair|William Makepeace Thackeray|0|true
+BOOK|3382|Vanity Fair|William Makepeace Thackeray|0|true
+BOOK|3383|Vanity Fair|William Makepeace Thackeray|0|true
+BOOK|3384|Vanity Fair|William Makepeace Thackeray|0|true
+BOOK|3385|Vanity Fair|William Makepeace Thackeray|0|true
+BOOK|3386|Vanity Fair|William Makepeace Thackeray|0|true
+BOOK|3387|Vanity Fair|William Makepeace Thackeray|0|true
+BOOK|3388|Vanity Fair|William Makepeace Thackeray|0|true
+BOOK|3389|Vanity Fair|William Makepeace Thackeray|0|true
+BOOK|3390|Vanity Fair|William Makepeace Thackeray|0|true
+BOOK|3391|Vanity Fair|William Makepeace Thackeray|0|true
+BOOK|3392|Vanity Fair|William Makepeace Thackeray|0|true
+BOOK|3393|Vanity Fair|William Makepeace Thackeray|0|true
+BOOK|3394|Vanity Fair|William Makepeace Thackeray|0|true
+BOOK|3395|Vanity Fair|William Makepeace Thackeray|0|true
+BOOK|3396|Vanity Fair|William Makepeace Thackeray|0|true
+BOOK|3397|Vanity Fair|William Makepeace Thackeray|0|true
+BOOK|3398|Vanity Fair|William Makepeace Thackeray|0|true
+BOOK|3399|Vanity Fair|William Makepeace Thackeray|0|true
+BOOK|3400|Vanity Fair|William Makepeace Thackeray|0|true
+BOOK|3401|Vanity Fair|William Makepeace Thackeray|0|true
+BOOK|3402|Vanity Fair|William Makepeace Thackeray|0|true
+BOOK|3403|Vanity Fair|William Makepeace Thackeray|0|true
+BOOK|3404|Vanity Fair|William Makepeace Thackeray|0|true
+BOOK|3405|Vanity Fair|William Makepeace Thackeray|0|true
+BOOK|3406|Vanity Fair|William Makepeace Thackeray|0|true
+BOOK|3407|Vanity Fair|William Makepeace Thackeray|0|true
+BOOK|3408|Vanity Fair|William Makepeace Thackeray|0|true
+BOOK|3409|Vanity Fair|William Makepeace Thackeray|0|true
+BOOK|3410|Vanity Fair|William Makepeace Thackeray|0|true
+BOOK|3411|Vanity Fair|William Makepeace Thackeray|0|true
+BOOK|3412|Vanity Fair|William Makepeace Thackeray|0|true
+BOOK|3413|Vanity Fair|William Makepeace Thackeray|0|true
+BOOK|3414|All Quiet on the Western Front|Erich Maria Remarque|0|true
+BOOK|3415|All Quiet on the Western Front|Erich Maria Remarque|0|true
+BOOK|3416|All Quiet on the Western Front|Erich Maria Remarque|0|true
+BOOK|3417|All Quiet on the Western Front|Erich Maria Remarque|0|true
+BOOK|3418|All Quiet on the Western Front|Erich Maria Remarque|0|true
+BOOK|3419|All Quiet on the Western Front|Erich Maria Remarque|0|true
+BOOK|3420|All Quiet on the Western Front|Erich Maria Remarque|0|true
+BOOK|3421|All Quiet on the Western Front|Erich Maria Remarque|0|true
+BOOK|3422|All Quiet on the Western Front|Erich Maria Remarque|0|true
+BOOK|3423|All Quiet on the Western Front|Erich Maria Remarque|0|true
+BOOK|3424|All Quiet on the Western Front|Erich Maria Remarque|0|true
+BOOK|3425|All Quiet on the Western Front|Erich Maria Remarque|0|true
+BOOK|3426|All Quiet on the Western Front|Erich Maria Remarque|0|true
+BOOK|3427|All Quiet on the Western Front|Erich Maria Remarque|0|true
+BOOK|3428|All Quiet on the Western Front|Erich Maria Remarque|0|true
+BOOK|3429|All Quiet on the Western Front|Erich Maria Remarque|0|true
+BOOK|3430|All Quiet on the Western Front|Erich Maria Remarque|0|true
+BOOK|3431|All Quiet on the Western Front|Erich Maria Remarque|0|true
+BOOK|3432|All Quiet on the Western Front|Erich Maria Remarque|0|true
+BOOK|3433|All Quiet on the Western Front|Erich Maria Remarque|0|true
+BOOK|3434|All Quiet on the Western Front|Erich Maria Remarque|0|true
+BOOK|3435|All Quiet on the Western Front|Erich Maria Remarque|0|true
+BOOK|3436|All Quiet on the Western Front|Erich Maria Remarque|0|true
+BOOK|3437|All Quiet on the Western Front|Erich Maria Remarque|0|true
+BOOK|3438|All Quiet on the Western Front|Erich Maria Remarque|0|true
+BOOK|3439|All Quiet on the Western Front|Erich Maria Remarque|0|true
+BOOK|3440|All Quiet on the Western Front|Erich Maria Remarque|0|true
+BOOK|3441|All Quiet on the Western Front|Erich Maria Remarque|0|true
+BOOK|3442|All Quiet on the Western Front|Erich Maria Remarque|0|true
+BOOK|3443|All Quiet on the Western Front|Erich Maria Remarque|0|true
+BOOK|3444|All Quiet on the Western Front|Erich Maria Remarque|0|true
+BOOK|3445|All Quiet on the Western Front|Erich Maria Remarque|0|true
+BOOK|3446|All Quiet on the Western Front|Erich Maria Remarque|0|true
+BOOK|3447|All Quiet on the Western Front|Erich Maria Remarque|0|true
+BOOK|3448|All Quiet on the Western Front|Erich Maria Remarque|0|true
+BOOK|3449|All Quiet on the Western Front|Erich Maria Remarque|0|true
+BOOK|3450|All Quiet on the Western Front|Erich Maria Remarque|0|true
+BOOK|3451|All Quiet on the Western Front|Erich Maria Remarque|0|true
+BOOK|3452|All Quiet on the Western Front|Erich Maria Remarque|0|true
+BOOK|3453|All Quiet on the Western Front|Erich Maria Remarque|0|true
+BOOK|3454|Gone with the Wind|Margaret Mitchell|0|true
+BOOK|3455|Gone with the Wind|Margaret Mitchell|0|true
+BOOK|3456|Gone with the Wind|Margaret Mitchell|0|true
+BOOK|3457|Gone with the Wind|Margaret Mitchell|0|true
+BOOK|3458|Gone with the Wind|Margaret Mitchell|0|true
+BOOK|3459|Gone with the Wind|Margaret Mitchell|0|true
+BOOK|3460|Gone with the Wind|Margaret Mitchell|0|true
+BOOK|3461|Gone with the Wind|Margaret Mitchell|0|true
+BOOK|3462|Gone with the Wind|Margaret Mitchell|0|true
+BOOK|3463|Gone with the Wind|Margaret Mitchell|0|true
+BOOK|3464|Gone with the Wind|Margaret Mitchell|0|true
+BOOK|3465|Gone with the Wind|Margaret Mitchell|0|true
+BOOK|3466|Gone with the Wind|Margaret Mitchell|0|true
+BOOK|3467|Gone with the Wind|Margaret Mitchell|0|true
+BOOK|3468|Gone with the Wind|Margaret Mitchell|0|true
+BOOK|3469|Gone with the Wind|Margaret Mitchell|0|true
+BOOK|3470|Gone with the Wind|Margaret Mitchell|0|true
+BOOK|3471|Gone with the Wind|Margaret Mitchell|0|true
+BOOK|3472|Gone with the Wind|Margaret Mitchell|0|true
+BOOK|3473|Gone with the Wind|Margaret Mitchell|0|true
+BOOK|3474|Gone with the Wind|Margaret Mitchell|0|true
+BOOK|3475|Gone with the Wind|Margaret Mitchell|0|true
+BOOK|3476|Gone with the Wind|Margaret Mitchell|0|true
+BOOK|3477|Gone with the Wind|Margaret Mitchell|0|true
+BOOK|3478|Gone with the Wind|Margaret Mitchell|0|true
+BOOK|3479|Gone with the Wind|Margaret Mitchell|0|true
+BOOK|3480|Gone with the Wind|Margaret Mitchell|0|true
+BOOK|3481|Gone with the Wind|Margaret Mitchell|0|true
+BOOK|3482|Gone with the Wind|Margaret Mitchell|0|true
+BOOK|3483|Gone with the Wind|Margaret Mitchell|0|true
+BOOK|3484|Gone with the Wind|Margaret Mitchell|0|true
+BOOK|3485|Gone with the Wind|Margaret Mitchell|0|true
+BOOK|3486|Gone with the Wind|Margaret Mitchell|0|true
+BOOK|3487|Gone with the Wind|Margaret Mitchell|0|true
+BOOK|3488|Gone with the Wind|Margaret Mitchell|0|true
+BOOK|3489|Gone with the Wind|Margaret Mitchell|0|true
+BOOK|3490|Gone with the Wind|Margaret Mitchell|0|true
+BOOK|3491|Gone with the Wind|Margaret Mitchell|0|true
+BOOK|3492|Gone with the Wind|Margaret Mitchell|0|true
+BOOK|3493|Gone with the Wind|Margaret Mitchell|0|true
+BOOK|3494|Gone with the Wind|Margaret Mitchell|0|true
+BOOK|3495|Gone with the Wind|Margaret Mitchell|0|true
+BOOK|3496|Gone with the Wind|Margaret Mitchell|0|true
+BOOK|3497|My Ántonia|Willa Cather|0|true
+BOOK|3498|My Ántonia|Willa Cather|0|true
+BOOK|3499|My Ántonia|Willa Cather|0|true
+BOOK|3500|My Ántonia|Willa Cather|0|true
+BOOK|3501|My Ántonia|Willa Cather|0|true
+BOOK|3502|My Ántonia|Willa Cather|0|true
+BOOK|3503|My Ántonia|Willa Cather|0|true
+BOOK|3504|My Ántonia|Willa Cather|0|true
+BOOK|3505|My Ántonia|Willa Cather|0|true
+BOOK|3506|My Ántonia|Willa Cather|0|true
+BOOK|3507|My Ántonia|Willa Cather|0|true
+BOOK|3508|My Ántonia|Willa Cather|0|true
+BOOK|3509|My Ántonia|Willa Cather|0|true
+BOOK|3510|My Ántonia|Willa Cather|0|true
+BOOK|3511|My Ántonia|Willa Cather|0|true
+BOOK|3512|My Ántonia|Willa Cather|0|true
+BOOK|3513|My Ántonia|Willa Cather|0|true
+BOOK|3514|My Ántonia|Willa Cather|0|true
+BOOK|3515|My Ántonia|Willa Cather|0|true
+BOOK|3516|My Ántonia|Willa Cather|0|true
+BOOK|3517|My Ántonia|Willa Cather|0|true
+BOOK|3518|My Ántonia|Willa Cather|0|true
+BOOK|3519|My Ántonia|Willa Cather|0|true
+BOOK|3520|My Ántonia|Willa Cather|0|true
+BOOK|3521|My Ántonia|Willa Cather|0|true
+BOOK|3522|My Ántonia|Willa Cather|0|true
+BOOK|3523|My Ántonia|Willa Cather|0|true
+BOOK|3524|Of Mice and Men|John Steinbeck|0|true
+BOOK|3525|Of Mice and Men|John Steinbeck|0|true
+BOOK|3526|Of Mice and Men|John Steinbeck|0|true
+BOOK|3527|Of Mice and Men|John Steinbeck|0|true
+BOOK|3528|Of Mice and Men|John Steinbeck|0|true
+BOOK|3529|Of Mice and Men|John Steinbeck|0|true
+BOOK|3530|Of Mice and Men|John Steinbeck|0|true
+BOOK|3531|Of Mice and Men|John Steinbeck|0|true
+BOOK|3532|Of Mice and Men|John Steinbeck|0|true
+BOOK|3533|Of Mice and Men|John Steinbeck|0|true
+BOOK|3534|Of Mice and Men|John Steinbeck|0|true
+BOOK|3535|Of Mice and Men|John Steinbeck|0|true
+BOOK|3536|Of Mice and Men|John Steinbeck|0|true
+BOOK|3537|Of Mice and Men|John Steinbeck|0|true
+BOOK|3538|Of Mice and Men|John Steinbeck|0|true
+BOOK|3539|Of Mice and Men|John Steinbeck|0|true
+BOOK|3540|Of Mice and Men|John Steinbeck|0|true
+BOOK|3541|Of Mice and Men|John Steinbeck|0|true
+BOOK|3542|Of Mice and Men|John Steinbeck|0|true
+BOOK|3543|Of Mice and Men|John Steinbeck|0|true
+BOOK|3544|Of Mice and Men|John Steinbeck|0|true
+BOOK|3545|Of Mice and Men|John Steinbeck|0|true
+BOOK|3546|Of Mice and Men|John Steinbeck|0|true
+BOOK|3547|Of Mice and Men|John Steinbeck|0|true
+BOOK|3548|Of Mice and Men|John Steinbeck|0|true
+BOOK|3549|Of Mice and Men|John Steinbeck|0|true
+BOOK|3550|Of Mice and Men|John Steinbeck|0|true
+BOOK|3551|The Vicar of Wakefield|Oliver Goldsmith|0|true
+BOOK|3552|The Vicar of Wakefield|Oliver Goldsmith|0|true
+BOOK|3553|The Vicar of Wakefield|Oliver Goldsmith|0|true
+BOOK|3554|The Vicar of Wakefield|Oliver Goldsmith|0|true
+BOOK|3555|The Vicar of Wakefield|Oliver Goldsmith|0|true
+BOOK|3556|The Vicar of Wakefield|Oliver Goldsmith|0|true
+BOOK|3557|The Vicar of Wakefield|Oliver Goldsmith|0|true
+BOOK|3558|The Vicar of Wakefield|Oliver Goldsmith|0|true
+BOOK|3559|The Vicar of Wakefield|Oliver Goldsmith|0|true
+BOOK|3560|The Vicar of Wakefield|Oliver Goldsmith|0|true
+BOOK|3561|The Vicar of Wakefield|Oliver Goldsmith|0|true
+BOOK|3562|The Vicar of Wakefield|Oliver Goldsmith|0|true
+BOOK|3563|The Vicar of Wakefield|Oliver Goldsmith|0|true
+BOOK|3564|The Vicar of Wakefield|Oliver Goldsmith|0|true
+BOOK|3565|The Vicar of Wakefield|Oliver Goldsmith|0|true
+BOOK|3566|The Vicar of Wakefield|Oliver Goldsmith|0|true
+BOOK|3567|The Vicar of Wakefield|Oliver Goldsmith|0|true
+BOOK|3568|The Vicar of Wakefield|Oliver Goldsmith|0|true
+BOOK|3569|The Vicar of Wakefield|Oliver Goldsmith|0|true
+BOOK|3570|The Vicar of Wakefield|Oliver Goldsmith|0|true
+BOOK|3571|The Vicar of Wakefield|Oliver Goldsmith|0|true
+BOOK|3572|The Vicar of Wakefield|Oliver Goldsmith|0|true
+BOOK|3573|The Vicar of Wakefield|Oliver Goldsmith|0|true
+BOOK|3574|The Vicar of Wakefield|Oliver Goldsmith|0|true
+BOOK|3575|The Vicar of Wakefield|Oliver Goldsmith|0|true
+BOOK|3576|The Vicar of Wakefield|Oliver Goldsmith|0|true
+BOOK|3577|The Vicar of Wakefield|Oliver Goldsmith|0|true
+BOOK|3578|The Vicar of Wakefield|Oliver Goldsmith|0|true
+BOOK|3579|The Vicar of Wakefield|Oliver Goldsmith|0|true
+BOOK|3580|The Vicar of Wakefield|Oliver Goldsmith|0|true
+BOOK|3581|The Vicar of Wakefield|Oliver Goldsmith|0|true
+BOOK|3582|The Vicar of Wakefield|Oliver Goldsmith|0|true
+BOOK|3583|The Vicar of Wakefield|Oliver Goldsmith|0|true
+BOOK|3584|The Vicar of Wakefield|Oliver Goldsmith|0|true
+BOOK|3585|The Vicar of Wakefield|Oliver Goldsmith|0|true
+BOOK|3586|The Vicar of Wakefield|Oliver Goldsmith|0|true
+BOOK|3587|The Vicar of Wakefield|Oliver Goldsmith|0|true
+BOOK|3588|The Vicar of Wakefield|Oliver Goldsmith|0|true
+BOOK|3589|The Vicar of Wakefield|Oliver Goldsmith|0|true
+BOOK|3590|The Vicar of Wakefield|Oliver Goldsmith|0|true
+BOOK|3591|The Vicar of Wakefield|Oliver Goldsmith|0|true
+BOOK|3592|The Vicar of Wakefield|Oliver Goldsmith|0|true
+BOOK|3593|The Vicar of Wakefield|Oliver Goldsmith|0|true
+BOOK|3594|The Vicar of Wakefield|Oliver Goldsmith|0|true
+BOOK|3595|The Vicar of Wakefield|Oliver Goldsmith|0|true
+BOOK|3596|A Connecticut Yankee in King Arthur's Court|Mark Twain|0|true
+BOOK|3597|A Connecticut Yankee in King Arthur's Court|Mark Twain|0|true
+BOOK|3598|A Connecticut Yankee in King Arthur's Court|Mark Twain|0|true
+BOOK|3599|A Connecticut Yankee in King Arthur's Court|Mark Twain|0|true
+BOOK|3600|A Connecticut Yankee in King Arthur's Court|Mark Twain|0|true
+BOOK|3601|A Connecticut Yankee in King Arthur's Court|Mark Twain|0|true
+BOOK|3602|A Connecticut Yankee in King Arthur's Court|Mark Twain|0|true
+BOOK|3603|A Connecticut Yankee in King Arthur's Court|Mark Twain|0|true
+BOOK|3604|A Connecticut Yankee in King Arthur's Court|Mark Twain|0|true
+BOOK|3605|A Connecticut Yankee in King Arthur's Court|Mark Twain|0|true
+BOOK|3606|A Connecticut Yankee in King Arthur's Court|Mark Twain|0|true
+BOOK|3607|A Connecticut Yankee in King Arthur's Court|Mark Twain|0|true
+BOOK|3608|A Connecticut Yankee in King Arthur's Court|Mark Twain|0|true
+BOOK|3609|A Connecticut Yankee in King Arthur's Court|Mark Twain|0|true
+BOOK|3610|A Connecticut Yankee in King Arthur's Court|Mark Twain|0|true
+BOOK|3611|A Connecticut Yankee in King Arthur's Court|Mark Twain|0|true
+BOOK|3612|A Connecticut Yankee in King Arthur's Court|Mark Twain|0|true
+BOOK|3613|A Connecticut Yankee in King Arthur's Court|Mark Twain|0|true
+BOOK|3614|A Connecticut Yankee in King Arthur's Court|Mark Twain|0|true
+BOOK|3615|A Connecticut Yankee in King Arthur's Court|Mark Twain|0|true
+BOOK|3616|A Connecticut Yankee in King Arthur's Court|Mark Twain|0|true
+BOOK|3617|A Connecticut Yankee in King Arthur's Court|Mark Twain|0|true
+BOOK|3618|A Connecticut Yankee in King Arthur's Court|Mark Twain|0|true
+BOOK|3619|A Connecticut Yankee in King Arthur's Court|Mark Twain|0|true
+BOOK|3620|A Connecticut Yankee in King Arthur's Court|Mark Twain|0|true
+BOOK|3621|A Connecticut Yankee in King Arthur's Court|Mark Twain|0|true
+BOOK|3622|A Connecticut Yankee in King Arthur's Court|Mark Twain|0|true
+BOOK|3623|A Connecticut Yankee in King Arthur's Court|Mark Twain|0|true
+BOOK|3624|A Connecticut Yankee in King Arthur's Court|Mark Twain|0|true
+BOOK|3625|A Connecticut Yankee in King Arthur's Court|Mark Twain|0|true
+BOOK|3626|A Connecticut Yankee in King Arthur's Court|Mark Twain|0|true
+BOOK|3627|A Connecticut Yankee in King Arthur's Court|Mark Twain|0|true
+BOOK|3628|A Connecticut Yankee in King Arthur's Court|Mark Twain|0|true
+BOOK|3629|White Fang|Jack London|0|true
+BOOK|3630|White Fang|Jack London|0|true
+BOOK|3631|White Fang|Jack London|0|true
+BOOK|3632|White Fang|Jack London|0|true
+BOOK|3633|White Fang|Jack London|0|true
+BOOK|3634|White Fang|Jack London|0|true
+BOOK|3635|White Fang|Jack London|0|true
+BOOK|3636|White Fang|Jack London|0|true
+BOOK|3637|White Fang|Jack London|0|true
+BOOK|3638|White Fang|Jack London|0|true
+BOOK|3639|White Fang|Jack London|0|true
+BOOK|3640|White Fang|Jack London|0|true
+BOOK|3641|White Fang|Jack London|0|true
+BOOK|3642|White Fang|Jack London|0|true
+BOOK|3643|White Fang|Jack London|0|true
+BOOK|3644|White Fang|Jack London|0|true
+BOOK|3645|White Fang|Jack London|0|true
+BOOK|3646|White Fang|Jack London|0|true
+BOOK|3647|White Fang|Jack London|0|true
+BOOK|3648|White Fang|Jack London|0|true
+BOOK|3649|White Fang|Jack London|0|true
+BOOK|3650|White Fang|Jack London|0|true
+BOOK|3651|White Fang|Jack London|0|true
+BOOK|3652|White Fang|Jack London|0|true
+BOOK|3653|White Fang|Jack London|0|true
+BOOK|3654|White Fang|Jack London|0|true
+BOOK|3655|White Fang|Jack London|0|true
+BOOK|3656|White Fang|Jack London|0|true
+BOOK|3657|White Fang|Jack London|0|true
+BOOK|3658|White Fang|Jack London|0|true
+BOOK|3659|White Fang|Jack London|0|true
+BOOK|3660|White Fang|Jack London|0|true
+BOOK|3661|White Fang|Jack London|0|true
+BOOK|3662|White Fang|Jack London|0|true
+BOOK|3663|White Fang|Jack London|0|true
+BOOK|3664|White Fang|Jack London|0|true
+BOOK|3665|White Fang|Jack London|0|true
+BOOK|3666|White Fang|Jack London|0|true
+BOOK|3667|White Fang|Jack London|0|true
+BOOK|3668|White Fang|Jack London|0|true
+BOOK|3669|White Fang|Jack London|0|true
+BOOK|3670|White Fang|Jack London|0|true
+BOOK|3671|White Fang|Jack London|0|true
+BOOK|3672|White Fang|Jack London|0|true
+BOOK|3673|White Fang|Jack London|0|true
+BOOK|3674|White Fang|Jack London|0|true
+BOOK|3675|White Fang|Jack London|0|true
+BOOK|3676|White Fang|Jack London|0|true
+BOOK|3677|White Fang|Jack London|0|true
+BOOK|3678|White Fang|Jack London|0|true
+BOOK|3679|White Fang|Jack London|0|true
+BOOK|3680|Fathers and Sons|Ivan Sergeevich Turgenev|0|true
+BOOK|3681|Fathers and Sons|Ivan Sergeevich Turgenev|0|true
+BOOK|3682|Fathers and Sons|Ivan Sergeevich Turgenev|0|true
+BOOK|3683|Fathers and Sons|Ivan Sergeevich Turgenev|0|true
+BOOK|3684|Fathers and Sons|Ivan Sergeevich Turgenev|0|true
+BOOK|3685|Fathers and Sons|Ivan Sergeevich Turgenev|0|true
+BOOK|3686|Fathers and Sons|Ivan Sergeevich Turgenev|0|true
+BOOK|3687|Fathers and Sons|Ivan Sergeevich Turgenev|0|true
+BOOK|3688|Fathers and Sons|Ivan Sergeevich Turgenev|0|true
+BOOK|3689|Fathers and Sons|Ivan Sergeevich Turgenev|0|true
+BOOK|3690|Fathers and Sons|Ivan Sergeevich Turgenev|0|true
+BOOK|3691|Fathers and Sons|Ivan Sergeevich Turgenev|0|true
+BOOK|3692|Fathers and Sons|Ivan Sergeevich Turgenev|0|true
+BOOK|3693|Fathers and Sons|Ivan Sergeevich Turgenev|0|true
+BOOK|3694|Fathers and Sons|Ivan Sergeevich Turgenev|0|true
+BOOK|3695|Fathers and Sons|Ivan Sergeevich Turgenev|0|true
+BOOK|3696|Doctor Zhivago|Boris Leonidovich Pasternak|0|true
+BOOK|3697|Doctor Zhivago|Boris Leonidovich Pasternak|0|true
+BOOK|3698|Doctor Zhivago|Boris Leonidovich Pasternak|0|true
+BOOK|3699|Doctor Zhivago|Boris Leonidovich Pasternak|0|true
+BOOK|3700|Doctor Zhivago|Boris Leonidovich Pasternak|0|true
+BOOK|3701|Doctor Zhivago|Boris Leonidovich Pasternak|0|true
+BOOK|3702|Doctor Zhivago|Boris Leonidovich Pasternak|0|true
+BOOK|3703|Doctor Zhivago|Boris Leonidovich Pasternak|0|true
+BOOK|3704|Doctor Zhivago|Boris Leonidovich Pasternak|0|true
+BOOK|3705|Doctor Zhivago|Boris Leonidovich Pasternak|0|true
+BOOK|3706|Doctor Zhivago|Boris Leonidovich Pasternak|0|true
+BOOK|3707|Doctor Zhivago|Boris Leonidovich Pasternak|0|true
+BOOK|3708|Doctor Zhivago|Boris Leonidovich Pasternak|0|true
+BOOK|3709|Doctor Zhivago|Boris Leonidovich Pasternak|0|true
+BOOK|3710|Doctor Zhivago|Boris Leonidovich Pasternak|0|true
+BOOK|3711|Doctor Zhivago|Boris Leonidovich Pasternak|0|true
+BOOK|3712|Doctor Zhivago|Boris Leonidovich Pasternak|0|true
+BOOK|3713|Doctor Zhivago|Boris Leonidovich Pasternak|0|true
+BOOK|3714|Doctor Zhivago|Boris Leonidovich Pasternak|0|true
+BOOK|3715|Doctor Zhivago|Boris Leonidovich Pasternak|0|true
+BOOK|3716|Doctor Zhivago|Boris Leonidovich Pasternak|0|true
+BOOK|3717|Doctor Zhivago|Boris Leonidovich Pasternak|0|true
+BOOK|3718|Doctor Zhivago|Boris Leonidovich Pasternak|0|true
+BOOK|3719|Doctor Zhivago|Boris Leonidovich Pasternak|0|true
+BOOK|3720|Doctor Zhivago|Boris Leonidovich Pasternak|0|true
+BOOK|3721|Doctor Zhivago|Boris Leonidovich Pasternak|0|true
+BOOK|3722|Doctor Zhivago|Boris Leonidovich Pasternak|0|true
+BOOK|3723|The Decameron|Giovanni Boccaccio|0|true
+BOOK|3724|The Decameron|Giovanni Boccaccio|0|true
+BOOK|3725|The Decameron|Giovanni Boccaccio|0|true
+BOOK|3726|The Decameron|Giovanni Boccaccio|0|true
+BOOK|3727|The Decameron|Giovanni Boccaccio|0|true
+BOOK|3728|The Decameron|Giovanni Boccaccio|0|true
+BOOK|3729|The Decameron|Giovanni Boccaccio|0|true
+BOOK|3730|The Decameron|Giovanni Boccaccio|0|true
+BOOK|3731|The Decameron|Giovanni Boccaccio|0|true
+BOOK|3732|The Decameron|Giovanni Boccaccio|0|true
+BOOK|3733|The Decameron|Giovanni Boccaccio|0|true
+BOOK|3734|The Decameron|Giovanni Boccaccio|0|true
+BOOK|3735|The Decameron|Giovanni Boccaccio|0|true
+BOOK|3736|The Decameron|Giovanni Boccaccio|0|true
+BOOK|3737|The Decameron|Giovanni Boccaccio|0|true
+BOOK|3738|The Decameron|Giovanni Boccaccio|0|true
+BOOK|3739|The Decameron|Giovanni Boccaccio|0|true
+BOOK|3740|The Decameron|Giovanni Boccaccio|0|true
+BOOK|3741|The Decameron|Giovanni Boccaccio|0|true
+BOOK|3742|The Decameron|Giovanni Boccaccio|0|true
+BOOK|3743|The Decameron|Giovanni Boccaccio|0|true
+BOOK|3744|The Decameron|Giovanni Boccaccio|0|true
+BOOK|3745|The Decameron|Giovanni Boccaccio|0|true
+BOOK|3746|The Decameron|Giovanni Boccaccio|0|true
+BOOK|3747|The Decameron|Giovanni Boccaccio|0|true
+BOOK|3748|The Decameron|Giovanni Boccaccio|0|true
+BOOK|3749|The Decameron|Giovanni Boccaccio|0|true
+BOOK|3750|The Decameron|Giovanni Boccaccio|0|true
+BOOK|3751|The Decameron|Giovanni Boccaccio|0|true
+BOOK|3752|The Decameron|Giovanni Boccaccio|0|true
+BOOK|3753|The Decameron|Giovanni Boccaccio|0|true
+BOOK|3754|The Decameron|Giovanni Boccaccio|0|true
+BOOK|3755|The Decameron|Giovanni Boccaccio|0|true
+BOOK|3756|The Decameron|Giovanni Boccaccio|0|true
+BOOK|3757|The Decameron|Giovanni Boccaccio|0|true
+BOOK|3758|The Decameron|Giovanni Boccaccio|0|true
+BOOK|3759|The Decameron|Giovanni Boccaccio|0|true
+BOOK|3760|The Decameron|Giovanni Boccaccio|0|true
+BOOK|3761|The Decameron|Giovanni Boccaccio|0|true
+BOOK|3762|The Decameron|Giovanni Boccaccio|0|true
+BOOK|3763|The Decameron|Giovanni Boccaccio|0|true
+BOOK|3764|The Decameron|Giovanni Boccaccio|0|true
+BOOK|3765|The Decameron|Giovanni Boccaccio|0|true
+BOOK|3766|The Decameron|Giovanni Boccaccio|0|true
+BOOK|3767|The Decameron|Giovanni Boccaccio|0|true
+BOOK|3768|The Decameron|Giovanni Boccaccio|0|true
+BOOK|3769|The Decameron|Giovanni Boccaccio|0|true
+BOOK|3770|The Decameron|Giovanni Boccaccio|0|true
+BOOK|3771|The Decameron|Giovanni Boccaccio|0|true
+BOOK|3772|The Decameron|Giovanni Boccaccio|0|true
+BOOK|3773|The Decameron|Giovanni Boccaccio|0|true
+BOOK|3774|The Decameron|Giovanni Boccaccio|0|true
+BOOK|3775|The Decameron|Giovanni Boccaccio|0|true
+BOOK|3776|Nineteen Eighty-Four|George Orwell|0|true
+BOOK|3777|Nineteen Eighty-Four|George Orwell|0|true
+BOOK|3778|Nineteen Eighty-Four|George Orwell|0|true
+BOOK|3779|Nineteen Eighty-Four|George Orwell|0|true
+BOOK|3780|Nineteen Eighty-Four|George Orwell|0|true
+BOOK|3781|Nineteen Eighty-Four|George Orwell|0|true
+BOOK|3782|Nineteen Eighty-Four|George Orwell|0|true
+BOOK|3783|Nineteen Eighty-Four|George Orwell|0|true
+BOOK|3784|Nineteen Eighty-Four|George Orwell|0|true
+BOOK|3785|Nineteen Eighty-Four|George Orwell|0|true
+BOOK|3786|Nineteen Eighty-Four|George Orwell|0|true
+BOOK|3787|Nineteen Eighty-Four|George Orwell|0|true
+BOOK|3788|Nineteen Eighty-Four|George Orwell|0|true
+BOOK|3789|Nineteen Eighty-Four|George Orwell|0|true
+BOOK|3790|Nineteen Eighty-Four|George Orwell|0|true
+BOOK|3791|Nineteen Eighty-Four|George Orwell|0|true
+BOOK|3792|Nineteen Eighty-Four|George Orwell|0|true
+BOOK|3793|Nineteen Eighty-Four|George Orwell|0|true
+BOOK|3794|Nineteen Eighty-Four|George Orwell|0|true
+BOOK|3795|Nineteen Eighty-Four|George Orwell|0|true
+BOOK|3796|Nineteen Eighty-Four|George Orwell|0|true
+BOOK|3797|Nineteen Eighty-Four|George Orwell|0|true
+BOOK|3798|Nineteen Eighty-Four|George Orwell|0|true
+BOOK|3799|Nineteen Eighty-Four|George Orwell|0|true
+BOOK|3800|Nineteen Eighty-Four|George Orwell|0|true
+BOOK|3801|Nineteen Eighty-Four|George Orwell|0|true
+BOOK|3802|Nineteen Eighty-Four|George Orwell|0|true
+BOOK|3803|Nineteen Eighty-Four|George Orwell|0|true
+BOOK|3804|Nineteen Eighty-Four|George Orwell|0|true
+BOOK|3805|Nineteen Eighty-Four|George Orwell|0|true
+BOOK|3806|Nineteen Eighty-Four|George Orwell|0|true
+BOOK|3807|Nineteen Eighty-Four|George Orwell|0|true
+BOOK|3808|Nineteen Eighty-Four|George Orwell|0|true
+BOOK|3809|Nineteen Eighty-Four|George Orwell|0|true
+BOOK|3810|Nineteen Eighty-Four|George Orwell|0|true
+BOOK|3811|Nineteen Eighty-Four|George Orwell|0|true
+BOOK|3812|Nineteen Eighty-Four|George Orwell|0|true
+BOOK|3813|Nineteen Eighty-Four|George Orwell|0|true
+BOOK|3814|Nineteen Eighty-Four|George Orwell|0|true
+BOOK|3815|Nineteen Eighty-Four|George Orwell|0|true
+BOOK|3816|Nineteen Eighty-Four|George Orwell|0|true
+BOOK|3817|Nineteen Eighty-Four|George Orwell|0|true
+BOOK|3818|Nineteen Eighty-Four|George Orwell|0|true
+BOOK|3819|Nineteen Eighty-Four|George Orwell|0|true
+BOOK|3820|Nineteen Eighty-Four|George Orwell|0|true
+BOOK|3821|Nineteen Eighty-Four|George Orwell|0|true
+BOOK|3822|Nineteen Eighty-Four|George Orwell|0|true
+BOOK|3823|Nineteen Eighty-Four|George Orwell|0|true
+BOOK|3824|Nineteen Eighty-Four|George Orwell|0|true
+BOOK|3825|Nineteen Eighty-Four|George Orwell|0|true
+BOOK|3826|Nineteen Eighty-Four|George Orwell|0|true
+BOOK|3827|Nineteen Eighty-Four|George Orwell|0|true
+BOOK|3828|Nineteen Eighty-Four|George Orwell|0|true
+BOOK|3829|Nineteen Eighty-Four|George Orwell|0|true
+BOOK|3830|Nineteen Eighty-Four|George Orwell|0|true
+BOOK|3831|The Jungle|Upton Sinclair|0|true
+BOOK|3832|The Jungle|Upton Sinclair|0|true
+BOOK|3833|The Jungle|Upton Sinclair|0|true
+BOOK|3834|The Jungle|Upton Sinclair|0|true
+BOOK|3835|The Jungle|Upton Sinclair|0|true
+BOOK|3836|The Jungle|Upton Sinclair|0|true
+BOOK|3837|The Jungle|Upton Sinclair|0|true
+BOOK|3838|The Jungle|Upton Sinclair|0|true
+BOOK|3839|The Jungle|Upton Sinclair|0|true
+BOOK|3840|The Jungle|Upton Sinclair|0|true
+BOOK|3841|The Jungle|Upton Sinclair|0|true
+BOOK|3842|The Jungle|Upton Sinclair|0|true
+BOOK|3843|The Jungle|Upton Sinclair|0|true
+BOOK|3844|The Jungle|Upton Sinclair|0|true
+BOOK|3845|The Jungle|Upton Sinclair|0|true
+BOOK|3846|The Jungle|Upton Sinclair|0|true
+BOOK|3847|The Jungle|Upton Sinclair|0|true
+BOOK|3848|The Jungle|Upton Sinclair|0|true
+BOOK|3849|The Jungle|Upton Sinclair|0|true
+BOOK|3850|The Jungle|Upton Sinclair|0|true
+BOOK|3851|The Jungle|Upton Sinclair|0|true
+BOOK|3852|The Jungle|Upton Sinclair|0|true
+BOOK|3853|The Jungle|Upton Sinclair|0|true
+BOOK|3854|The Jungle|Upton Sinclair|0|true
+BOOK|3855|The Jungle|Upton Sinclair|0|true
+BOOK|3856|The Jungle|Upton Sinclair|0|true
+BOOK|3857|The Jungle|Upton Sinclair|0|true
+BOOK|3858|The Jungle|Upton Sinclair|0|true
+BOOK|3859|The Jungle|Upton Sinclair|0|true
+BOOK|3860|The Jungle|Upton Sinclair|0|true
+BOOK|3861|The Jungle|Upton Sinclair|0|true
+BOOK|3862|The Jungle|Upton Sinclair|0|true
+BOOK|3863|The Jungle|Upton Sinclair|0|true
+BOOK|3864|The Jungle|Upton Sinclair|0|true
+BOOK|3865|The Jungle|Upton Sinclair|0|true
+BOOK|3866|The Jungle|Upton Sinclair|0|true
+BOOK|3867|The Jungle|Upton Sinclair|0|true
+BOOK|3868|The Jungle|Upton Sinclair|0|true
+BOOK|3869|The Jungle|Upton Sinclair|0|true
+BOOK|3870|The Jungle|Upton Sinclair|0|true
+BOOK|3871|The Jungle|Upton Sinclair|0|true
+BOOK|3872|The Jungle|Upton Sinclair|0|true
+BOOK|3873|The Jungle|Upton Sinclair|0|true
+BOOK|3874|The Jungle|Upton Sinclair|0|true
+BOOK|3875|The Jungle|Upton Sinclair|0|true
+BOOK|3876|The Da Vinci Code|Dan Brown|0|true
+BOOK|3877|The Da Vinci Code|Dan Brown|0|true
+BOOK|3878|The Da Vinci Code|Dan Brown|0|true
+BOOK|3879|The Da Vinci Code|Dan Brown|0|true
+BOOK|3880|The Da Vinci Code|Dan Brown|0|true
+BOOK|3881|The Da Vinci Code|Dan Brown|0|true
+BOOK|3882|The Da Vinci Code|Dan Brown|0|true
+BOOK|3883|The Da Vinci Code|Dan Brown|0|true
+BOOK|3884|The Da Vinci Code|Dan Brown|0|true
+BOOK|3885|The Da Vinci Code|Dan Brown|0|true
+BOOK|3886|The Da Vinci Code|Dan Brown|0|true
+BOOK|3887|The Da Vinci Code|Dan Brown|0|true
+BOOK|3888|The Da Vinci Code|Dan Brown|0|true
+BOOK|3889|The Da Vinci Code|Dan Brown|0|true
+BOOK|3890|The Da Vinci Code|Dan Brown|0|true
+BOOK|3891|The Da Vinci Code|Dan Brown|0|true
+BOOK|3892|The Da Vinci Code|Dan Brown|0|true
+BOOK|3893|The Da Vinci Code|Dan Brown|0|true
+BOOK|3894|The Da Vinci Code|Dan Brown|0|true
+BOOK|3895|The Da Vinci Code|Dan Brown|0|true
+BOOK|3896|Persuasion|Jane Austen|0|true
+BOOK|3897|Persuasion|Jane Austen|0|true
+BOOK|3898|Persuasion|Jane Austen|0|true
+BOOK|3899|Persuasion|Jane Austen|0|true
+BOOK|3900|Persuasion|Jane Austen|0|true
+BOOK|3901|Persuasion|Jane Austen|0|true
+BOOK|3902|Persuasion|Jane Austen|0|true
+BOOK|3903|Persuasion|Jane Austen|0|true
+BOOK|3904|Persuasion|Jane Austen|0|true
+BOOK|3905|Persuasion|Jane Austen|0|true
+BOOK|3906|Persuasion|Jane Austen|0|true
+BOOK|3907|Persuasion|Jane Austen|0|true
+BOOK|3908|Persuasion|Jane Austen|0|true
+BOOK|3909|Persuasion|Jane Austen|0|true
+BOOK|3910|Persuasion|Jane Austen|0|true
+BOOK|3911|Persuasion|Jane Austen|0|true
+BOOK|3912|Persuasion|Jane Austen|0|true
+BOOK|3913|Persuasion|Jane Austen|0|true
+BOOK|3914|Persuasion|Jane Austen|0|true
+BOOK|3915|Persuasion|Jane Austen|0|true
+BOOK|3916|Persuasion|Jane Austen|0|true
+BOOK|3917|Persuasion|Jane Austen|0|true
+BOOK|3918|Persuasion|Jane Austen|0|true
+BOOK|3919|Persuasion|Jane Austen|0|true
+BOOK|3920|Persuasion|Jane Austen|0|true
+BOOK|3921|Persuasion|Jane Austen|0|true
+BOOK|3922|Persuasion|Jane Austen|0|true
+BOOK|3923|Persuasion|Jane Austen|0|true
+BOOK|3924|Persuasion|Jane Austen|0|true
+BOOK|3925|Persuasion|Jane Austen|0|true
+BOOK|3926|Persuasion|Jane Austen|0|true
+BOOK|3927|Persuasion|Jane Austen|0|true
+BOOK|3928|Persuasion|Jane Austen|0|true
+BOOK|3929|Persuasion|Jane Austen|0|true
+BOOK|3930|Persuasion|Jane Austen|0|true
+BOOK|3931|Persuasion|Jane Austen|0|true
+BOOK|3932|Persuasion|Jane Austen|0|true
+BOOK|3933|Persuasion|Jane Austen|0|true
+BOOK|3934|Persuasion|Jane Austen|0|true
+BOOK|3935|Persuasion|Jane Austen|0|true
+BOOK|3936|Persuasion|Jane Austen|0|true
+BOOK|3937|Persuasion|Jane Austen|0|true
+BOOK|3938|Persuasion|Jane Austen|0|true
+BOOK|3939|Persuasion|Jane Austen|0|true
+BOOK|3940|Persuasion|Jane Austen|0|true
+BOOK|3941|Persuasion|Jane Austen|0|true
+BOOK|3942|Persuasion|Jane Austen|0|true
+BOOK|3943|Persuasion|Jane Austen|0|true
+BOOK|3944|Persuasion|Jane Austen|0|true
+BOOK|3945|Persuasion|Jane Austen|0|true
+BOOK|3946|Persuasion|Jane Austen|0|true
+BOOK|3947|Mansfield Park|Jane Austen|0|true
+BOOK|3948|Mansfield Park|Jane Austen|0|true
+BOOK|3949|Mansfield Park|Jane Austen|0|true
+BOOK|3950|Mansfield Park|Jane Austen|0|true
+BOOK|3951|Mansfield Park|Jane Austen|0|true
+BOOK|3952|Mansfield Park|Jane Austen|0|true
+BOOK|3953|Mansfield Park|Jane Austen|0|true
+BOOK|3954|Mansfield Park|Jane Austen|0|true
+BOOK|3955|Mansfield Park|Jane Austen|0|true
+BOOK|3956|Mansfield Park|Jane Austen|0|true
+BOOK|3957|Mansfield Park|Jane Austen|0|true
+BOOK|3958|Mansfield Park|Jane Austen|0|true
+BOOK|3959|Mansfield Park|Jane Austen|0|true
+BOOK|3960|Mansfield Park|Jane Austen|0|true
+BOOK|3961|Mansfield Park|Jane Austen|0|true
+BOOK|3962|Mansfield Park|Jane Austen|0|true
+BOOK|3963|Mansfield Park|Jane Austen|0|true
+BOOK|3964|Mansfield Park|Jane Austen|0|true
+BOOK|3965|Mansfield Park|Jane Austen|0|true
+BOOK|3966|Mansfield Park|Jane Austen|0|true
+BOOK|3967|Mansfield Park|Jane Austen|0|true
+BOOK|3968|Mansfield Park|Jane Austen|0|true
+BOOK|3969|Mansfield Park|Jane Austen|0|true
+BOOK|3970|Mansfield Park|Jane Austen|0|true
+BOOK|3971|Mansfield Park|Jane Austen|0|true
+BOOK|3972|Mansfield Park|Jane Austen|0|true
+BOOK|3973|Mansfield Park|Jane Austen|0|true
+BOOK|3974|Mansfield Park|Jane Austen|0|true
+BOOK|3975|Mansfield Park|Jane Austen|0|true
+BOOK|3976|Mansfield Park|Jane Austen|0|true
+BOOK|3977|Mansfield Park|Jane Austen|0|true
+BOOK|3978|Mansfield Park|Jane Austen|0|true
+BOOK|3979|Mansfield Park|Jane Austen|0|true
+BOOK|3980|Mansfield Park|Jane Austen|0|true
+BOOK|3981|Mansfield Park|Jane Austen|0|true
+BOOK|3982|Mansfield Park|Jane Austen|0|true
+BOOK|3983|Mansfield Park|Jane Austen|0|true
+BOOK|3984|Mansfield Park|Jane Austen|0|true
+BOOK|3985|Mansfield Park|Jane Austen|0|true
+BOOK|3986|Mansfield Park|Jane Austen|0|true
+BOOK|3987|Mansfield Park|Jane Austen|0|true
+BOOK|3988|Mansfield Park|Jane Austen|0|true
+BOOK|3989|Mansfield Park|Jane Austen|0|true
+BOOK|3990|Mansfield Park|Jane Austen|0|true
+BOOK|3991|Mansfield Park|Jane Austen|0|true
+BOOK|3992|Mansfield Park|Jane Austen|0|true
+BOOK|3993|Mansfield Park|Jane Austen|0|true
+BOOK|3994|Mansfield Park|Jane Austen|0|true
+BOOK|3995|Mansfield Park|Jane Austen|0|true
+BOOK|3996|Mansfield Park|Jane Austen|0|true
+BOOK|3997|Mansfield Park|Jane Austen|0|true
+BOOK|3998|Mansfield Park|Jane Austen|0|true
+BOOK|3999|Mansfield Park|Jane Austen|0|true
+BOOK|4000|Mansfield Park|Jane Austen|0|true
+BOOK|4001|Candide|Voltaire|0|true
+BOOK|4002|Candide|Voltaire|0|true
+BOOK|4003|Candide|Voltaire|0|true
+BOOK|4004|Candide|Voltaire|0|true
+BOOK|4005|Candide|Voltaire|0|true
+BOOK|4006|Candide|Voltaire|0|true
+BOOK|4007|Candide|Voltaire|0|true
+BOOK|4008|Candide|Voltaire|0|true
+BOOK|4009|Candide|Voltaire|0|true
+BOOK|4010|Candide|Voltaire|0|true
+BOOK|4011|Candide|Voltaire|0|true
+BOOK|4012|Candide|Voltaire|0|true
+BOOK|4013|Candide|Voltaire|0|true
+BOOK|4014|Candide|Voltaire|0|true
+BOOK|4015|Candide|Voltaire|0|true
+BOOK|4016|Candide|Voltaire|0|true
+BOOK|4017|Candide|Voltaire|0|true
+BOOK|4018|Candide|Voltaire|0|true
+BOOK|4019|Candide|Voltaire|0|true
+BOOK|4020|Candide|Voltaire|0|true
+BOOK|4021|Candide|Voltaire|0|true
+BOOK|4022|Candide|Voltaire|0|true
+BOOK|4023|Candide|Voltaire|0|true
+BOOK|4024|Candide|Voltaire|0|true
+BOOK|4025|Candide|Voltaire|0|true
+BOOK|4026|Candide|Voltaire|0|true
+BOOK|4027|For Whom the Bell Tolls|Ernest Hemingway|0|true
+BOOK|4028|For Whom the Bell Tolls|Ernest Hemingway|0|true
+BOOK|4029|For Whom the Bell Tolls|Ernest Hemingway|0|true
+BOOK|4030|For Whom the Bell Tolls|Ernest Hemingway|0|true
+BOOK|4031|For Whom the Bell Tolls|Ernest Hemingway|0|true
+BOOK|4032|For Whom the Bell Tolls|Ernest Hemingway|0|true
+BOOK|4033|For Whom the Bell Tolls|Ernest Hemingway|0|true
+BOOK|4034|For Whom the Bell Tolls|Ernest Hemingway|0|true
+BOOK|4035|For Whom the Bell Tolls|Ernest Hemingway|0|true
+BOOK|4036|For Whom the Bell Tolls|Ernest Hemingway|0|true
+BOOK|4037|For Whom the Bell Tolls|Ernest Hemingway|0|true
+BOOK|4038|For Whom the Bell Tolls|Ernest Hemingway|0|true
+BOOK|4039|For Whom the Bell Tolls|Ernest Hemingway|0|true
+BOOK|4040|For Whom the Bell Tolls|Ernest Hemingway|0|true
+BOOK|4041|For Whom the Bell Tolls|Ernest Hemingway|0|true
+BOOK|4042|For Whom the Bell Tolls|Ernest Hemingway|0|true
+BOOK|4043|For Whom the Bell Tolls|Ernest Hemingway|0|true
+BOOK|4044|For Whom the Bell Tolls|Ernest Hemingway|0|true
+BOOK|4045|For Whom the Bell Tolls|Ernest Hemingway|0|true
+BOOK|4046|For Whom the Bell Tolls|Ernest Hemingway|0|true
+BOOK|4047|For Whom the Bell Tolls|Ernest Hemingway|0|true
+BOOK|4048|For Whom the Bell Tolls|Ernest Hemingway|0|true
+BOOK|4049|For Whom the Bell Tolls|Ernest Hemingway|0|true
+BOOK|4050|For Whom the Bell Tolls|Ernest Hemingway|0|true
+BOOK|4051|For Whom the Bell Tolls|Ernest Hemingway|0|true
+BOOK|4052|For Whom the Bell Tolls|Ernest Hemingway|0|true
+BOOK|4053|For Whom the Bell Tolls|Ernest Hemingway|0|true
+BOOK|4054|For Whom the Bell Tolls|Ernest Hemingway|0|true
+BOOK|4055|For Whom the Bell Tolls|Ernest Hemingway|0|true
+BOOK|4056|For Whom the Bell Tolls|Ernest Hemingway|0|true
+BOOK|4057|For Whom the Bell Tolls|Ernest Hemingway|0|true
+BOOK|4058|For Whom the Bell Tolls|Ernest Hemingway|0|true
+BOOK|4059|For Whom the Bell Tolls|Ernest Hemingway|0|true
+BOOK|4060|For Whom the Bell Tolls|Ernest Hemingway|0|true
+BOOK|4061|For Whom the Bell Tolls|Ernest Hemingway|0|true
+BOOK|4062|For Whom the Bell Tolls|Ernest Hemingway|0|true
+BOOK|4063|For Whom the Bell Tolls|Ernest Hemingway|0|true
+BOOK|4064|For Whom the Bell Tolls|Ernest Hemingway|0|true
+BOOK|4065|For Whom the Bell Tolls|Ernest Hemingway|0|true
+BOOK|4066|For Whom the Bell Tolls|Ernest Hemingway|0|true
+BOOK|4067|For Whom the Bell Tolls|Ernest Hemingway|0|true
+BOOK|4068|For Whom the Bell Tolls|Ernest Hemingway|0|true
+BOOK|4069|For Whom the Bell Tolls|Ernest Hemingway|0|true
+BOOK|4070|For Whom the Bell Tolls|Ernest Hemingway|0|true
+BOOK|4071|For Whom the Bell Tolls|Ernest Hemingway|0|true
+BOOK|4072|For Whom the Bell Tolls|Ernest Hemingway|0|true
+BOOK|4073|For Whom the Bell Tolls|Ernest Hemingway|0|true
+BOOK|4074|Far from the Madding Crowd|Thomas Hardy|0|true
+BOOK|4075|Far from the Madding Crowd|Thomas Hardy|0|true
+BOOK|4076|Far from the Madding Crowd|Thomas Hardy|0|true
+BOOK|4077|Far from the Madding Crowd|Thomas Hardy|0|true
+BOOK|4078|Far from the Madding Crowd|Thomas Hardy|0|true
+BOOK|4079|Far from the Madding Crowd|Thomas Hardy|0|true
+BOOK|4080|Far from the Madding Crowd|Thomas Hardy|0|true
+BOOK|4081|Far from the Madding Crowd|Thomas Hardy|0|true
+BOOK|4082|Far from the Madding Crowd|Thomas Hardy|0|true
+BOOK|4083|Far from the Madding Crowd|Thomas Hardy|0|true
+BOOK|4084|Far from the Madding Crowd|Thomas Hardy|0|true
+BOOK|4085|Far from the Madding Crowd|Thomas Hardy|0|true
+BOOK|4086|Far from the Madding Crowd|Thomas Hardy|0|true
+BOOK|4087|Far from the Madding Crowd|Thomas Hardy|0|true
+BOOK|4088|The Fellowship of the Ring|J.R.R. Tolkien|0|true
+BOOK|4089|The Fellowship of the Ring|J.R.R. Tolkien|0|true
+BOOK|4090|The Fellowship of the Ring|J.R.R. Tolkien|0|true
+BOOK|4091|The Fellowship of the Ring|J.R.R. Tolkien|0|true
+BOOK|4092|The Fellowship of the Ring|J.R.R. Tolkien|0|true
+BOOK|4093|The Fellowship of the Ring|J.R.R. Tolkien|0|true
+BOOK|4094|The Fellowship of the Ring|J.R.R. Tolkien|0|true
+BOOK|4095|The Fellowship of the Ring|J.R.R. Tolkien|0|true
+BOOK|4096|The Fellowship of the Ring|J.R.R. Tolkien|0|true
+BOOK|4097|The Fellowship of the Ring|J.R.R. Tolkien|0|true
+BOOK|4098|The Fellowship of the Ring|J.R.R. Tolkien|0|true
+BOOK|4099|The Fellowship of the Ring|J.R.R. Tolkien|0|true
+BOOK|4100|The Fellowship of the Ring|J.R.R. Tolkien|0|true
+BOOK|4101|The Fellowship of the Ring|J.R.R. Tolkien|0|true
+BOOK|4102|The Fellowship of the Ring|J.R.R. Tolkien|0|true
+BOOK|4103|The Fellowship of the Ring|J.R.R. Tolkien|0|true
+BOOK|4104|The Fellowship of the Ring|J.R.R. Tolkien|0|true
+BOOK|4105|The Fellowship of the Ring|J.R.R. Tolkien|0|true
+BOOK|4106|The Fellowship of the Ring|J.R.R. Tolkien|0|true
+BOOK|4107|The Fellowship of the Ring|J.R.R. Tolkien|0|true
+BOOK|4108|The Fellowship of the Ring|J.R.R. Tolkien|0|true
+BOOK|4109|The Fellowship of the Ring|J.R.R. Tolkien|0|true
+BOOK|4110|The Fellowship of the Ring|J.R.R. Tolkien|0|true
+BOOK|4111|The Fellowship of the Ring|J.R.R. Tolkien|0|true
+BOOK|4112|The Fellowship of the Ring|J.R.R. Tolkien|0|true
+BOOK|4113|The Fellowship of the Ring|J.R.R. Tolkien|0|true
+BOOK|4114|The Fellowship of the Ring|J.R.R. Tolkien|0|true
+BOOK|4115|The Fellowship of the Ring|J.R.R. Tolkien|0|true
+BOOK|4116|The Fellowship of the Ring|J.R.R. Tolkien|0|true
+BOOK|4117|The Return of the Native|Thomas Hardy|0|true
+BOOK|4118|The Return of the Native|Thomas Hardy|0|true
+BOOK|4119|The Return of the Native|Thomas Hardy|0|true
+BOOK|4120|The Return of the Native|Thomas Hardy|0|true
+BOOK|4121|The Return of the Native|Thomas Hardy|0|true
+BOOK|4122|The Return of the Native|Thomas Hardy|0|true
+BOOK|4123|The Return of the Native|Thomas Hardy|0|true
+BOOK|4124|The Return of the Native|Thomas Hardy|0|true
+BOOK|4125|The Return of the Native|Thomas Hardy|0|true
+BOOK|4126|The Return of the Native|Thomas Hardy|0|true
+BOOK|4127|The Return of the Native|Thomas Hardy|0|true
+BOOK|4128|The Return of the Native|Thomas Hardy|0|true
+BOOK|4129|The Return of the Native|Thomas Hardy|0|true
+BOOK|4130|The Return of the Native|Thomas Hardy|0|true
+BOOK|4131|The Return of the Native|Thomas Hardy|0|true
+BOOK|4132|The Return of the Native|Thomas Hardy|0|true
+BOOK|4133|The Return of the Native|Thomas Hardy|0|true
+BOOK|4134|The Return of the Native|Thomas Hardy|0|true
+BOOK|4135|The Return of the Native|Thomas Hardy|0|true
+BOOK|4136|The Return of the Native|Thomas Hardy|0|true
+BOOK|4137|The Return of the Native|Thomas Hardy|0|true
+BOOK|4138|The Return of the Native|Thomas Hardy|0|true
+BOOK|4139|The Return of the Native|Thomas Hardy|0|true
+BOOK|4140|The Return of the Native|Thomas Hardy|0|true
+BOOK|4141|The Return of the Native|Thomas Hardy|0|true
+BOOK|4142|The Return of the Native|Thomas Hardy|0|true
+BOOK|4143|The Return of the Native|Thomas Hardy|0|true
+BOOK|4144|The Return of the Native|Thomas Hardy|0|true
+BOOK|4145|The Return of the Native|Thomas Hardy|0|true
+BOOK|4146|The Return of the Native|Thomas Hardy|0|true
+BOOK|4147|The Return of the Native|Thomas Hardy|0|true
+BOOK|4148|The Return of the Native|Thomas Hardy|0|true
+BOOK|4149|The Return of the Native|Thomas Hardy|0|true
+BOOK|4150|The Return of the Native|Thomas Hardy|0|true
+BOOK|4151|The Return of the Native|Thomas Hardy|0|true
+BOOK|4152|The Return of the Native|Thomas Hardy|0|true
+BOOK|4153|The Return of the Native|Thomas Hardy|0|true
+BOOK|4154|Sons and Lovers|D.H. Lawrence|0|true
+BOOK|4155|Sons and Lovers|D.H. Lawrence|0|true
+BOOK|4156|Sons and Lovers|D.H. Lawrence|0|true
+BOOK|4157|Sons and Lovers|D.H. Lawrence|0|true
+BOOK|4158|Sons and Lovers|D.H. Lawrence|0|true
+BOOK|4159|Sons and Lovers|D.H. Lawrence|0|true
+BOOK|4160|Sons and Lovers|D.H. Lawrence|0|true
+BOOK|4161|Sons and Lovers|D.H. Lawrence|0|true
+BOOK|4162|Sons and Lovers|D.H. Lawrence|0|true
+BOOK|4163|Sons and Lovers|D.H. Lawrence|0|true
+BOOK|4164|Sons and Lovers|D.H. Lawrence|0|true
+BOOK|4165|Sons and Lovers|D.H. Lawrence|0|true
+BOOK|4166|Sons and Lovers|D.H. Lawrence|0|true
+BOOK|4167|Charlotte's Web|E.B. White|0|true
+BOOK|4168|Charlotte's Web|E.B. White|0|true
+BOOK|4169|Charlotte's Web|E.B. White|0|true
+BOOK|4170|Charlotte's Web|E.B. White|0|true
+BOOK|4171|Charlotte's Web|E.B. White|0|true
+BOOK|4172|Charlotte's Web|E.B. White|0|true
+BOOK|4173|Charlotte's Web|E.B. White|0|true
+BOOK|4174|Charlotte's Web|E.B. White|0|true
+BOOK|4175|Charlotte's Web|E.B. White|0|true
+BOOK|4176|Charlotte's Web|E.B. White|0|true
+BOOK|4177|Charlotte's Web|E.B. White|0|true
+BOOK|4178|Charlotte's Web|E.B. White|0|true
+BOOK|4179|Charlotte's Web|E.B. White|0|true
+BOOK|4180|Charlotte's Web|E.B. White|0|true
+BOOK|4181|Charlotte's Web|E.B. White|0|true
+BOOK|4182|Charlotte's Web|E.B. White|0|true
+BOOK|4183|Charlotte's Web|E.B. White|0|true
+BOOK|4184|Charlotte's Web|E.B. White|0|true
+BOOK|4185|Charlotte's Web|E.B. White|0|true
+BOOK|4186|Charlotte's Web|E.B. White|0|true
+BOOK|4187|Charlotte's Web|E.B. White|0|true
+BOOK|4188|Charlotte's Web|E.B. White|0|true
+BOOK|4189|Charlotte's Web|E.B. White|0|true
+BOOK|4190|Charlotte's Web|E.B. White|0|true
+BOOK|4191|Charlotte's Web|E.B. White|0|true
+BOOK|4192|Charlotte's Web|E.B. White|0|true
+BOOK|4193|Charlotte's Web|E.B. White|0|true
+BOOK|4194|Charlotte's Web|E.B. White|0|true
+BOOK|4195|Charlotte's Web|E.B. White|0|true
+BOOK|4196|Charlotte's Web|E.B. White|0|true
+BOOK|4197|Charlotte's Web|E.B. White|0|true
+BOOK|4198|Charlotte's Web|E.B. White|0|true
+BOOK|4199|Charlotte's Web|E.B. White|0|true
+BOOK|4200|Charlotte's Web|E.B. White|0|true
+BOOK|4201|Charlotte's Web|E.B. White|0|true
+BOOK|4202|The Swiss Family Robinson|Johann David Wyss|0|true
+BOOK|4203|The Swiss Family Robinson|Johann David Wyss|0|true
+BOOK|4204|The Swiss Family Robinson|Johann David Wyss|0|true
+BOOK|4205|The Swiss Family Robinson|Johann David Wyss|0|true
+BOOK|4206|The Swiss Family Robinson|Johann David Wyss|0|true
+BOOK|4207|The Swiss Family Robinson|Johann David Wyss|0|true
+BOOK|4208|The Swiss Family Robinson|Johann David Wyss|0|true
+BOOK|4209|The Swiss Family Robinson|Johann David Wyss|0|true
+BOOK|4210|The Swiss Family Robinson|Johann David Wyss|0|true
+BOOK|4211|The Swiss Family Robinson|Johann David Wyss|0|true
+BOOK|4212|The Swiss Family Robinson|Johann David Wyss|0|true
+BOOK|4213|The Swiss Family Robinson|Johann David Wyss|0|true
+BOOK|4214|The Swiss Family Robinson|Johann David Wyss|0|true
+BOOK|4215|The Swiss Family Robinson|Johann David Wyss|0|true
+BOOK|4216|The Swiss Family Robinson|Johann David Wyss|0|true
+BOOK|4217|The Swiss Family Robinson|Johann David Wyss|0|true
+BOOK|4218|The Swiss Family Robinson|Johann David Wyss|0|true
+BOOK|4219|The Swiss Family Robinson|Johann David Wyss|0|true
+BOOK|4220|The Swiss Family Robinson|Johann David Wyss|0|true
+BOOK|4221|The Swiss Family Robinson|Johann David Wyss|0|true
+BOOK|4222|The Swiss Family Robinson|Johann David Wyss|0|true
+BOOK|4223|The Swiss Family Robinson|Johann David Wyss|0|true
+BOOK|4224|The Swiss Family Robinson|Johann David Wyss|0|true
+BOOK|4225|The Swiss Family Robinson|Johann David Wyss|0|true
+BOOK|4226|The Swiss Family Robinson|Johann David Wyss|0|true
+BOOK|4227|The Swiss Family Robinson|Johann David Wyss|0|true
+BOOK|4228|Bleak House|Charles Dickens|0|true
+BOOK|4229|Bleak House|Charles Dickens|0|true
+BOOK|4230|Bleak House|Charles Dickens|0|true
+BOOK|4231|Bleak House|Charles Dickens|0|true
+BOOK|4232|Bleak House|Charles Dickens|0|true
+BOOK|4233|Bleak House|Charles Dickens|0|true
+BOOK|4234|Bleak House|Charles Dickens|0|true
+BOOK|4235|Bleak House|Charles Dickens|0|true
+BOOK|4236|Bleak House|Charles Dickens|0|true
+BOOK|4237|Bleak House|Charles Dickens|0|true
+BOOK|4238|Bleak House|Charles Dickens|0|true
+BOOK|4239|Bleak House|Charles Dickens|0|true
+BOOK|4240|Bleak House|Charles Dickens|0|true
+BOOK|4241|Bleak House|Charles Dickens|0|true
+BOOK|4242|Bleak House|Charles Dickens|0|true
+BOOK|4243|Bleak House|Charles Dickens|0|true
+BOOK|4244|Bleak House|Charles Dickens|0|true
+BOOK|4245|Bleak House|Charles Dickens|0|true
+BOOK|4246|Bleak House|Charles Dickens|0|true
+BOOK|4247|Bleak House|Charles Dickens|0|true
+BOOK|4248|Bleak House|Charles Dickens|0|true
+BOOK|4249|Bleak House|Charles Dickens|0|true
+BOOK|4250|Bleak House|Charles Dickens|0|true
+BOOK|4251|Bleak House|Charles Dickens|0|true
+BOOK|4252|Bleak House|Charles Dickens|0|true
+BOOK|4253|Bleak House|Charles Dickens|0|true
+BOOK|4254|Bleak House|Charles Dickens|0|true
+BOOK|4255|Bleak House|Charles Dickens|0|true
+BOOK|4256|Bleak House|Charles Dickens|0|true
+BOOK|4257|Bleak House|Charles Dickens|0|true
+BOOK|4258|Bleak House|Charles Dickens|0|true
+BOOK|4259|Bleak House|Charles Dickens|0|true
+BOOK|4260|Bleak House|Charles Dickens|0|true
+BOOK|4261|Bleak House|Charles Dickens|0|true
+BOOK|4262|Bleak House|Charles Dickens|0|true
+BOOK|4263|Bleak House|Charles Dickens|0|true
+BOOK|4264|Bleak House|Charles Dickens|0|true
+BOOK|4265|Bleak House|Charles Dickens|0|true
+BOOK|4266|Bleak House|Charles Dickens|0|true
+BOOK|4267|Père Goriot|Honoré de Balzac|0|true
+BOOK|4268|Père Goriot|Honoré de Balzac|0|true
+BOOK|4269|Père Goriot|Honoré de Balzac|0|true
+BOOK|4270|Père Goriot|Honoré de Balzac|0|true
+BOOK|4271|Père Goriot|Honoré de Balzac|0|true
+BOOK|4272|Père Goriot|Honoré de Balzac|0|true
+BOOK|4273|Père Goriot|Honoré de Balzac|0|true
+BOOK|4274|Père Goriot|Honoré de Balzac|0|true
+BOOK|4275|Père Goriot|Honoré de Balzac|0|true
+BOOK|4276|Père Goriot|Honoré de Balzac|0|true
+BOOK|4277|Père Goriot|Honoré de Balzac|0|true
+BOOK|4278|Père Goriot|Honoré de Balzac|0|true
+BOOK|4279|Père Goriot|Honoré de Balzac|0|true
+BOOK|4280|Père Goriot|Honoré de Balzac|0|true
+BOOK|4281|Père Goriot|Honoré de Balzac|0|true
+BOOK|4282|Père Goriot|Honoré de Balzac|0|true
+BOOK|4283|Père Goriot|Honoré de Balzac|0|true
+BOOK|4284|Père Goriot|Honoré de Balzac|0|true
+BOOK|4285|Père Goriot|Honoré de Balzac|0|true
+BOOK|4286|Père Goriot|Honoré de Balzac|0|true
+BOOK|4287|Père Goriot|Honoré de Balzac|0|true
+BOOK|4288|Père Goriot|Honoré de Balzac|0|true
+BOOK|4289|Père Goriot|Honoré de Balzac|0|true
+BOOK|4290|Père Goriot|Honoré de Balzac|0|true
+BOOK|4291|Père Goriot|Honoré de Balzac|0|true
+BOOK|4292|Père Goriot|Honoré de Balzac|0|true
+BOOK|4293|Père Goriot|Honoré de Balzac|0|true
+BOOK|4294|Père Goriot|Honoré de Balzac|0|true
+BOOK|4295|Père Goriot|Honoré de Balzac|0|true
+BOOK|4296|Père Goriot|Honoré de Balzac|0|true
+BOOK|4297|Père Goriot|Honoré de Balzac|0|true
+BOOK|4298|Père Goriot|Honoré de Balzac|0|true
+BOOK|4299|Père Goriot|Honoré de Balzac|0|true
+BOOK|4300|Père Goriot|Honoré de Balzac|0|true
+BOOK|4301|Père Goriot|Honoré de Balzac|0|true
+BOOK|4302|Père Goriot|Honoré de Balzac|0|true
+BOOK|4303|Père Goriot|Honoré de Balzac|0|true
+BOOK|4304|Père Goriot|Honoré de Balzac|0|true
+BOOK|4305|Père Goriot|Honoré de Balzac|0|true
+BOOK|4306|Père Goriot|Honoré de Balzac|0|true
+BOOK|4307|Père Goriot|Honoré de Balzac|0|true
+BOOK|4308|Père Goriot|Honoré de Balzac|0|true
+BOOK|4309|Père Goriot|Honoré de Balzac|0|true
+BOOK|4310|Père Goriot|Honoré de Balzac|0|true
+BOOK|4311|Père Goriot|Honoré de Balzac|0|true
+BOOK|4312|Père Goriot|Honoré de Balzac|0|true
+BOOK|4313|Père Goriot|Honoré de Balzac|0|true
+BOOK|4314|Père Goriot|Honoré de Balzac|0|true
+BOOK|4315|Père Goriot|Honoré de Balzac|0|true
+BOOK|4316|Père Goriot|Honoré de Balzac|0|true
+BOOK|4317|Père Goriot|Honoré de Balzac|0|true
+BOOK|4318|Père Goriot|Honoré de Balzac|0|true
+BOOK|4319|Père Goriot|Honoré de Balzac|0|true
+BOOK|4320|Père Goriot|Honoré de Balzac|0|true
+BOOK|4321|Père Goriot|Honoré de Balzac|0|true
+MEMBER|2025|Teammate One
+MEMBER|1025|Student User
